@@ -1,6 +1,19 @@
 {
- "generated": "2026-11-30T02:49:10.410Z",
+ "generated": "2026-11-30T12:45:31.824Z",
  "items": [
+  {
+   "id": "3032eb2f1af83c2c5ef0dd7573583e78ab2936f4",
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T11:16:32.000Z",
+   "dupes": 1,
+   "score": 0.593,
+   "tier": 1
+  },
   {
    "id": "1a22482e91383d4e72ed4ad2610ef753dac1129f",
    "title": "Banned from Google?",
@@ -13,8 +26,23 @@
    "tldr": "",
    "published": "2026-11-29T23:02:27.000Z",
    "dupes": 1,
-   "score": 0.574,
-   "tier": 1
+   "score": 0.556,
+   "tier": 2
+  },
+  {
+   "id": "b4c6ceb95bef68296a923e486088e5d1e976903a",
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T12:09:28.000Z",
+   "dupes": 1,
+   "score": 0.551,
+   "tier": 2
   },
   {
    "id": "ba7e4e05a7c0d27710819f3a4d68648a022e24cb",
@@ -28,37 +56,7 @@
    "tldr": "",
    "published": "2026-11-29T23:39:37.000Z",
    "dupes": 1,
-   "score": 0.549,
-   "tier": 2
-  },
-  {
-   "id": "319c1a1713244bb261af59a9234cf6def6b80600",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-29T10:46:31.000Z",
-   "dupes": 1,
-   "score": 0.539,
-   "tier": 2
-  },
-  {
-   "id": "bff1c51cc215b858eba4d49f0f1d16aae3aab586",
-   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-   "source": "Hacker News",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-11-30T00:53:27.000Z",
-   "dupes": 1,
-   "score": 0.536,
+   "score": 0.503,
    "tier": 2
   },
   {
@@ -73,22 +71,7 @@
    "tldr": "",
    "published": "2026-11-29T19:54:02.000Z",
    "dupes": 1,
-   "score": 0.527,
-   "tier": 2
-  },
-  {
-   "id": "00d9fb80f81bfeac53769fc67eaaa07e7f46ce35",
-   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "source": "Hacker News",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-11-29T18:28:11.000Z",
-   "dupes": 1,
-   "score": 0.511,
+   "score": 0.493,
    "tier": 2
   },
   {
@@ -103,7 +86,7 @@
    "tldr": "",
    "published": "2026-11-27T19:42:25.000Z",
    "dupes": 1,
-   "score": 0.343,
+   "score": 0.319,
    "tier": 2
   },
   {
@@ -118,7 +101,7 @@
    "tldr": "GPT-6 models design protein structures and sequences using reasoning and code.  Lab tests found evidence of binding across five targets.",
    "published": "2026-11-24T13:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 2
   },
   {
@@ -133,22 +116,7 @@
    "tldr": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
    "published": "2026-11-24T11:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
-   "tier": 2
-  },
-  {
-   "id": "f14a6f6dfd19f4cad2e8dfd115373335a579422a",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-   "source": "Google DeepMind",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "published": "2026-11-24T13:07:53.000Z",
-   "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 2
   },
   {
@@ -209,37 +177,22 @@
    "published": "2026-11-23T21:20:00.000Z",
    "dupes": 1,
    "score": 0.301,
-   "tier": 3
+   "tier": 2
   },
   {
-   "id": "f8a4e02f421246931880184e0500ae92d6ece8c1",
-   "title": "Connected intelligence for in-house legal",
-   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-   "source": "OpenAI Blog",
+   "id": "f14a6f6dfd19f4cad2e8dfd115373335a579422a",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+   "source": "Google DeepMind",
    "org": [
-    "openai"
+    "google"
    ],
    "topic": "ai",
-   "tldr": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside…",
-   "published": "2026-11-23T08:00:00.000Z",
+   "tldr": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "published": "2026-11-24T13:07:53.000Z",
    "dupes": 1,
    "score": 0.301,
-   "tier": 3
-  },
-  {
-   "id": "680b35173b971311b4b8603cf638c317fd3576b6",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-   "published": "2026-11-23T08:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 3
+   "tier": 2
   },
   {
    "id": "61dcf1169479ac822b31a5cef7d46fd39c77927b",
@@ -268,20 +221,7 @@
    "tldr": "Good games bring people together.  This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing.",
    "published": "2026-11-26T14:00:22.000Z",
    "dupes": 1,
-   "score": 0.288,
-   "tier": 3
-  },
-  {
-   "id": "2d7f8b4f8454af3138b975bc7f8d7a019ddb5d13",
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "url": "https://huggingface.co/blog/video-trainium3",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-27T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.282,
+   "score": 0.284,
    "tier": 3
   },
   {
@@ -296,7 +236,7 @@
    "tldr": "Generative AI",
    "published": "2026-11-25T17:10:27.000Z",
    "dupes": 1,
-   "score": 0.281,
+   "score": 0.279,
    "tier": 3
   },
   {
@@ -330,6 +270,19 @@
    "tier": 3
   },
   {
+   "id": "2d7f8b4f8454af3138b975bc7f8d7a019ddb5d13",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-27T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.276,
+   "tier": 3
+  },
+  {
    "id": "02a088434703556c0ebb46d05bae744860572362",
    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -341,7 +294,7 @@
    "tldr": "",
    "published": "2026-11-26T11:37:17.000Z",
    "dupes": 1,
-   "score": 0.275,
+   "score": 0.271,
    "tier": 3
   },
   {
@@ -354,7 +307,7 @@
    "tldr": "",
    "published": "2026-11-26T05:05:36.000Z",
    "dupes": 1,
-   "score": 0.272,
+   "score": 0.269,
    "tier": 3
   },
   {
@@ -367,7 +320,7 @@
    "tldr": "",
    "published": "2026-11-26T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.27,
+   "score": 0.268,
    "tier": 3
   },
   {
@@ -380,7 +333,7 @@
    "tldr": "",
    "published": "2026-11-25T18:52:55.000Z",
    "dupes": 1,
-   "score": 0.269,
+   "score": 0.267,
    "tier": 3
   },
   {
@@ -393,7 +346,7 @@
    "tldr": "",
    "published": "2026-11-25T10:22:09.000Z",
    "dupes": 1,
-   "score": 0.267,
+   "score": 0.266,
    "tier": 3
   },
   {
@@ -405,21 +358,6 @@
    "topic": "ai",
    "tldr": "",
    "published": "2026-11-25T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.266,
-   "tier": 3
-  },
-  {
-   "id": "d6b51fef844abdcdd2403789bbeaeb8938c92f39",
-   "title": "Kimi for Science: More scientific ideas, made possible",
-   "url": "https://www.kimi.ai/news/kimi-for-science-program",
-   "source": "HN · Kimi",
-   "org": [
-    "moonshot"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-27T12:03:11.000Z",
    "dupes": 1,
    "score": 0.265,
    "tier": 3
@@ -436,7 +374,7 @@
    "tldr": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared…",
    "published": "2026-11-24T06:00:40.000Z",
    "dupes": 1,
-   "score": 0.252,
+   "score": 0.251,
    "tier": 3
   },
   {
@@ -455,6 +393,21 @@
    "tier": 3
   },
   {
+   "id": "d6b51fef844abdcdd2403789bbeaeb8938c92f39",
+   "title": "Kimi for Science: More scientific ideas, made possible",
+   "url": "https://www.kimi.ai/news/kimi-for-science-program",
+   "source": "HN · Kimi",
+   "org": [
+    "moonshot"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-27T12:03:11.000Z",
+   "dupes": 1,
+   "score": 0.251,
+   "tier": 3
+  },
+  {
    "id": "ceecf9e348f1c1f1b26163654301827456aeff80",
    "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
    "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
@@ -466,7 +419,7 @@
    "tldr": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users.",
    "published": "2026-11-25T21:51:26.000Z",
    "dupes": 1,
-   "score": 0.207,
+   "score": 0.205,
    "tier": 3
   },
   {
@@ -479,7 +432,7 @@
    "tldr": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
    "published": "2026-11-25T17:44:51.000Z",
    "dupes": 1,
-   "score": 0.206,
+   "score": 0.204,
    "tier": 3
   },
   {
@@ -494,7 +447,7 @@
    "tldr": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job…",
    "published": "2026-11-24T20:02:03.000Z",
    "dupes": 1,
-   "score": 0.203,
+   "score": 0.202,
    "tier": 3
   }
  ]
