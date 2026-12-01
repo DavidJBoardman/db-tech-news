@@ -1,6 +1,217 @@
 {
- "generated": "2026-11-30T12:45:31.824Z",
+ "generated": "2026-12-01T03:25:10.770Z",
  "items": [
+  {
+   "id": "b0de48843b101c3a63ca444ca32175f691bfde81",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "url": "https://cirg.org/statements/1?dedupe",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T22:55:32.000Z",
+   "dupes": 1,
+   "score": 0.561,
+   "tier": 1
+  },
+  {
+   "id": "e093bb0035b60f222f07e3c1578c99d7e55d2814",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T22:15:02.000Z",
+   "badges": [
+    "oss"
+   ],
+   "dupes": 1,
+   "score": 0.549,
+   "tier": 2
+  },
+  {
+   "id": "bb62c582697b91f8522974f4db870c7cce73d454",
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "source": "Hacker News",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T12:24:47.000Z",
+   "badges": [
+    "oss"
+   ],
+   "dupes": 1,
+   "score": 0.546,
+   "tier": 2
+  },
+  {
+   "id": "1acced75487b5ba9ad2b7e575804680a12bd06ee",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
+   "source": "Google Research",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Climate & Sustainability",
+   "published": "2026-11-30T19:25:53.000Z",
+   "dupes": 1,
+   "score": 0.532,
+   "tier": 2
+  },
+  {
+   "id": "a034944dd9a6b9c7691fe221bdad33b7e57d9668",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T15:41:36.000Z",
+   "badges": [
+    "research"
+   ],
+   "dupes": 1,
+   "score": 0.52,
+   "tier": 2
+  },
+  {
+   "id": "7b01205b9cf0c3f0cf06ab20b2c1ec5e43bb3063",
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "url": "https://bel.belfortlabs.com/",
+   "source": "Hacker News",
+   "org": [
+    "meta"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T22:27:19.000Z",
+   "dupes": 1,
+   "score": 0.502,
+   "tier": 2
+  },
+  {
+   "id": "b9352a732319cd1c407d4c0b2ed2471b416bbf4b",
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+   "source": "Microsoft Research",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "ai",
+   "tldr": "When AI “forgets,” is the information really gone?  Standard tests can suggest an AI model has successfully forgotten specific information.",
+   "published": "2026-11-30T17:00:54.000Z",
+   "dupes": 1,
+   "score": 0.497,
+   "tier": 2
+  },
+  {
+   "id": "aee7a0c119df9bdc1356abb844aa209066a91e67",
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website.",
+   "published": "2026-11-30T23:06:28.000Z",
+   "dupes": 1,
+   "score": 0.496,
+   "tier": 2
+  },
+  {
+   "id": "4dbb5820bd85079e01896a38ac174b36bf01e0db",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T16:17:39.000Z",
+   "dupes": 1,
+   "score": 0.491,
+   "tier": 2
+  },
+  {
+   "id": "aaf7a170ff7e5a106d3a16c7a904fac492a24264",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "url": "https://weights-as-code.pages.dev/",
+   "source": "Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T13:00:19.000Z",
+   "dupes": 1,
+   "score": 0.49,
+   "tier": 2
+  },
+  {
+   "id": "7d9b2122caf56112a11d7d952cf320c358aca51b",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T15:10:01.000Z",
+   "dupes": 1,
+   "score": 0.481,
+   "tier": 2
+  },
+  {
+   "id": "39c5aa0c0843bc0f843fcb454d381a1e352bceae",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T13:56:10.000Z",
+   "dupes": 1,
+   "score": 0.471,
+   "tier": 2
+  },
+  {
+   "id": "56ed04547c658dca4b8f5bcd613a244341bac803",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "published": "2026-11-30T08:00:00.000Z",
+   "dupes": 1,
+   "score": 0.466,
+   "tier": 2
+  },
+  {
+   "id": "374dcb223cd1bb10161ef190248858233ea5baea",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "source": "The Verge AI",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.",
+   "published": "2026-11-30T19:14:07.000Z",
+   "dupes": 1,
+   "score": 0.455,
+   "tier": 3
+  },
   {
    "id": "3032eb2f1af83c2c5ef0dd7573583e78ab2936f4",
    "title": "Edge AI in wonderland",
@@ -11,83 +222,114 @@
    "tldr": "",
    "published": "2026-11-30T11:16:32.000Z",
    "dupes": 1,
-   "score": 0.593,
-   "tier": 1
+   "score": 0.45,
+   "tier": 3
   },
   {
-   "id": "1a22482e91383d4e72ed4ad2610ef753dac1129f",
-   "title": "Banned from Google?",
-   "url": "https://bannedfromgoogle.com/",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-29T23:02:27.000Z",
-   "dupes": 1,
-   "score": 0.556,
-   "tier": 2
-  },
-  {
-   "id": "b4c6ceb95bef68296a923e486088e5d1e976903a",
-   "title": "People report Claude sabotages any ML-related projects/tasks",
-   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-30T12:09:28.000Z",
-   "dupes": 1,
-   "score": 0.551,
-   "tier": 2
-  },
-  {
-   "id": "ba7e4e05a7c0d27710819f3a4d68648a022e24cb",
-   "title": "Claude and I found a dwarf planet candidate",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-29T23:39:37.000Z",
-   "dupes": 1,
-   "score": 0.503,
-   "tier": 2
-  },
-  {
-   "id": "f85e2047fdfb6fdb1e3d3d1c0d1f0cf553b0e6e2",
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-29T19:54:02.000Z",
-   "dupes": 1,
-   "score": 0.493,
-   "tier": 2
-  },
-  {
-   "id": "fec1e63520111da1d6e15a7394177f7e2b382f20",
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+   "id": "96c7242c5c7383d47f09216c5f159a5fb8f969c1",
+   "title": "Grok Build Instead of Cursor",
+   "url": "https://grok.com/news/cursor-is-now-grok-build",
    "source": "HN · xAI",
    "org": [
     "xai"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-11-27T19:42:25.000Z",
+   "published": "2026-11-30T18:38:18.000Z",
    "dupes": 1,
-   "score": 0.319,
-   "tier": 2
+   "score": 0.443,
+   "tier": 3
+  },
+  {
+   "id": "f074ff3a23b1e7b7daee0621a3bfb40e9e02cdfa",
+   "title": "Today, Cursor Becomes Grok Build",
+   "url": "https://grok.com/product/build",
+   "source": "HN · xAI",
+   "org": [
+    "xai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-11-30T18:34:46.000Z",
+   "dupes": 1,
+   "score": 0.442,
+   "tier": 3
+  },
+  {
+   "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "published": "2026-11-30T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.422,
+   "tier": 3
+  },
+  {
+   "id": "e1c113cf7eac76ad208c96511da03cf3b81e804c",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "published": "2026-11-30T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.422,
+   "tier": 3
+  },
+  {
+   "id": "bce8acca81d32af26c6321ca17993356984f61bf",
+   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.  In a lengthy post on Monday, Amodei lays out possible…",
+   "published": "2026-11-30T15:10:04.000Z",
+   "dupes": 1,
+   "score": 0.418,
+   "tier": 3
+  },
+  {
+   "id": "5061806588bf27c0309c3e207d583f9def5fea34",
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "source": "The Verge AI",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "ai",
+   "tldr": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.…",
+   "published": "2026-11-30T15:03:11.000Z",
+   "dupes": 1,
+   "score": 0.417,
+   "tier": 3
+  },
+  {
+   "id": "b497ed89e6c3d6e955789c1a66495296ce03b891",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "source": "The Verge AI",
+   "org": [
+    "google",
+    "microsoft"
+   ],
+   "topic": "ai",
+   "tldr": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+   "published": "2026-11-30T13:14:30.000Z",
+   "dupes": 1,
+   "score": 0.403,
+   "tier": 3
   },
   {
    "id": "3c6728c1bfd198791155e7911f8c578086a9a218",
@@ -102,7 +344,7 @@
    "published": "2026-11-24T13:00:00.000Z",
    "dupes": 1,
    "score": 0.301,
-   "tier": 2
+   "tier": 3
   },
   {
    "id": "f3aa9260f1094b3713b95db83158321ea63632fb",
@@ -117,67 +359,7 @@
    "published": "2026-11-24T11:00:00.000Z",
    "dupes": 1,
    "score": 0.301,
-   "tier": 2
-  },
-  {
-   "id": "ec442b764e041cd285d6ece959606d2241d7d5c3",
-   "title": "How Intentful uses dots to make more time for growth",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "published": "2026-11-24T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 2
-  },
-  {
-   "id": "7a6462e387eb267a9c42da1ffaa35959c095f129",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-24T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 2
-  },
-  {
-   "id": "99b93f3e10984935a6ab283857e5b97c678a706d",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-   "published": "2026-11-24T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 2
-  },
-  {
-   "id": "1d0c151fefed0deaf7f3ec56aad3faaff42e5184",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "url": "https://openai.com/index/introducing-shirudo",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux.  It helps teams protect running systems while they roll out patches.",
-   "published": "2026-11-23T21:20:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 2
+   "tier": 3
   },
   {
    "id": "f14a6f6dfd19f4cad2e8dfd115373335a579422a",
@@ -190,21 +372,6 @@
    "topic": "ai",
    "tldr": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
    "published": "2026-11-24T13:07:53.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 2
-  },
-  {
-   "id": "61dcf1169479ac822b31a5cef7d46fd39c77927b",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-   "source": "Google DeepMind",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "published": "2026-11-23T16:59:40.000Z",
    "dupes": 1,
    "score": 0.301,
    "tier": 3
@@ -221,7 +388,7 @@
    "tldr": "Good games bring people together.  This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing.",
    "published": "2026-11-26T14:00:22.000Z",
    "dupes": 1,
-   "score": 0.284,
+   "score": 0.28,
    "tier": 3
   },
   {
@@ -236,37 +403,7 @@
    "tldr": "Generative AI",
    "published": "2026-11-25T17:10:27.000Z",
    "dupes": 1,
-   "score": 0.279,
-   "tier": 3
-  },
-  {
-   "id": "77ab3d65a27896e8329a48f48640f73305607972",
-   "title": "Supercharging transformer residual connections",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Algorithms & Theory",
-   "published": "2026-11-23T17:21:12.000Z",
-   "dupes": 1,
-   "score": 0.276,
-   "tier": 3
-  },
-  {
-   "id": "a88353929e99aa7db7e770ca59e8f450fa741f0c",
-   "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-   "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "The elves don’t have to be the only ones busy in the workshop this holiday season.  With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the…",
-   "published": "2026-11-23T17:00:08.000Z",
-   "dupes": 1,
-   "score": 0.276,
+   "score": 0.277,
    "tier": 3
   },
   {
@@ -279,7 +416,7 @@
    "tldr": "",
    "published": "2026-11-27T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.276,
+   "score": 0.27,
    "tier": 3
   },
   {
@@ -294,20 +431,7 @@
    "tldr": "",
    "published": "2026-11-26T11:37:17.000Z",
    "dupes": 1,
-   "score": 0.271,
-   "tier": 3
-  },
-  {
-   "id": "d3aa48daa62df5852a1b067eacae1265bc9a1872",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-26T05:05:36.000Z",
-   "dupes": 1,
-   "score": 0.269,
+   "score": 0.267,
    "tier": 3
   },
   {
@@ -320,20 +444,7 @@
    "tldr": "",
    "published": "2026-11-26T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.268,
-   "tier": 3
-  },
-  {
-   "id": "37b5c9ba932667510c47b67a8eaf7e479db38e02",
-   "title": "Where scientists draw the line on AI agents",
-   "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-11-25T18:52:55.000Z",
-   "dupes": 1,
-   "score": 0.267,
+   "score": 0.266,
    "tier": 3
   },
   {
@@ -346,7 +457,7 @@
    "tldr": "",
    "published": "2026-11-25T10:22:09.000Z",
    "dupes": 1,
-   "score": 0.266,
+   "score": 0.264,
    "tier": 3
   },
   {
@@ -359,7 +470,7 @@
    "tldr": "",
    "published": "2026-11-25T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.265,
+   "score": 0.264,
    "tier": 3
   },
   {
@@ -378,21 +489,6 @@
    "tier": 3
   },
   {
-   "id": "fd143178f0e9a69aeb2dfc2191b1eb57675f03e2",
-   "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
-   "url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs",
-   "source": "Meta Newsroom",
-   "org": [
-    "meta"
-   ],
-   "topic": "ai",
-   "tldr": "We brought researchers together for the Open Source AI For Science Summit, where they shared how they’re using AI to accelerate scientific discovery.  The post Researchers Are Using Meta’s Open-Weight AI Models to…",
-   "published": "2026-11-23T18:00:01.000Z",
-   "dupes": 1,
-   "score": 0.251,
-   "tier": 3
-  },
-  {
    "id": "d6b51fef844abdcdd2403789bbeaeb8938c92f39",
    "title": "Kimi for Science: More scientific ideas, made possible",
    "url": "https://www.kimi.ai/news/kimi-for-science-program",
@@ -404,50 +500,7 @@
    "tldr": "",
    "published": "2026-11-27T12:03:11.000Z",
    "dupes": 1,
-   "score": 0.251,
-   "tier": 3
-  },
-  {
-   "id": "ceecf9e348f1c1f1b26163654301827456aeff80",
-   "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-   "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-   "source": "The Verge AI",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users.",
-   "published": "2026-11-25T21:51:26.000Z",
-   "dupes": 1,
-   "score": 0.205,
-   "tier": 3
-  },
-  {
-   "id": "6359c2ce0900437371d3630aa30704e087d30f5c",
-   "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-   "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-   "source": "The Verge AI",
-   "org": [],
-   "topic": "compute",
-   "tldr": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
-   "published": "2026-11-25T17:44:51.000Z",
-   "dupes": 1,
-   "score": 0.204,
-   "tier": 3
-  },
-  {
-   "id": "32af257829de969688cb2a7c428e4b6af398aa4a",
-   "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-   "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-   "source": "The Verge AI",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "ai",
-   "tldr": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job…",
-   "published": "2026-11-24T20:02:03.000Z",
-   "dupes": 1,
-   "score": 0.202,
+   "score": 0.234,
    "tier": 3
   }
  ]
