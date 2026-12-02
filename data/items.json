@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-01T21:43:29.794Z",
+ "generated": "2026-12-02T17:09:40.360Z",
  "items": [
+  {
+   "id": "9480138cb8b8d25029689d5be56f55fc9afeef7a",
+   "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "source": "Hacker News",
+   "org": [
+    "nvidia",
+    "spacex"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-02T15:41:51.000Z",
+   "dupes": 1,
+   "score": 0.73,
+   "tier": 1
+  },
   {
    "id": "c7e50ee59213f3733a23cbde9ac7e086a03f5c44",
    "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
@@ -12,23 +28,173 @@
    "topic": "security",
    "tldr": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.",
    "published": "2026-12-01T16:10:33.000Z",
-   "dupes": 2,
-   "score": 0.736,
-   "tier": 1
+   "dupes": 3,
+   "score": 0.721,
+   "tier": 2
   },
   {
-   "id": "d8c1c57edd927f6a2289e1bf7256c992313567ae",
-   "title": "Anthropic suspended us in the busiest week of the year",
-   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
-   "source": "Hacker News",
+   "id": "7c89af78b5969ddf296ae624e60f7d6da3272944",
+   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+   "source": "TechCrunch",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China.  He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+   "published": "2026-12-02T16:55:23.000Z",
+   "dupes": 1,
+   "score": 0.714,
+   "tier": 2
+  },
+  {
+   "id": "bf55831474d78237ad18a5b1cff81d0621a6eb60",
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+   "source": "TechCrunch",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+   "published": "2026-12-02T14:35:00.000Z",
+   "dupes": 1,
+   "score": 0.701,
+   "tier": 2
+  },
+  {
+   "id": "8c5d30bc595d65a855f05e117d67f58c961c2e17",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+   "source": "TechCrunch",
    "org": [
     "anthropic"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-01T15:41:50.000Z",
+   "tldr": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+   "published": "2026-12-02T14:00:00.000Z",
    "dupes": 1,
-   "score": 0.734,
+   "score": 0.7,
+   "tier": 2
+  },
+  {
+   "id": "a3ec891cb2cd13a01fbb152de2c6697b612028e5",
+   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "source": "The Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "security",
+   "tldr": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.  They sit among 85 flaws the company…",
+   "published": "2026-12-02T15:30:43.000Z",
+   "dupes": 1,
+   "score": 0.691,
+   "tier": 2
+  },
+  {
+   "id": "472e764eb88a464dfe06092658e962e337314572",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Dots are now available with ChatGPT Plus worldwide.  Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "published": "2026-12-02T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.675,
+   "tier": 2
+  },
+  {
+   "id": "0e7a950d8127b086f8cb28ba3719ffd940b72e01",
+   "title": "Google upgrades Android security and scam protection features",
+   "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features",
+   "source": "BleepingComputer",
+   "org": [
+    "google"
+   ],
+   "topic": "security",
+   "tldr": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks.",
+   "published": "2026-12-02T08:54:02.000Z",
+   "dupes": 1,
+   "score": 0.669,
+   "tier": 2
+  },
+  {
+   "id": "0497202c14d617c236ba2495f0d0c6552e9192fa",
+   "title": "OpenAI just dropped the cost of Dots by $80 a month",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+   "source": "The Verge AI",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced.  OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers,…",
+   "published": "2026-12-02T14:30:00.000Z",
+   "dupes": 1,
+   "score": 0.668,
+   "tier": 2
+  },
+  {
+   "id": "91fae2cb0a63160dabe6be386ffa9e3cff7c8a37",
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "The last few technology waves were digital.  , where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots.",
+   "published": "2026-12-02T01:19:00.000Z",
+   "dupes": 1,
+   "score": 0.664,
+   "tier": 2
+  },
+  {
+   "id": "896da53bd66e31ecf4cd3065124773d8334a3fe2",
+   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+   "source": "The Verge AI",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features.",
+   "published": "2026-12-02T12:27:57.000Z",
+   "dupes": 1,
+   "score": 0.66,
+   "tier": 2
+  },
+  {
+   "id": "2181f5b22a9f498d81909e7d04a26e64a91130da",
+   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "C.",
+   "published": "2026-12-01T23:13:57.000Z",
+   "dupes": 1,
+   "score": 0.656,
+   "tier": 2
+  },
+  {
+   "id": "24416d2f30db07bef149db335d06535cf8ae565a",
+   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "C.  “Agents are the new applications putting tokens to work.",
+   "published": "2026-12-01T22:23:50.000Z",
+   "dupes": 1,
+   "score": 0.654,
    "tier": 2
   },
   {
@@ -46,8 +212,8 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.724,
-   "tier": 2
+   "score": 0.653,
+   "tier": 3
   },
   {
    "id": "6c1f442dff00b5bf4eca0086c69d90b51c129510",
@@ -61,8 +227,54 @@
    "tldr": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
    "published": "2026-12-01T16:58:29.000Z",
    "dupes": 1,
-   "score": 0.724,
-   "tier": 2
+   "score": 0.653,
+   "tier": 3
+  },
+  {
+   "id": "bc4d7480165cdda94e12b9b4b673214254db60c5",
+   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "C.  Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027.",
+   "published": "2026-12-01T22:12:59.000Z",
+   "dupes": 1,
+   "score": 0.653,
+   "tier": 3
+  },
+  {
+   "id": "574d73863e278ecf03a82d84050cc1ce8b927592",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "published": "2026-12-01T16:30:00.000Z",
+   "dupes": 1,
+   "score": 0.651,
+   "tier": 3
+  },
+  {
+   "id": "a732dcd9634337a4cd1c99677128dde5619c2a2f",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+   "source": "TechCrunch",
+   "org": [
+    "anthropic",
+    "apple"
+   ],
+   "topic": "ai",
+   "tldr": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "published": "2026-12-01T23:25:16.000Z",
+   "dupes": 1,
+   "score": 0.641,
+   "tier": 3
   },
   {
    "id": "8b5c671d2ff05c6431780b7265d0522d172a5d6f",
@@ -76,23 +288,8 @@
    "tldr": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model…",
    "published": "2026-12-01T18:00:22.000Z",
    "dupes": 1,
-   "score": 0.713,
-   "tier": 2
-  },
-  {
-   "id": "a20805e4e2a8c4923afd76e441550049df02a3aa",
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-01T16:27:59.000Z",
-   "dupes": 1,
-   "score": 0.711,
-   "tier": 2
+   "score": 0.64,
+   "tier": 3
   },
   {
    "id": "cdef79e1a209bba9d24ad95683e1b7e69759cde2",
@@ -109,72 +306,23 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.711,
-   "tier": 2
+   "score": 0.636,
+   "tier": 3
   },
   {
-   "id": "54892e833f2526c3845e65fa9db51c496c56fc5e",
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-   "source": "TechCrunch",
+   "id": "3a51881186ac34b48661c5ae9ea9e5b24c085b4b",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "source": "The Hacker News",
    "org": [
-    "anthropic",
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-   "published": "2026-12-01T18:59:25.000Z",
-   "dupes": 1,
-   "score": 0.702,
-   "tier": 2
-  },
-  {
-   "id": "574d73863e278ecf03a82d84050cc1ce8b927592",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "published": "2026-12-01T16:30:00.000Z",
-   "dupes": 1,
-   "score": 0.698,
-   "tier": 2
-  },
-  {
-   "id": "79e5fce23dafce56803d63887f4788f679e1bdc8",
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic",
-   "source": "BleepingComputer",
-   "org": [
-    "anthropic"
+    "microsoft"
    ],
    "topic": "security",
-   "tldr": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-   "published": "2026-12-01T17:50:15.000Z",
+   "tldr": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called…",
+   "published": "2026-12-02T06:22:12.000Z",
    "dupes": 1,
-   "score": 0.688,
-   "tier": 2
-  },
-  {
-   "id": "5e53e110c5966edd28812242ecfedfe6b68c673a",
-   "title": "Anthropic seemed poised to end privacy — then its research dropped",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.  High-profile commentators feared an internal Anthropic…",
-   "published": "2026-12-01T21:07:43.000Z",
-   "badges": [
-    "research"
-   ],
-   "dupes": 1,
-   "score": 0.68,
-   "tier": 2
+   "score": 0.621,
+   "tier": 3
   },
   {
    "id": "bcda3dbe034882243d3a180818caeea78451195d",
@@ -188,8 +336,8 @@
    "tldr": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and…",
    "published": "2026-12-01T10:00:52.000Z",
    "dupes": 1,
-   "score": 0.679,
-   "tier": 2
+   "score": 0.618,
+   "tier": 3
   },
   {
    "id": "d1e5c84e59e957fe1cf56b6a8645a405769ec002",
@@ -203,8 +351,8 @@
    "tldr": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at…",
    "published": "2026-12-01T10:00:47.000Z",
    "dupes": 1,
-   "score": 0.679,
-   "tier": 2
+   "score": 0.618,
+   "tier": 3
   },
   {
    "id": "980f5a5347002d7c0a4305e1f0fe9affd8a6e1eb",
@@ -218,7 +366,7 @@
    "tldr": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth.  To accelerate the calculations behind fusion research,…",
    "published": "2026-12-01T10:00:31.000Z",
    "dupes": 1,
-   "score": 0.679,
+   "score": 0.618,
    "tier": 3
   },
   {
@@ -236,7 +384,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.679,
+   "score": 0.618,
    "tier": 3
   },
   {
@@ -251,7 +399,7 @@
    "tldr": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.",
    "published": "2026-12-01T10:00:08.000Z",
    "dupes": 1,
-   "score": 0.679,
+   "score": 0.618,
    "tier": 3
   },
   {
@@ -266,85 +414,37 @@
    "tldr": ", NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.  In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from…",
    "published": "2026-12-01T10:00:05.000Z",
    "dupes": 1,
-   "score": 0.679,
+   "score": 0.618,
    "tier": 3
   },
   {
-   "id": "63c1a6bc341810061a385a235070268363da717b",
-   "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-   "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
-   "source": "NVIDIA Blog",
+   "id": "79e5fce23dafce56803d63887f4788f679e1bdc8",
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic",
+   "source": "BleepingComputer",
    "org": [
-    "nvidia"
+    "anthropic"
    ],
-   "topic": "compute",
-   "tldr": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks…",
-   "published": "2026-12-01T10:00:04.000Z",
+   "topic": "security",
+   "tldr": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+   "published": "2026-12-01T17:50:15.000Z",
    "dupes": 1,
-   "score": 0.679,
+   "score": 0.615,
    "tier": 3
   },
   {
-   "id": "e16f5a575d89517acd5bf6840346e48c8701ac18",
-   "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-   "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
-   "source": "NVIDIA Blog",
+   "id": "39e5c7060ea29b195ef96fc8d4765384c179c085",
+   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors",
+   "source": "BleepingComputer",
    "org": [
-    "nvidia"
+    "microsoft"
    ],
-   "topic": "compute",
-   "tldr": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding…",
-   "published": "2026-12-01T10:00:02.000Z",
+   "topic": "security",
+   "tldr": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November.",
+   "published": "2026-12-01T20:35:25.000Z",
    "dupes": 1,
-   "score": 0.679,
-   "tier": 3
-  },
-  {
-   "id": "22383b6ebf4ce3593c0bdb1fb6276900ba25286e",
-   "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-   "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological…",
-   "published": "2026-12-01T10:00:02.000Z",
-   "badges": [
-    "oss"
-   ],
-   "dupes": 1,
-   "score": 0.679,
-   "tier": 3
-  },
-  {
-   "id": "9504de5d2f5142407c0ca3150f36aa44924e471b",
-   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-   "source": "The Verge AI",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider.",
-   "published": "2026-12-01T20:45:10.000Z",
-   "dupes": 1,
-   "score": 0.678,
-   "tier": 3
-  },
-  {
-   "id": "71e06904c63814a7611d0704242a9d79836427eb",
-   "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-   "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties",
-   "source": "Ars Technica",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
-   "published": "2026-11-30T18:28:09.000Z",
-   "dupes": 2,
-   "score": 0.675,
+   "score": 0.611,
    "tier": 3
   },
   {
@@ -360,143 +460,25 @@
    "tldr": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.  The…",
    "published": "2026-12-01T16:31:45.000Z",
    "dupes": 1,
-   "score": 0.674,
+   "score": 0.604,
    "tier": 3
   },
   {
-   "id": "1e1be0b6fe0dbd274da7832eb1ca118207218580",
-   "title": "How Nvidia became a money-making machine worth trillions",
-   "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies.  The BBC breaks down its spectacular rise.",
-   "published": "2026-12-01T10:22:28.000Z",
-   "dupes": 1,
-   "score": 0.664,
-   "tier": 3
-  },
-  {
-   "id": "0cc2de195dc9e2af1cb809ce76ff9a627fc396d1",
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-   "published": "2026-12-01T08:40:34.000Z",
-   "dupes": 1,
-   "score": 0.658,
-   "tier": 3
-  },
-  {
-   "id": "a628224de142afe19371cfb74057538bae4359cb",
-   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-   "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+   "id": "5e53e110c5966edd28812242ecfedfe6b68c673a",
+   "title": "Anthropic seemed poised to end privacy — then its research dropped",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
    "source": "The Verge AI",
    "org": [
-    "nvidia",
-    "spacex"
-   ],
-   "topic": "ai",
-   "tldr": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
-   "published": "2026-12-01T14:55:32.000Z",
-   "dupes": 1,
-   "score": 0.651,
-   "tier": 3
-  },
-  {
-   "id": "1acced75487b5ba9ad2b7e575804680a12bd06ee",
-   "title": "Bringing climate risk into focus with GenFocal",
-   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Climate & Sustainability",
-   "published": "2026-11-30T19:25:53.000Z",
-   "dupes": 1,
-   "score": 0.631,
-   "tier": 3
-  },
-  {
-   "id": "2f015bd83c610e4be67a89acce062d2771cb38b7",
-   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "source": "The Hacker News",
-   "org": [
     "anthropic"
    ],
-   "topic": "security",
-   "tldr": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said…",
-   "published": "2026-12-01T02:29:47.000Z",
-   "dupes": 1,
-   "score": 0.62,
-   "tier": 3
-  },
-  {
-   "id": "b3dc7705f74ac97f4fd483eae25a2e47fbb312f8",
-   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes",
-   "source": "BleepingComputer",
-   "org": [
-    "google"
+   "topic": "ai",
+   "tldr": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.  High-profile commentators feared an internal Anthropic…",
+   "published": "2026-12-01T21:07:43.000Z",
+   "badges": [
+    "research"
    ],
-   "topic": "security",
-   "tldr": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking…",
-   "published": "2026-11-30T23:16:29.000Z",
    "dupes": 1,
-   "score": 0.618,
-   "tier": 3
-  },
-  {
-   "id": "72366b3fa03c2c2b39e0104786af43490f672682",
-   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "source": "The Hacker News",
-   "org": [
-    "apple"
-   ],
-   "topic": "security",
-   "tldr": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating…",
-   "published": "2026-12-01T16:50:26.000Z",
-   "dupes": 1,
-   "score": 0.596,
-   "tier": 3
-  },
-  {
-   "id": "39e5c7060ea29b195ef96fc8d4765384c179c085",
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November.",
-   "published": "2026-12-01T20:35:25.000Z",
-   "dupes": 1,
-   "score": 0.59,
-   "tier": 3
-  },
-  {
-   "id": "6badacda304f2df4feb5b3caae0f3e75d36ac5c4",
-   "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-   "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups",
-   "source": "The Robot Report",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "robotics",
-   "tldr": "The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.  The post…",
-   "published": "2026-11-30T21:27:48.000Z",
-   "dupes": 1,
-   "score": 0.582,
+   "score": 0.601,
    "tier": 3
   },
   {
@@ -511,7 +493,52 @@
    "tldr": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA).",
    "published": "2026-12-01T11:56:28.000Z",
    "dupes": 1,
-   "score": 0.57,
+   "score": 0.599,
+   "tier": 3
+  },
+  {
+   "id": "2f015bd83c610e4be67a89acce062d2771cb38b7",
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "source": "The Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "security",
+   "tldr": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said…",
+   "published": "2026-12-01T02:29:47.000Z",
+   "dupes": 1,
+   "score": 0.569,
+   "tier": 3
+  },
+  {
+   "id": "6badacda304f2df4feb5b3caae0f3e75d36ac5c4",
+   "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+   "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups",
+   "source": "The Robot Report",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "robotics",
+   "tldr": "The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.  The post…",
+   "published": "2026-11-30T21:27:48.000Z",
+   "dupes": 1,
+   "score": 0.539,
+   "tier": 3
+  },
+  {
+   "id": "ccc393837954ebe045cae55cb1dd388d84384328",
+   "title": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
+   "url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "gaming",
+   "tldr": "Xbox has reportedly found a buyer for Arkane Studios, after beginning a consultation period in July 2026 as part of broader restructuring.",
+   "published": "2026-12-02T11:09:40.000Z",
+   "dupes": 1,
+   "score": 0.538,
    "tier": 3
   },
   {
@@ -526,7 +553,7 @@
    "tldr": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
    "published": "2026-12-01T21:31:12.000Z",
    "dupes": 1,
-   "score": 0.567,
+   "score": 0.517,
    "tier": 3
   },
   {
@@ -541,7 +568,129 @@
    "tldr": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
    "published": "2026-12-01T20:16:23.000Z",
    "dupes": 1,
-   "score": 0.564,
+   "score": 0.515,
+   "tier": 3
+  },
+  {
+   "id": "4895aa5a5bc0ae7469699a085f1a837d767096fe",
+   "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+   "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.",
+   "published": "2026-11-27T11:49:34.000Z",
+   "dupes": 1,
+   "score": 0.491,
+   "tier": 3
+  },
+  {
+   "id": "7dfbdc2255b5e9bcc872d7f92c64a14dcc4da01c",
+   "title": "69% of Steam users purchase games off-platform; nearly half are buying fewer full-price titles",
+   "url": "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "valve"
+   ],
+   "topic": "gaming",
+   "tldr": "Over two-thirds of Steam users purchase games outside Valve's storefront to save money, and nearly half are buying fewer full-price games than last year.",
+   "published": "2026-12-02T15:30:40.000Z",
+   "dupes": 1,
+   "score": 0.49,
+   "tier": 3
+  },
+  {
+   "id": "d0ca606b6df5e7ab32c4ac8e787e2d2b223577c7",
+   "title": "Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest",
+   "url": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "valve"
+   ],
+   "topic": "gaming",
+   "tldr": "io is launching a festival for new games and demos following the cancellation of February's Steam Next Fest .",
+   "published": "2026-12-02T14:30:40.000Z",
+   "dupes": 1,
+   "score": 0.488,
+   "tier": 3
+  },
+  {
+   "id": "8a1c8c4be8d870a58aa099e0838a6c7673ddc0ff",
+   "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+   "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "sony",
+    "microsoft",
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "Grand Theft Auto 6 accounted for more than 40% of all playtime on PS5 in the US and Xbox Series X/S worldwide during its launch week.",
+   "published": "2026-11-30T18:35:30.000Z",
+   "dupes": 1,
+   "score": 0.474,
+   "tier": 3
+  },
+  {
+   "id": "883203b445b76c59ad20befde1e5a765195e30cc",
+   "title": "\"They cut off everyone else's legs instead of dealing with the actual problem\" – The industry reacts to Valve cancelling Steam Next Fest",
+   "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "valve"
+   ],
+   "topic": "gaming",
+   "tldr": "On Monday, Valve announced that it was cancelling its upcoming Next Fest showcase event on Steam , which was scheduled to take place in February.",
+   "published": "2026-12-01T17:53:20.000Z",
+   "dupes": 1,
+   "score": 0.454,
+   "tier": 3
+  },
+  {
+   "id": "4ce8d1b279b5ea70dde9e33284888aaf6312f272",
+   "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
+   "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites",
+   "source": "Ars Technica · Space",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
+   "published": "2026-11-25T18:22:38.000Z",
+   "dupes": 1,
+   "score": 0.443,
+   "tier": 3
+  },
+  {
+   "id": "72366b3fa03c2c2b39e0104786af43490f672682",
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "source": "The Hacker News",
+   "org": [
+    "apple"
+   ],
+   "topic": "security",
+   "tldr": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating…",
+   "published": "2026-12-01T16:50:26.000Z",
+   "dupes": 1,
+   "score": 0.438,
+   "tier": 3
+  },
+  {
+   "id": "d2139d06df79db51976e4744a40943ed00e70312",
+   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+   "source": "Ars Technica",
+   "org": [
+    "valve"
+   ],
+   "topic": "gaming",
+   "tldr": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+   "published": "2026-11-30T22:19:21.000Z",
+   "dupes": 1,
+   "score": 0.435,
    "tier": 3
   },
   {
@@ -556,7 +705,7 @@
    "tldr": "A job interview, a payment email, a software update.  It's getting harder to tell which parts of a normal workday need a second look.",
    "published": "2026-11-30T15:16:38.000Z",
    "dupes": 1,
-   "score": 0.551,
+   "score": 0.409,
    "tier": 3
   },
   {
@@ -574,7 +723,20 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.506,
+   "score": 0.368,
+   "tier": 3
+  },
+  {
+   "id": "bda92980d792fceb15b81d972c78c4e69fa9ba3e",
+   "title": "Basalt Space: Why we’re here.",
+   "url": "https://spacenews.com/basalt-space-why-were-here",
+   "source": "SpaceNews",
+   "org": [],
+   "topic": "space",
+   "tldr": "Bringing scalable space to market.  It’s been an exciting year for space.",
+   "published": "2026-12-02T14:00:00.000Z",
+   "dupes": 1,
+   "score": 0.368,
    "tier": 3
   },
   {
@@ -589,142 +751,46 @@
    "tldr": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year.",
    "published": "2026-12-01T17:00:05.000Z",
    "dupes": 1,
-   "score": 0.499,
+   "score": 0.363,
    "tier": 3
   },
   {
-   "id": "3885183f32787fc75de247a540aae987362048bf",
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "source": "The Hacker News",
-   "org": [
-    "openai"
-   ],
-   "topic": "security",
-   "tldr": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled…",
-   "published": "2026-11-25T10:43:07.000Z",
-   "dupes": 1,
-   "score": 0.485,
-   "tier": 3
-  },
-  {
-   "id": "4895aa5a5bc0ae7469699a085f1a837d767096fe",
-   "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-   "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.",
-   "published": "2026-11-27T11:49:34.000Z",
-   "dupes": 1,
-   "score": 0.481,
-   "tier": 3
-  },
-  {
-   "id": "27217ba3506ce340bb84e2ca731735816cdb61cd",
-   "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-   "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-   "published": "2026-11-26T09:27:44.000Z",
-   "dupes": 1,
-   "score": 0.465,
-   "tier": 3
-  },
-  {
-   "id": "4ce8d1b279b5ea70dde9e33284888aaf6312f272",
-   "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
-   "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites",
-   "source": "Ars Technica · Space",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
-   "published": "2026-11-25T18:22:38.000Z",
-   "dupes": 1,
-   "score": 0.456,
-   "tier": 3
-  },
-  {
-   "id": "8a1c8c4be8d870a58aa099e0838a6c7673ddc0ff",
-   "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-   "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "sony",
-    "microsoft",
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "Grand Theft Auto 6 accounted for more than 40% of all playtime on PS5 in the US and Xbox Series X/S worldwide during its launch week.",
-   "published": "2026-11-30T18:35:30.000Z",
-   "dupes": 1,
-   "score": 0.456,
-   "tier": 3
-  },
-  {
-   "id": "5497c1e4d2d7b3d14936c0fb2e625441c5592147",
-   "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services…",
-   "published": "2026-11-29T20:17:39.000Z",
-   "dupes": 1,
-   "score": 0.436,
-   "tier": 3
-  },
-  {
-   "id": "883203b445b76c59ad20befde1e5a765195e30cc",
-   "title": "\"They cut off everyone else's legs instead of dealing with the actual problem\" – The industry reacts to Valve cancelling Steam Next Fest",
-   "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "valve"
-   ],
-   "topic": "gaming",
-   "tldr": "On Monday, Valve announced that it was cancelling its upcoming Next Fest showcase event on Steam , which was scheduled to take place in February.",
-   "published": "2026-12-01T17:53:20.000Z",
-   "dupes": 1,
-   "score": 0.436,
-   "tier": 3
-  },
-  {
-   "id": "ac72c4a16c9462f86a54ec87e0ed147257cabd90",
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system",
-   "source": "BleepingComputer",
+   "id": "9ca81f30f091b528c480f85f71ed91b3bc8dd298",
+   "title": "RealSense left one big company. Why is it joining another?",
+   "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another",
+   "source": "The Robot Report",
    "org": [],
-   "topic": "security",
-   "tldr": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools.",
-   "published": "2026-12-01T18:07:57.000Z",
-   "dupes": 2,
-   "score": 0.424,
+   "topic": "robotics",
+   "tldr": "Less than 17 months after spinning out of Intel, RealSense is joining Cognex in a $500 million deal.  RealSense had been preparing for a possible IPO in 2028.",
+   "published": "2026-12-02T13:00:33.000Z",
+   "dupes": 1,
+   "score": 0.349,
    "tier": 3
   },
   {
-   "id": "d2139d06df79db51976e4744a40943ed00e70312",
-   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
-   "source": "Ars Technica",
-   "org": [
-    "valve"
-   ],
-   "topic": "gaming",
-   "tldr": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-   "published": "2026-11-30T22:19:21.000Z",
+   "id": "c11ebe3773b4c5b37b92a0111bc08275c43c7f34",
+   "title": "Shades of Autumn and Winter in Japan",
+   "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+   "published": "2026-12-02T05:01:00.000Z",
    "dupes": 1,
-   "score": 0.405,
+   "score": 0.339,
+   "tier": 3
+  },
+  {
+   "id": "c625cbd4d4f7fa0c60780949d048cf66300175a3",
+   "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+   "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit",
+   "source": "SpaceNews",
+   "org": [],
+   "topic": "space",
+   "tldr": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth…",
+   "published": "2026-12-02T04:08:48.000Z",
+   "dupes": 1,
+   "score": 0.329,
    "tier": 3
   },
   {
@@ -737,7 +803,33 @@
    "tldr": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
    "published": "2026-12-01T21:21:33.000Z",
    "dupes": 1,
-   "score": 0.381,
+   "score": 0.306,
+   "tier": 3
+  },
+  {
+   "id": "81c9ea626aaa33399fc065d7e8fa6252b819c5e5",
+   "title": "China’s new export rules may block US access to robotics hardware",
+   "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+   "source": "Ars Technica",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+   "published": "2026-11-30T22:07:30.000Z",
+   "dupes": 2,
+   "score": 0.303,
+   "tier": 3
+  },
+  {
+   "id": "b5fa571ab1fbc01d0b7cf7e55fe726c0fab59c1c",
+   "title": "Hubble Spots Sea of Stars",
+   "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "An expanse of stars gleams in a rainbow of colors in this Nov.  25, 2026, image from NASA’s Hubble Space Telescope.",
+   "published": "2026-12-01T16:13:32.000Z",
+   "dupes": 1,
+   "score": 0.299,
    "tier": 3
   },
   {
@@ -753,20 +845,7 @@
     "oss"
    ],
    "dupes": 1,
-   "score": 0.371,
-   "tier": 3
-  },
-  {
-   "id": "b5fa571ab1fbc01d0b7cf7e55fe726c0fab59c1c",
-   "title": "Hubble Spots Sea of Stars",
-   "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "An expanse of stars gleams in a rainbow of colors in this Nov.  25, 2026, image from NASA’s Hubble Space Telescope.",
-   "published": "2026-12-01T16:13:32.000Z",
-   "dupes": 1,
-   "score": 0.366,
+   "score": 0.297,
    "tier": 3
   },
   {
@@ -782,20 +861,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.356,
-   "tier": 3
-  },
-  {
-   "id": "81c9ea626aaa33399fc065d7e8fa6252b819c5e5",
-   "title": "China’s new export rules may block US access to robotics hardware",
-   "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
-   "source": "Ars Technica",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-   "published": "2026-11-30T22:07:30.000Z",
-   "dupes": 2,
-   "score": 0.347,
+   "score": 0.29,
    "tier": 3
   },
   {
@@ -808,7 +874,7 @@
    "tldr": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.  The post Proception takes hands-first approach with…",
    "published": "2026-12-01T17:08:29.000Z",
    "dupes": 1,
-   "score": 0.347,
+   "score": 0.279,
    "tier": 3
   },
   {
@@ -821,65 +887,7 @@
    "tldr": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering.  Proteus […] The…",
    "published": "2026-12-01T11:00:00.000Z",
    "dupes": 1,
-   "score": 0.337,
-   "tier": 3
-  },
-  {
-   "id": "170989fec6db6f199d1dfb0aa035416c87f01740",
-   "title": "One week on, here's the impact GTA 6's launch had on the industry so far",
-   "url": "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "GTA 6 has been on sale for a week, and remained the dominant game and talking point across the games industry &ndash; supported, admittedly, by a quiet news week in America due to the Thanksgiving holiday.  Beyond its…",
-   "published": "2026-11-27T16:38:10.000Z",
-   "dupes": 1,
-   "score": 0.326,
-   "tier": 3
-  },
-  {
-   "id": "c711ee86d8bd6a2d702a588dd61b4089a506dc0d",
-   "title": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
-   "url": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "At the Game Republic Awards in Wakefield last night, the indie puzzle adventure Rhell: Warped Worlds and Troubled Times beat off competition from the likes of Grand Theft Auto 6, Lego Batman: Legacy of the Dark Knight,…",
-   "published": "2026-11-27T12:55:20.000Z",
-   "dupes": 1,
-   "score": 0.326,
-   "tier": 3
-  },
-  {
-   "id": "b624c4b3d3132ad99e26d3f498cb1649f5cbe8ac",
-   "title": "Nor’easter Churns Atlantic Waters",
-   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-   "published": "2026-12-01T05:00:00.000Z",
-   "dupes": 1,
-   "score": 0.323,
-   "tier": 3
-  },
-  {
-   "id": "c5b4124f8a24effe90ea87549963fb497c0260be",
-   "title": "\"This was unlike anything else we've ever seen before\" - but GTA 6's success is limited by the console install base, and its future rests on PC",
-   "url": "https://www.gamesindustry.biz/this-was-unlike-anything-else-weve-ever-seen-before-but-gta-6s-success-is-limited-by-the-console-install-base-and-its-future-rests-on-pc",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "That GTA 6 was going to be a hit was never in doubt, and the glowing reviews that arrived as the copies finally unlocked on the 18th ensured it.  79b on the first day , surpassing all expectations.",
-   "published": "2026-11-26T16:53:20.000Z",
-   "dupes": 1,
-   "score": 0.323,
+   "score": 0.278,
    "tier": 3
   },
   {
@@ -892,7 +900,7 @@
    "tldr": "Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.  The post How Generative Bionics built a humanoid robot in six months appeared first on The Robot Report…",
    "published": "2026-12-01T05:34:29.000Z",
    "dupes": 1,
-   "score": 0.303,
+   "score": 0.25,
    "tier": 3
   },
   {
@@ -905,7 +913,7 @@
    "tldr": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.  The post China imposes export controls…",
    "published": "2026-11-30T21:04:29.000Z",
    "dupes": 1,
-   "score": 0.277,
+   "score": 0.234,
    "tier": 3
   },
   {
@@ -918,7 +926,7 @@
    "tldr": "S.  is struggling to build nuclear reactors as quickly as China, but Everstar believes robotics could help close the gap.",
    "published": "2026-11-30T17:35:20.000Z",
    "dupes": 1,
-   "score": 0.268,
+   "score": 0.228,
    "tier": 3
   },
   {
@@ -931,7 +939,7 @@
    "tldr": "GXO didn't disclose which providers it would increase deployments with, but let's take a look at the existing technologies in its portfolio.  The post GXO doubling down on robotics in 2027 appeared first on The Robot…",
    "published": "2026-11-27T13:56:43.000Z",
    "dupes": 1,
-   "score": 0.178,
+   "score": 0.171,
    "tier": 3
   },
   {
@@ -944,20 +952,7 @@
    "tldr": "Etienne Lacroix explains why AI deployment—not just better models—will define the future of industrial automation.  The post How Vention is cutting factory programming from weeks to minutes appeared first on The Robot…",
    "published": "2026-11-25T18:24:42.000Z",
    "dupes": 1,
-   "score": 0.166,
-   "tier": 3
-  },
-  {
-   "id": "8a3f378691e15f1696f6212834e4f20b34d3b471",
-   "title": "FCC should focus on robot security, not country of origin",
-   "url": "https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin",
-   "source": "The Robot Report",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "Where a robot was assembled tells you little about who controls it once it's deployed, writes Brain Corp CEO David Pinn.  The post FCC should focus on robot security, not country of origin appeared first on The Robot…",
-   "published": "2026-11-25T17:00:07.000Z",
-   "dupes": 1,
-   "score": 0.165,
+   "score": 0.163,
    "tier": 3
   }
  ]
