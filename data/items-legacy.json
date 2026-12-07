@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:30:10.139Z",
+ "generated": "2026-12-07T04:28:09.420Z",
  "items": [
   {
    "id": "9365393c5cb822b2396b0d08bd9b01a663cc693e",
@@ -13,7 +13,7 @@
    "tldr": "",
    "published": "2026-12-06T20:21:36.000Z",
    "dupes": 1,
-   "score": 0.626,
+   "score": 0.606,
    "tier": 1
   },
   {
@@ -43,22 +43,7 @@
    "tldr": "",
    "published": "2026-12-06T21:26:22.000Z",
    "dupes": 1,
-   "score": 0.532,
-   "tier": 2
-  },
-  {
-   "id": "36c7f1e7a273fa44ba9d3edaa113730565ef3f43",
-   "title": "Mid-conversation system instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-06T17:08:35.000Z",
-   "dupes": 1,
-   "score": 0.502,
+   "score": 0.495,
    "tier": 2
   },
   {
@@ -74,22 +59,7 @@
    "tldr": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "published": "2026-12-05T09:00:00.000Z",
    "dupes": 1,
-   "score": 0.379,
-   "tier": 2
-  },
-  {
-   "id": "68bf163bbab6a3dcc29fafb492c885a609c90879",
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-03T20:30:54.000Z",
-   "dupes": 1,
-   "score": 0.357,
+   "score": 0.366,
    "tier": 2
   },
   {
@@ -104,22 +74,7 @@
    "tldr": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.  Learn how to request a quote.",
    "published": "2026-12-04T16:00:00.000Z",
    "dupes": 1,
-   "score": 0.341,
-   "tier": 2
-  },
-  {
-   "id": "6c7d117aaa8ba0fcb7505ee00f489d52b74dc320",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "published": "2026-12-04T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.322,
+   "score": 0.334,
    "tier": 2
   },
   {
@@ -137,53 +92,37 @@
     "model"
    ],
    "dupes": 2,
-   "score": 0.322,
-   "tier": 2
-  },
-  {
-   "id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1",
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic",
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.  These flaws are baked into the mathematics of our current…",
-   "published": "2026-12-05T19:49:32.000Z",
-   "dupes": 1,
    "score": 0.321,
    "tier": 2
   },
   {
-   "id": "2f4c9c47f44a3342f5af6677cacf998b8f9beaae",
-   "title": "Commitment tuning: Training reasoning models without annotated rationales",
-   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "General Science",
-   "published": "2026-12-04T16:05:12.000Z",
-   "dupes": 1,
-   "score": 0.316,
-   "tier": 2
-  },
-  {
-   "id": "cf4c73d79350a6dbd65bee887621c5e88a7f5bb1",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
+   "id": "6c7d117aaa8ba0fcb7505ee00f489d52b74dc320",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "source": "OpenAI Blog",
    "org": [
     "openai"
    ],
    "topic": "ai",
-   "tldr": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "published": "2026-12-03T14:00:00.000Z",
+   "tldr": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "published": "2026-12-04T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.315,
+   "score": 0.318,
+   "tier": 2
+  },
+  {
+   "id": "68bf163bbab6a3dcc29fafb492c885a609c90879",
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-03T20:30:54.000Z",
+   "dupes": 1,
+   "score": 0.318,
    "tier": 2
   },
   {
@@ -201,7 +140,22 @@
     "model"
    ],
    "dupes": 2,
-   "score": 0.315,
+   "score": 0.314,
+   "tier": 2
+  },
+  {
+   "id": "cf4c73d79350a6dbd65bee887621c5e88a7f5bb1",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "published": "2026-12-03T14:00:00.000Z",
+   "dupes": 1,
+   "score": 0.313,
    "tier": 2
   },
   {
@@ -216,8 +170,8 @@
    "tldr": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.  We explain what each approach can reveal and where it falls short.",
    "published": "2026-12-03T12:00:00.000Z",
    "dupes": 1,
-   "score": 0.314,
-   "tier": 3
+   "score": 0.312,
+   "tier": 2
   },
   {
    "id": "66a22631f3539625c7f41725cee3e94a8cb8ef53",
@@ -231,8 +185,23 @@
    "tldr": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
    "published": "2026-12-03T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.312,
-   "tier": 3
+   "score": 0.31,
+   "tier": 2
+  },
+  {
+   "id": "2f4c9c47f44a3342f5af6677cacf998b8f9beaae",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+   "source": "Google Research",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "General Science",
+   "published": "2026-12-04T16:05:12.000Z",
+   "dupes": 1,
+   "score": 0.309,
+   "tier": 2
   },
   {
    "id": "f2921a4160401be42a4d31b053a4f89959b12001",
@@ -246,7 +215,7 @@
    "tldr": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
    "published": "2026-12-02T20:00:00.000Z",
    "dupes": 1,
-   "score": 0.308,
+   "score": 0.306,
    "tier": 3
   },
   {
@@ -261,7 +230,7 @@
    "tldr": "The day before a seminar, George Yoshida’s dot spotted an outdated slide.  The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
    "published": "2026-12-02T20:00:00.000Z",
    "dupes": 1,
-   "score": 0.308,
+   "score": 0.306,
    "tier": 3
   },
   {
@@ -276,7 +245,7 @@
    "tldr": "S.  call for faster adoption of NIST’s post-quantum cryptography standards.",
    "published": "2026-12-02T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.305,
+   "score": 0.304,
    "tier": 3
   },
   {
@@ -291,7 +260,7 @@
    "tldr": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
    "published": "2026-12-02T01:05:00.000Z",
    "dupes": 1,
-   "score": 0.304,
+   "score": 0.303,
    "tier": 3
   },
   {
@@ -306,7 +275,7 @@
    "tldr": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
    "published": "2026-12-02T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.304,
+   "score": 0.303,
    "tier": 3
   },
   {
@@ -321,7 +290,7 @@
    "tldr": "2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "published": "2026-12-02T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.304,
+   "score": 0.303,
    "tier": 3
   },
   {
@@ -336,7 +305,7 @@
    "tldr": "Dots are now available with ChatGPT Plus worldwide.  Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
    "published": "2026-12-02T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.304,
+   "score": 0.303,
    "tier": 3
   },
   {
@@ -351,7 +320,7 @@
    "tldr": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
    "published": "2026-12-01T16:30:00.000Z",
    "dupes": 1,
-   "score": 0.303,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -369,7 +338,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.303,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -384,20 +353,7 @@
    "tldr": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
    "published": "2026-12-01T16:58:29.000Z",
    "dupes": 1,
-   "score": 0.303,
-   "tier": 3
-  },
-  {
-   "id": "294380d1fa5d8b939a007dc3485a753b26291856",
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-04T15:30:06.000Z",
-   "dupes": 1,
-   "score": 0.303,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -416,33 +372,32 @@
    "tier": 3
   },
   {
-   "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
-   "title": "People must remain in control of the future",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "source": "OpenAI Blog",
+   "id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge AI",
    "org": [
+    "anthropic",
     "openai"
    ],
    "topic": "ai",
-   "tldr": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-   "published": "2026-11-30T00:00:00.000Z",
+   "tldr": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.  These flaws are baked into the mathematics of our current…",
+   "published": "2026-12-05T19:49:32.000Z",
    "dupes": 1,
-   "score": 0.301,
+   "score": 0.3,
    "tier": 3
   },
   {
-   "id": "e1c113cf7eac76ad208c96511da03cf3b81e804c",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
+   "id": "294380d1fa5d8b939a007dc3485a753b26291856",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face Blog",
+   "org": [],
    "topic": "ai",
-   "tldr": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-   "published": "2026-11-30T00:00:00.000Z",
+   "tldr": "",
+   "published": "2026-12-04T15:30:06.000Z",
    "dupes": 1,
-   "score": 0.301,
+   "score": 0.296,
    "tier": 3
   },
   {
@@ -457,7 +412,7 @@
    "tldr": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.",
    "published": "2026-12-03T23:53:06.000Z",
    "dupes": 1,
-   "score": 0.297,
+   "score": 0.293,
    "tier": 3
   },
   {
@@ -471,21 +426,6 @@
    "topic": "compute",
    "tldr": "The grid is built for rush hour.  Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off.",
    "published": "2026-12-03T23:41:53.000Z",
-   "dupes": 1,
-   "score": 0.297,
-   "tier": 3
-  },
-  {
-   "id": "1ae9b4efe7bd57a7092f2e32b417603bdd285a20",
-   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems.  C.",
-   "published": "2026-12-03T17:43:50.000Z",
    "dupes": 1,
    "score": 0.293,
    "tier": 3
@@ -502,7 +442,22 @@
    "tldr": "Generative AI",
    "published": "2026-12-03T17:11:00.000Z",
    "dupes": 1,
-   "score": 0.292,
+   "score": 0.289,
+   "tier": 3
+  },
+  {
+   "id": "1ae9b4efe7bd57a7092f2e32b417603bdd285a20",
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems.  C.",
+   "published": "2026-12-03T17:43:50.000Z",
+   "dupes": 1,
+   "score": 0.289,
    "tier": 3
   },
   {
@@ -517,22 +472,7 @@
    "tldr": "C.",
    "published": "2026-12-03T16:00:33.000Z",
    "dupes": 1,
-   "score": 0.291,
-   "tier": 3
-  },
-  {
-   "id": "dbb2285f26a4166af3115c22229b367bca84b54e",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "url": "https://huggingface.co/blog/qwen4",
-   "source": "Hugging Face Blog",
-   "org": [
-    "qwen"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-04T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.285,
+   "score": 0.289,
    "tier": 3
   },
   {
@@ -547,7 +487,22 @@
    "tldr": "S.  Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials.",
    "published": "2026-12-02T21:58:18.000Z",
    "dupes": 1,
-   "score": 0.283,
+   "score": 0.282,
+   "tier": 3
+  },
+  {
+   "id": "dbb2285f26a4166af3115c22229b367bca84b54e",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face Blog",
+   "org": [
+    "qwen"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-04T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.281,
    "tier": 3
   },
   {
@@ -562,20 +517,7 @@
    "tldr": "The last few technology waves were digital.  , where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots.",
    "published": "2026-12-02T01:19:00.000Z",
    "dupes": 1,
-   "score": 0.279,
-   "tier": 3
-  },
-  {
-   "id": "c794660dc50f3523f65a417b6a8142d8f4d6634b",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-03T15:55:32.000Z",
-   "dupes": 1,
-   "score": 0.279,
+   "score": 0.278,
    "tier": 3
   },
   {
@@ -635,7 +577,7 @@
    "tldr": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model…",
    "published": "2026-12-01T18:00:22.000Z",
    "dupes": 1,
-   "score": 0.278,
+   "score": 0.277,
    "tier": 3
   },
   {
@@ -777,6 +719,19 @@
    "tier": 3
   },
   {
+   "id": "c794660dc50f3523f65a417b6a8142d8f4d6634b",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-03T15:55:32.000Z",
+   "dupes": 1,
+   "score": 0.276,
+   "tier": 3
+  },
+  {
    "id": "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -786,7 +741,7 @@
    "tldr": "",
    "published": "2026-12-03T05:01:31.000Z",
    "dupes": 1,
-   "score": 0.273,
+   "score": 0.271,
    "tier": 3
   },
   {
@@ -799,7 +754,7 @@
    "tldr": "",
    "published": "2026-12-02T15:06:47.000Z",
    "dupes": 1,
-   "score": 0.269,
+   "score": 0.268,
    "tier": 3
   },
   {
@@ -812,7 +767,7 @@
    "tldr": "",
    "published": "2026-12-02T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.266,
+   "score": 0.265,
    "tier": 3
   },
   {
@@ -829,21 +784,6 @@
    "tier": 3
   },
   {
-   "id": "b9352a732319cd1c407d4c0b2ed2471b416bbf4b",
-   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
-   "source": "Microsoft Research",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "ai",
-   "tldr": "When AI “forgets,” is the information really gone?  Standard tests can suggest an AI model has successfully forgotten specific information.",
-   "published": "2026-11-30T17:00:54.000Z",
-   "dupes": 1,
-   "score": 0.264,
-   "tier": 3
-  },
-  {
    "id": "e093bb0035b60f222f07e3c1578c99d7e55d2814",
    "title": "State of Open Source on Hugging Face: Fall 2026",
    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -857,6 +797,21 @@
    ],
    "dupes": 1,
    "score": 0.264,
+   "tier": 3
+  },
+  {
+   "id": "b9352a732319cd1c407d4c0b2ed2471b416bbf4b",
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+   "source": "Microsoft Research",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "ai",
+   "tldr": "When AI “forgets,” is the information really gone?  Standard tests can suggest an AI model has successfully forgotten specific information.",
+   "published": "2026-11-30T17:00:54.000Z",
+   "dupes": 1,
+   "score": 0.263,
    "tier": 3
   },
   {
@@ -896,6 +851,19 @@
    "published": "2026-11-30T11:16:32.000Z",
    "dupes": 1,
    "score": 0.263,
+   "tier": 3
+  },
+  {
+   "id": "a9a9d5e638d8397edfced50f87e753ad404e3ac3",
+   "title": "Silicon Valley, is this your king?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "source": "The Verge AI",
+   "org": [],
+   "topic": "compute",
+   "tldr": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…",
+   "published": "2026-12-03T23:15:00.000Z",
+   "dupes": 1,
+   "score": 0.218,
    "tier": 3
   }
  ]
