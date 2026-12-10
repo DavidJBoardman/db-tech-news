@@ -1,36 +1,257 @@
 {
- "generated": "2026-12-10T05:09:21.656Z",
+ "generated": "2026-12-10T21:08:24.392Z",
  "items": [
+  {
+   "id": "5aae65ec66046d4878a8003cc0a8e2733ce3b278",
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion",
+   "source": "Hacker News",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-10T19:11:45.000Z",
+   "dupes": 2,
+   "score": 0.654,
+   "tier": 1
+  },
+  {
+   "id": "c75683e9a0581ff00ca18d71c76445a13a3dbb1c",
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "source": "Hacker News",
+   "org": [
+    "qwen"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-10T12:50:21.000Z",
+   "dupes": 1,
+   "score": 0.604,
+   "tier": 2
+  },
+  {
+   "id": "2ec9060bd9533f2e2cfb0b928f018c2ac51fecb9",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+   "source": "Google DeepMind",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-10T17:06:40.000Z",
+   "dupes": 1,
+   "score": 0.6,
+   "tier": 2
+  },
+  {
+   "id": "d144f5d457deb607ddcac7126d02117215e1c597",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-10T19:15:09.000Z",
+   "dupes": 1,
+   "score": 0.588,
+   "tier": 2
+  },
+  {
+   "id": "943cb21e642c292e36285b0a1774e2961da3546c",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+   "source": "Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-10T17:17:34.000Z",
+   "dupes": 1,
+   "score": 0.579,
+   "tier": 2
+  },
+  {
+   "id": "6038bf24f14a4bd6e1b6dee62430b5c5dd220ce3",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.  The goal is to help stalled housing projects in San Francisco break ground.",
+   "published": "2026-12-10T15:00:00.000Z",
+   "dupes": 1,
+   "score": 0.576,
+   "tier": 2
+  },
+  {
+   "id": "1112027d5901b6f1dfea35c8c3f63382b87eaa06",
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
+   "published": "2026-12-10T17:00:35.000Z",
+   "dupes": 1,
+   "score": 0.574,
+   "tier": 2
+  },
+  {
+   "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.  Learn how to secure your account, manage data, and report concerns.",
+   "published": "2026-12-10T14:00:00.000Z",
+   "dupes": 1,
+   "score": 0.566,
+   "tier": 2
+  },
+  {
+   "id": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+   "source": "Google DeepMind",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "published": "2026-12-10T13:59:25.000Z",
+   "dupes": 1,
+   "score": 0.566,
+   "tier": 2
+  },
+  {
+   "id": "869e6acd58c424dabb2d55096acbc5bce9f8b937",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "published": "2026-12-10T12:00:00.000Z",
+   "dupes": 1,
+   "score": 0.546,
+   "tier": 2
+  },
+  {
+   "id": "cf110853a2fa5f5342af3fc74d0b6cb78a0e20e6",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "source": "Hugging Face Blog",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-10T15:05:52.000Z",
+   "dupes": 1,
+   "score": 0.54,
+   "tier": 2
+  },
+  {
+   "id": "d02666a7309a68d7750798fd2c2d59a182dbfcb5",
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "source": "The Verge AI",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says.  The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher…",
+   "published": "2026-12-10T19:29:32.000Z",
+   "dupes": 1,
+   "score": 0.528,
+   "tier": 2
+  },
+  {
+   "id": "f21ee4ef23ad2b695910d91973174b5a079daf87",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.  2 Astra matched expert results on some simpler molecular structures.",
+   "published": "2026-12-10T08:00:00.000Z",
+   "dupes": 1,
+   "score": 0.511,
+   "tier": 2
+  },
   {
    "id": "177911766bc54539ce92f11b29dc163eac260c00",
    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "source": "Hacker News",
+   "source": "HN · Kimi",
    "org": [
-    "anthropic",
-    "moonshot"
+    "moonshot",
+    "anthropic"
    ],
    "topic": "ai",
    "tldr": "",
    "published": "2026-12-09T18:24:12.000Z",
-   "dupes": 3,
-   "score": 0.695,
-   "tier": 1
+   "dupes": 2,
+   "score": 0.497,
+   "tier": 3
   },
   {
-   "id": "e48dacd50913994f1ae318a049d24149d3f12e22",
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-   "url": "https://github.com/facebookresearch/universal-brain",
-   "source": "Hacker News",
+   "id": "2a964702e794a8be1895eac35ac180cd2348a0c7",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-10T09:18:08.000Z",
+   "dupes": 1,
+   "score": 0.484,
+   "tier": 3
+  },
+  {
+   "id": "f85277cb2d32998babcb02bc05958fc4d16b241e",
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "source": "The Verge AI",
    "org": [
-    "meta"
+    "anthropic"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-10T02:39:35.000Z",
+   "tldr": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of…",
+   "published": "2026-12-10T15:00:00.000Z",
    "dupes": 1,
-   "score": 0.552,
-   "tier": 2
+   "score": 0.476,
+   "tier": 3
+  },
+  {
+   "id": "85003d960b91438fac349af3dfe020178f5479e3",
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "source": "The Verge AI",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini.  The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few…",
+   "published": "2026-12-10T14:00:00.000Z",
+   "dupes": 1,
+   "score": 0.466,
+   "tier": 3
   },
   {
    "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
@@ -45,23 +266,47 @@
    "tldr": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
    "published": "2026-12-09T18:00:00.000Z",
    "dupes": 1,
-   "score": 0.528,
-   "tier": 2
+   "score": 0.423,
+   "tier": 3
   },
   {
-   "id": "31333bd81bd680c654ecf4f69e292d92b6feeb22",
-   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-   "source": "Hacker News",
-   "org": [
-    "nvidia"
-   ],
+   "id": "349bca1a08ccae4750869ac2efe2355382531a88",
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "source": "Hugging Face Blog",
+   "org": [],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-10T00:38:34.000Z",
+   "published": "2026-12-10T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.527,
-   "tier": 2
+   "score": 0.418,
+   "tier": 3
+  },
+  {
+   "id": "f213d469e56914e67e9fca0f1edeb6e7c02f27c5",
+   "title": "Accelerating Color’s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-10T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.418,
+   "tier": 3
+  },
+  {
+   "id": "3b535143f8aa33bc44c798f049e90717e4160e43",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-10T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.418,
+   "tier": 3
   },
   {
    "id": "cb517d005a3843494079baa49b6d82d91621f321",
@@ -75,8 +320,8 @@
    "tldr": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
    "published": "2026-12-09T16:00:00.000Z",
    "dupes": 1,
-   "score": 0.511,
-   "tier": 2
+   "score": 0.414,
+   "tier": 3
   },
   {
    "id": "4fd2cc89ad01d2aa62c6bd0edfe553e40f06785b",
@@ -90,51 +335,8 @@
    "tldr": "",
    "published": "2026-12-09T19:14:53.000Z",
    "dupes": 1,
-   "score": 0.501,
-   "tier": 2
-  },
-  {
-   "id": "7f620094f3e091db99b879a914364ba3e321a122",
-   "title": "Anthropic announces Explore, a Claude artifacts app store",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-09T21:50:25.000Z",
-   "dupes": 1,
-   "score": 0.5,
-   "tier": 2
-  },
-  {
-   "id": "ea9365aaf40a5383d5aa430ca30bbab0f1cc76fd",
-   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-09T17:04:49.000Z",
-   "dupes": 1,
-   "score": 0.482,
-   "tier": 2
-  },
-  {
-   "id": "ec8b3cc9d965d33f3e0815c0dad9351867d88c0a",
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account…",
-   "published": "2026-12-09T23:19:04.000Z",
-   "dupes": 1,
-   "score": 0.48,
-   "tier": 2
+   "score": 0.392,
+   "tier": 3
   },
   {
    "id": "e76431827bf285bad09ae573485af7883f9380b9",
@@ -148,23 +350,36 @@
    "tldr": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.  Explore the findings, methodology and limits.",
    "published": "2026-12-09T09:00:00.000Z",
    "dupes": 1,
-   "score": 0.461,
-   "tier": 2
+   "score": 0.387,
+   "tier": 3
   },
   {
-   "id": "05cea067717200d7806e7f2c1042d9a301dabe09",
-   "title": "Google is rolling out its Gemini AI agent for work",
-   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "id": "ea9365aaf40a5383d5aa430ca30bbab0f1cc76fd",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-09T17:04:49.000Z",
+   "dupes": 1,
+   "score": 0.381,
+   "tier": 3
+  },
+  {
+   "id": "ec8b3cc9d965d33f3e0815c0dad9351867d88c0a",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
    "source": "The Verge AI",
    "org": [
-    "google"
+    "openai"
    ],
    "topic": "ai",
-   "tldr": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will…",
-   "published": "2026-12-09T14:30:00.000Z",
+   "tldr": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account…",
+   "published": "2026-12-09T23:19:04.000Z",
    "dupes": 1,
-   "score": 0.399,
-   "tier": 2
+   "score": 0.351,
+   "tier": 3
   },
   {
    "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
@@ -178,23 +393,8 @@
    "tldr": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
    "published": "2026-12-08T18:00:00.000Z",
    "dupes": 1,
-   "score": 0.39,
-   "tier": 2
-  },
-  {
-   "id": "dd694cc3ffee148b510ccad6a6c2a62114cdd064",
-   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Climate & Sustainability",
-   "published": "2026-12-08T22:34:04.000Z",
-   "dupes": 1,
-   "score": 0.383,
-   "tier": 2
+   "score": 0.349,
+   "tier": 3
   },
   {
    "id": "dae8af6d855396c032214894da485b404d65cd67",
@@ -208,20 +408,7 @@
    "tldr": "",
    "published": "2026-12-08T14:20:38.000Z",
    "dupes": 1,
-   "score": 0.379,
-   "tier": 3
-  },
-  {
-   "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "url": "https://huggingface.co/blog/recall-eval",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-09T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.376,
+   "score": 0.342,
    "tier": 3
   },
   {
@@ -236,35 +423,22 @@
    "tldr": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
    "published": "2026-12-08T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.362,
+   "score": 0.333,
    "tier": 3
   },
   {
-   "id": "7f54199f24ceec73f9bb1374f9def4cabc66910c",
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "url": "https://huggingface.co/blog/allenai/specter3",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-08T20:06:21.000Z",
-   "dupes": 1,
-   "score": 0.361,
-   "tier": 3
-  },
-  {
-   "id": "c04126a69788601ab008c235c5e55875e051c3f4",
-   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
-   "source": "NVIDIA Blog",
+   "id": "dd694cc3ffee148b510ccad6a6c2a62114cdd064",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
+   "source": "Google Research",
    "org": [
-    "nvidia"
+    "google"
    ],
-   "topic": "compute",
-   "tldr": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps…",
-   "published": "2026-12-08T16:12:03.000Z",
+   "topic": "ai",
+   "tldr": "Climate & Sustainability",
+   "published": "2026-12-08T22:34:04.000Z",
    "dupes": 1,
-   "score": 0.359,
+   "score": 0.333,
    "tier": 3
   },
   {
@@ -279,63 +453,48 @@
    "tldr": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.  OpenAI engineers will continue working with the investment firm’s teams.",
    "published": "2026-12-08T05:00:00.000Z",
    "dupes": 1,
-   "score": 0.355,
+   "score": 0.33,
    "tier": 3
   },
   {
-   "id": "68bf163bbab6a3dcc29fafb492c885a609c90879",
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-03T20:30:54.000Z",
-   "dupes": 1,
-   "score": 0.338,
-   "tier": 3
-  },
-  {
-   "id": "7f97220b93e464e8c8ef72373cc7e55a298c3a96",
-   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "In many ways, the new industrial revolution underway can seem like something from a distant future.  Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.",
-   "published": "2026-12-07T23:05:46.000Z",
-   "dupes": 1,
-   "score": 0.319,
-   "tier": 3
-  },
-  {
-   "id": "cda57030a0e50e9fb30d035a7e19c8a61be434de",
-   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Researchers are best equipped to solve the problems that have long stumped their fields.  At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own…",
-   "published": "2026-12-07T22:09:17.000Z",
-   "dupes": 1,
-   "score": 0.317,
-   "tier": 3
-  },
-  {
-   "id": "58b934a41ffdc68851c661390f6a25642f0db6b1",
-   "title": "Post-quantum SSH on the Hub",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
    "source": "Hugging Face Blog",
    "org": [],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-08T00:00:00.000Z",
+   "published": "2026-12-09T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.324,
+   "tier": 3
+  },
+  {
+   "id": "c04126a69788601ab008c235c5e55875e051c3f4",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps…",
+   "published": "2026-12-08T16:12:03.000Z",
+   "dupes": 1,
+   "score": 0.321,
+   "tier": 3
+  },
+  {
+   "id": "05cea067717200d7806e7f2c1042d9a301dabe09",
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "source": "The Verge AI",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will…",
+   "published": "2026-12-09T14:30:00.000Z",
    "dupes": 1,
    "score": 0.308,
    "tier": 3
@@ -353,25 +512,7 @@
    "tldr": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "published": "2026-12-05T09:00:00.000Z",
    "dupes": 1,
-   "score": 0.304,
-   "tier": 3
-  },
-  {
-   "id": "e94cbfe696748877c9087663c4672caf298f6d86",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.  In its announcement, Anthropic says it's updating its usage policy in light of recent…",
-   "published": "2026-12-08T21:31:00.000Z",
-   "badges": [
-    "research"
-   ],
-   "dupes": 1,
-   "score": 0.303,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -386,7 +527,7 @@
    "tldr": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.  Learn how to request a quote.",
    "published": "2026-12-04T16:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -405,139 +546,46 @@
    "tier": 3
   },
   {
-   "id": "ec02305e0a9f653f902d59c1f46764504f499b78",
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.  We explain what each approach can reveal and where it falls short.",
-   "published": "2026-12-03T12:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 3
-  },
-  {
-   "id": "cf4c73d79350a6dbd65bee887621c5e88a7f5bb1",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "published": "2026-12-03T14:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 3
-  },
-  {
-   "id": "66a22631f3539625c7f41725cee3e94a8cb8ef53",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-   "published": "2026-12-03T08:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 3
-  },
-  {
-   "id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4",
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "source": "The Verge AI",
+   "id": "7f97220b93e464e8c8ef72373cc7e55a298c3a96",
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+   "source": "NVIDIA Blog",
    "org": [
     "nvidia"
    ],
    "topic": "compute",
-   "tldr": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
-   "published": "2026-12-08T19:40:46.000Z",
+   "tldr": "In many ways, the new industrial revolution underway can seem like something from a distant future.  Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.",
+   "published": "2026-12-07T23:05:46.000Z",
    "dupes": 1,
-   "score": 0.296,
+   "score": 0.299,
    "tier": 3
   },
   {
-   "id": "4904b6c2b0b1d71050b02a53b846d7fdfa1046f2",
-   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "source": "The Verge AI",
+   "id": "cda57030a0e50e9fb30d035a7e19c8a61be434de",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+   "source": "NVIDIA Blog",
    "org": [
-    "microsoft"
+    "nvidia"
    ],
-   "topic": "ai",
-   "tldr": "\" The response, he said, should be swift legislative action as Congress' balance of power shifts.",
-   "published": "2026-12-08T18:21:20.000Z",
+   "topic": "compute",
+   "tldr": "Researchers are best equipped to solve the problems that have long stumped their fields.  At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own…",
+   "published": "2026-12-07T22:09:17.000Z",
    "dupes": 1,
-   "score": 0.292,
+   "score": 0.298,
    "tier": 3
   },
   {
-   "id": "6ba31eae9ec854e0f360151ac9d24bf4302ca1c2",
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "source": "The Verge AI",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app.  As part of the changes, you can now build a \"custom style\" to use with images and make…",
-   "published": "2026-12-08T17:00:00.000Z",
-   "dupes": 1,
-   "score": 0.287,
-   "tier": 3
-  },
-  {
-   "id": "e3773e5db6a60d4cf6a7eb5e131607e2ea197764",
-   "title": "New model on Hugging Face: google/magenta-realtime-3",
-   "url": "https://huggingface.co/google/magenta-realtime-3",
-   "source": "HF · Google",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-07T16:20:48.000Z",
-   "badges": [
-    "model"
-   ],
-   "dupes": 1,
-   "score": 0.284,
-   "tier": 3
-  },
-  {
-   "id": "538d73ca52941c080f5f2d2f000cdf60c7e6d2a4",
-   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-   "source": "Meta Newsroom",
-   "org": [
-    "meta"
-   ],
-   "topic": "ai",
-   "tldr": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it…",
-   "published": "2026-12-07T14:00:55.000Z",
-   "dupes": 1,
-   "score": 0.281,
-   "tier": 3
-  },
-  {
-   "id": "40bcf391c440e771379a473000aa00c65b8a0037",
-   "title": "Harness Adapters for All, Now!",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "id": "58b934a41ffdc68851c661390f6a25642f0db6b1",
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
    "source": "Hugging Face Blog",
    "org": [],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-07T00:00:00.000Z",
+   "published": "2026-12-08T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.28,
+   "score": 0.287,
    "tier": 3
   },
   {
@@ -551,21 +599,6 @@
    "topic": "ai",
    "tldr": "General Science",
    "published": "2026-12-04T16:05:00.000Z",
-   "dupes": 1,
-   "score": 0.277,
-   "tier": 3
-  },
-  {
-   "id": "9d51c1bcf21378c6f1d8bc7c9f3aec569504a558",
-   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Generative AI",
-   "published": "2026-12-03T17:11:00.000Z",
    "dupes": 1,
    "score": 0.276,
    "tier": 3
@@ -601,33 +634,49 @@
    "tier": 3
   },
   {
-   "id": "1ae9b4efe7bd57a7092f2e32b417603bdd285a20",
-   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems.  C.",
-   "published": "2026-12-03T17:43:50.000Z",
+   "id": "40bcf391c440e771379a473000aa00c65b8a0037",
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-07T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.276,
+   "score": 0.272,
    "tier": 3
   },
   {
-   "id": "089844061e017c99f1578f15b3f7fc955d42d335",
-   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-   "source": "NVIDIA Blog",
+   "id": "e3773e5db6a60d4cf6a7eb5e131607e2ea197764",
+   "title": "New model on Hugging Face: google/magenta-realtime-3",
+   "url": "https://huggingface.co/google/magenta-realtime-3",
+   "source": "HF · Google",
    "org": [
-    "nvidia"
+    "google"
    ],
-   "topic": "compute",
-   "tldr": "C.",
-   "published": "2026-12-03T16:00:33.000Z",
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-07T16:20:48.000Z",
+   "badges": [
+    "model"
+   ],
    "dupes": 1,
-   "score": 0.276,
+   "score": 0.268,
+   "tier": 3
+  },
+  {
+   "id": "538d73ca52941c080f5f2d2f000cdf60c7e6d2a4",
+   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+   "source": "Meta Newsroom",
+   "org": [
+    "meta"
+   ],
+   "topic": "ai",
+   "tldr": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it…",
+   "published": "2026-12-07T14:00:55.000Z",
+   "dupes": 1,
+   "score": 0.267,
    "tier": 3
   },
   {
@@ -640,7 +689,7 @@
    "tldr": "",
    "published": "2026-12-04T15:30:06.000Z",
    "dupes": 1,
-   "score": 0.265,
+   "score": 0.264,
    "tier": 3
   },
   {
@@ -655,7 +704,25 @@
    "tldr": "",
    "published": "2026-12-04T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.264,
+   "score": 0.263,
+   "tier": 3
+  },
+  {
+   "id": "e94cbfe696748877c9087663c4672caf298f6d86",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.  In its announcement, Anthropic says it's updating its usage policy in light of recent…",
+   "published": "2026-12-08T21:31:00.000Z",
+   "badges": [
+    "research"
+   ],
+   "dupes": 1,
+   "score": 0.256,
    "tier": 3
   },
   {
@@ -670,7 +737,7 @@
    "tldr": "",
    "published": "2026-12-07T08:28:33.000Z",
    "dupes": 1,
-   "score": 0.253,
+   "score": 0.232,
    "tier": 3
   }
  ]
