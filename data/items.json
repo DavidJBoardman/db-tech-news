@@ -1,20 +1,67 @@
 {
- "generated": "2026-12-09T14:26:52.581Z",
+ "generated": "2026-12-10T05:09:16.064Z",
  "items": [
   {
-   "id": "7007220c7cf3d94bb923f6da5839c9501492410a",
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
-   "source": "Krebs on Security",
+   "id": "177911766bc54539ce92f11b29dc163eac260c00",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "source": "Hacker News",
    "org": [
-    "microsoft"
+    "anthropic",
+    "moonshot"
    ],
-   "topic": "security",
-   "tldr": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.  The software giant also warned that attackers are exploiting a…",
-   "published": "2026-12-09T00:42:14.000Z",
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-09T18:24:12.000Z",
    "dupes": 3,
-   "score": 0.773,
+   "score": 0.819,
    "tier": 1
+  },
+  {
+   "id": "31333bd81bd680c654ecf4f69e292d92b6feeb22",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+   "source": "TechCrunch",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "published": "2026-12-10T00:38:14.000Z",
+   "dupes": 2,
+   "score": 0.766,
+   "tier": 2
+  },
+  {
+   "id": "7cd768f9859ac2d58a6857a9de9351f542348634",
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Huang's conduct has led to several investigations into Nvidia's operations.",
+   "published": "2026-12-10T03:59:52.000Z",
+   "dupes": 1,
+   "score": 0.709,
+   "tier": 2
+  },
+  {
+   "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai",
+    "moonshot"
+   ],
+   "topic": "ai",
+   "tldr": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "published": "2026-12-09T18:00:00.000Z",
+   "dupes": 1,
+   "score": 0.697,
+   "tier": 2
   },
   {
    "id": "59bc80f4710b14f7dcd621e89521dfb70da6f69e",
@@ -28,161 +75,355 @@
    "tldr": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday.",
    "published": "2026-12-09T11:56:28.000Z",
    "dupes": 2,
-   "score": 0.75,
+   "score": 0.69,
    "tier": 2
   },
   {
-   "id": "6a1a50f2d4c2555346291a3e2a7170f3b4c3793b",
-   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
+   "id": "cb517d005a3843494079baa49b6d82d91621f321",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI Blog",
    "org": [
-    "anthropic"
+    "openai"
    ],
    "topic": "ai",
-   "tldr": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-   "published": "2026-12-09T13:08:04.000Z",
+   "tldr": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "published": "2026-12-09T16:00:00.000Z",
    "dupes": 1,
-   "score": 0.708,
+   "score": 0.689,
    "tier": 2
   },
   {
-   "id": "a05fdcb076a8a77fd33904b383c754aadb08fd37",
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+   "id": "632d89193a91786316dcd93e8087937bbb6e1cb3",
+   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+   "source": "Ars Technica",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+   "published": "2026-12-09T21:15:28.000Z",
+   "dupes": 1,
+   "score": 0.686,
+   "tier": 2
+  },
+  {
+   "id": "f4d0bb4938f25005f01da82093b5daf35fb150c8",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
    "source": "TechCrunch",
    "org": [
-    "anthropic"
+    "nvidia"
    ],
-   "topic": "ai",
-   "tldr": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-   "published": "2026-12-08T19:45:07.000Z",
-   "badges": [
-    "research"
-   ],
-   "dupes": 2,
-   "score": 0.693,
-   "tier": 2
-  },
-  {
-   "id": "8fcd4e9e082365d4aca07eb6fb242ecc23febd05",
-   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals.",
-   "published": "2026-12-09T09:00:37.000Z",
+   "topic": "compute",
+   "tldr": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+   "published": "2026-12-09T21:48:56.000Z",
    "dupes": 1,
    "score": 0.681,
    "tier": 2
   },
   {
-   "id": "88d5387b9160d5d7158e6e94295d3da3e9fcfde3",
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "id": "4fd2cc89ad01d2aa62c6bd0edfe553e40f06785b",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source": "Hugging Face Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-09T19:14:53.000Z",
+   "dupes": 1,
+   "score": 0.678,
+   "tier": 2
+  },
+  {
+   "id": "21d39f33b595f9bf1e4a1178e907791aae018990",
+   "title": "Microsoft finally addresses years of complaints about Windows Search",
+   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search",
+   "source": "Ars Technica · Gadgets",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "compute",
+   "tldr": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+   "published": "2026-12-09T22:18:23.000Z",
+   "dupes": 1,
+   "score": 0.675,
+   "tier": 2
+  },
+  {
+   "id": "7007220c7cf3d94bb923f6da5839c9501492410a",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+   "source": "Krebs on Security",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.  The software giant also warned that attackers are exploiting a…",
+   "published": "2026-12-09T00:42:14.000Z",
+   "dupes": 2,
+   "score": 0.672,
+   "tier": 2
+  },
+  {
+   "id": "0e8074df34c83910aa9e4496acdc5440ad448660",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+   "source": "TechCrunch",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Anthropic is also releasing a curated page of public artifacts.",
+   "published": "2026-12-09T19:00:00.000Z",
+   "dupes": 1,
+   "score": 0.669,
+   "tier": 2
+  },
+  {
+   "id": "7f620094f3e091db99b879a914364ba3e321a122",
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
    "source": "Hacker News",
    "org": [
     "anthropic"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-08T14:48:53.000Z",
+   "published": "2026-12-09T21:50:25.000Z",
    "dupes": 1,
-   "score": 0.67,
+   "score": 0.668,
    "tier": 2
   },
   {
-   "id": "134cf6f58fbcfa18a922c689b35ec41a1bb02ed9",
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "source": "The Hacker News",
+   "id": "8cafeb454f89c51807ee4c0bca3ac56ad0339fd9",
+   "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
+   "source": "NASA",
    "org": [
-    "microsoft"
+    "nasa"
    ],
-   "topic": "security",
-   "tldr": "NET enabled.  Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates.",
-   "published": "2026-12-09T06:42:54.000Z",
+   "topic": "space",
+   "tldr": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality…",
+   "published": "2026-12-09T23:16:19.000Z",
    "dupes": 1,
-   "score": 0.663,
-   "tier": 2
+   "score": 0.668,
+   "tier": 3
   },
   {
-   "id": "694b664bacc6069a80c87554c36b3dd83e4dec6a",
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.  Of these vulnerabilities, 811…",
-   "published": "2026-12-09T06:22:36.000Z",
-   "dupes": 1,
-   "score": 0.662,
-   "tier": 2
-  },
-  {
-   "id": "dd694cc3ffee148b510ccad6a6c2a62114cdd064",
-   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
-   "source": "Google Research",
+   "id": "a92b7a7e4d3b7850bd278ba992283c99da463865",
+   "title": "Google will spin up quantum computer at MIT in 2028",
+   "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028",
+   "source": "Ars Technica · Gadgets",
    "org": [
     "google"
    ],
-   "topic": "ai",
-   "tldr": "Climate & Sustainability",
-   "published": "2026-12-08T22:34:04.000Z",
+   "topic": "compute",
+   "tldr": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+   "published": "2026-12-09T20:36:12.000Z",
    "dupes": 1,
-   "score": 0.658,
-   "tier": 2
+   "score": 0.668,
+   "tier": 3
   },
   {
-   "id": "dae8af6d855396c032214894da485b404d65cd67",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-   "source": "Google DeepMind",
+   "id": "e76431827bf285bad09ae573485af7883f9380b9",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "OpenAI Blog",
    "org": [
-    "google"
+    "openai"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-08T14:20:38.000Z",
+   "tldr": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.  Explore the findings, methodology and limits.",
+   "published": "2026-12-09T09:00:00.000Z",
    "dupes": 1,
-   "score": 0.653,
-   "tier": 2
+   "score": 0.665,
+   "tier": 3
   },
   {
-   "id": "a60ac911e7b4b36d59e3e0e931ff4629469f06a0",
-   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+   "id": "60bb70f3615e23e2ef80930f4896220e75013483",
+   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+   "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+   "published": "2026-12-09T17:45:48.000Z",
+   "dupes": 1,
+   "score": 0.664,
+   "tier": 3
+  },
+  {
+   "id": "5c362c3d49b56d6da467482cfbf49cf878c3a1cc",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
    "source": "TechCrunch",
    "org": [
-    "microsoft"
+    "google",
+    "meta"
    ],
    "topic": "ai",
-   "tldr": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.  It is calling for immediate regulation of AI labs…",
-   "published": "2026-12-08T23:06:51.000Z",
+   "tldr": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+   "published": "2026-12-09T17:50:19.000Z",
    "dupes": 1,
-   "score": 0.649,
-   "tier": 2
+   "score": 0.664,
+   "tier": 3
   },
   {
-   "id": "75868dfac9d314462c54fe16f2ef93082c4e1477",
-   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-   "source": "Ars Technica",
+   "id": "4b1864f487e59a44f5bd143621304aff8853d2a4",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+   "source": "TechCrunch",
    "org": [
-    "microsoft"
+    "openai",
+    "apple"
    ],
    "topic": "ai",
-   "tldr": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-   "published": "2026-12-08T19:44:47.000Z",
+   "tldr": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+   "published": "2026-12-09T17:47:47.000Z",
    "dupes": 1,
-   "score": 0.646,
-   "tier": 2
+   "score": 0.664,
+   "tier": 3
+  },
+  {
+   "id": "788380aa0e78c453b8f0949f981c3a9fb0c80e44",
+   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "i.  solutions Inc.",
+   "published": "2026-12-09T21:58:09.000Z",
+   "dupes": 1,
+   "score": 0.662,
+   "tier": 3
+  },
+  {
+   "id": "ec2452d71ae6ee1f9e2b75bee035f48a303cf724",
+   "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+   "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission",
+   "source": "Ars Technica",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "\"There is a time for many words, and there is also a time for sleep.\"",
+   "published": "2026-12-09T23:04:03.000Z",
+   "dupes": 1,
+   "score": 0.659,
+   "tier": 3
+  },
+  {
+   "id": "7ece3d6cf9001d747382c6fd5797d6f9a2596e24",
+   "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+   "published": "2026-12-09T20:41:16.000Z",
+   "dupes": 1,
+   "score": 0.657,
+   "tier": 3
+  },
+  {
+   "id": "ec8b3cc9d965d33f3e0815c0dad9351867d88c0a",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge AI",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account…",
+   "published": "2026-12-09T23:19:04.000Z",
+   "dupes": 1,
+   "score": 0.655,
+   "tier": 3
+  },
+  {
+   "id": "28e1d7193df9f187b2a97a46602eb347053a7470",
+   "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida.  This is the second SLS (Space Launch System) rocket NASA will send to…",
+   "published": "2026-12-09T19:47:42.000Z",
+   "dupes": 1,
+   "score": 0.654,
+   "tier": 3
+  },
+  {
+   "id": "04249cbcf0908680ca261bbe2884a99a98f651f9",
+   "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
+   "published": "2026-12-09T19:46:11.000Z",
+   "dupes": 1,
+   "score": 0.654,
+   "tier": 3
+  },
+  {
+   "id": "8f15e3915103dea7cafd9ff974c2b531de2dcf68",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+   "source": "TechCrunch",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Google has launched its own breed of cute little AI helpers.",
+   "published": "2026-12-09T14:30:00.000Z",
+   "dupes": 1,
+   "score": 0.652,
+   "tier": 3
+  },
+  {
+   "id": "8c0c2710403969887abb2c3dcb8318578b2060c8",
+   "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "The future of space exploration is taking shape in Houston.  The Texas A&M University Space Institute opened on Nov.",
+   "published": "2026-12-09T19:26:45.000Z",
+   "dupes": 1,
+   "score": 0.652,
+   "tier": 3
+  },
+  {
+   "id": "d07a6ffa864ef55d91af90b6ae7c559c3e77517c",
+   "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday.",
+   "published": "2026-12-09T18:14:54.000Z",
+   "dupes": 1,
+   "score": 0.648,
+   "tier": 3
   },
   {
    "id": "05b0e2c9693ed235f32846a30e4110d9df608dc1",
@@ -196,8 +437,83 @@
    "tldr": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
    "published": "2026-12-09T13:09:45.000Z",
    "dupes": 1,
-   "score": 0.646,
-   "tier": 2
+   "score": 0.647,
+   "tier": 3
+  },
+  {
+   "id": "21ff6ceba69f87d933633513eb86cb9c884d984c",
+   "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+   "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec.  3, using our home planet’s gravity for a boost on its way to the Jupiter system.",
+   "published": "2026-12-09T17:33:54.000Z",
+   "dupes": 1,
+   "score": 0.645,
+   "tier": 3
+  },
+  {
+   "id": "1b729895c2d63b47647d67d74bce70744c64ead7",
+   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+   "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Description NASA’s Europa Clipper was spotted after its Dec.  3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system.",
+   "published": "2026-12-09T17:30:08.000Z",
+   "dupes": 1,
+   "score": 0.645,
+   "tier": 3
+  },
+  {
+   "id": "8fcd4e9e082365d4aca07eb6fb242ecc23febd05",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+   "source": "BleepingComputer",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals.",
+   "published": "2026-12-09T09:00:37.000Z",
+   "dupes": 1,
+   "score": 0.625,
+   "tier": 3
+  },
+  {
+   "id": "134cf6f58fbcfa18a922c689b35ec41a1bb02ed9",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "NET enabled.  Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates.",
+   "published": "2026-12-09T06:42:54.000Z",
+   "dupes": 1,
+   "score": 0.61,
+   "tier": 3
+  },
+  {
+   "id": "694b664bacc6069a80c87554c36b3dd83e4dec6a",
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.  Of these vulnerabilities, 811…",
+   "published": "2026-12-09T06:22:36.000Z",
+   "dupes": 1,
+   "score": 0.609,
+   "tier": 3
   },
   {
    "id": "c04126a69788601ab008c235c5e55875e051c3f4",
@@ -211,7 +527,22 @@
    "tldr": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps…",
    "published": "2026-12-08T16:12:03.000Z",
    "dupes": 1,
-   "score": 0.643,
+   "score": 0.605,
+   "tier": 3
+  },
+  {
+   "id": "2e324e0132d8fdfa66c3d57ad805bea6e2453b39",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "source": "The Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "security",
+   "tldr": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.",
+   "published": "2026-12-09T04:52:38.000Z",
+   "dupes": 1,
+   "score": 0.605,
    "tier": 3
   },
   {
@@ -226,217 +557,7 @@
    "tldr": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in…",
    "published": "2026-12-08T22:56:57.000Z",
    "dupes": 1,
-   "score": 0.641,
-   "tier": 3
-  },
-  {
-   "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "published": "2026-12-08T18:00:00.000Z",
-   "dupes": 1,
-   "score": 0.639,
-   "tier": 3
-  },
-  {
-   "id": "8c07e2c3acb7bc594718f713586c63ee00c37f23",
-   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500",
-   "source": "TechCrunch",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-   "published": "2026-12-08T20:08:46.000Z",
-   "dupes": 1,
-   "score": 0.639,
-   "tier": 3
-  },
-  {
-   "id": "4e1f3dede36d18588c46604b528215ea36481557",
-   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
-   "source": "Ars Technica",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "The new model rolls out across Google's Gemini ecosystem today.",
-   "published": "2026-12-08T17:14:00.000Z",
-   "dupes": 1,
-   "score": 0.638,
-   "tier": 3
-  },
-  {
-   "id": "9445f8f074642ab0fbeb915d1bd4dfba7b793362",
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "ai",
-   "tldr": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "published": "2026-12-08T17:47:05.000Z",
-   "dupes": 1,
-   "score": 0.631,
-   "tier": 3
-  },
-  {
-   "id": "e7b7d96984f31455f44471ed00bc680090ba775b",
-   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes.",
-   "published": "2026-12-08T19:55:16.000Z",
-   "dupes": 1,
-   "score": 0.63,
-   "tier": 3
-  },
-  {
-   "id": "749c5dc272712a4aca17d0991c78a3bf057fa1d2",
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
-   "source": "TechCrunch",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-   "published": "2026-12-08T17:00:38.000Z",
-   "dupes": 1,
-   "score": 0.629,
-   "tier": 3
-  },
-  {
-   "id": "f9f2fe3a9b7de0705fabc7f67e344c24de010fd4",
-   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar…",
-   "published": "2026-12-08T22:09:10.000Z",
-   "dupes": 1,
-   "score": 0.626,
-   "tier": 3
-  },
-  {
-   "id": "cc87b25e86111816cd4f4cad0d41e40cc327816a",
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "published": "2026-12-08T08:00:00.000Z",
-   "dupes": 1,
-   "score": 0.624,
-   "tier": 3
-  },
-  {
-   "id": "dc9ca3a29354690aa8258057fddbf9de3016acd1",
-   "title": "NASA Selects First Vendors for Space Weather Constellation",
-   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday.",
-   "published": "2026-12-08T21:00:31.000Z",
-   "dupes": 1,
-   "score": 0.624,
-   "tier": 3
-  },
-  {
-   "id": "9a8f3c71a69d2b09ed6e590a86a5fa187fbfe168",
-   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left.",
-   "published": "2026-12-08T18:04:11.000Z",
-   "dupes": 1,
-   "score": 0.616,
-   "tier": 3
-  },
-  {
-   "id": "79ad7945ead12e020ed05005144d5b3ec7f714e9",
-   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble…",
-   "published": "2026-12-08T18:00:51.000Z",
-   "dupes": 1,
-   "score": 0.616,
-   "tier": 3
-  },
-  {
-   "id": "50e83aca294e01d1a2c22da0f2121dc469509fc0",
-   "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb.  5, 2026, the 1,764th Martian day, or sol, of the mission.",
-   "published": "2026-12-08T17:50:34.000Z",
-   "dupes": 1,
-   "score": 0.615,
-   "tier": 3
-  },
-  {
-   "id": "556a7988fb22c3e9773d5905343ae9a70676b299",
-   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-   "published": "2026-12-08T10:17:17.000Z",
-   "dupes": 1,
-   "score": 0.61,
-   "tier": 3
-  },
-  {
-   "id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4",
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "source": "The Verge AI",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
-   "published": "2026-12-08T19:40:46.000Z",
-   "dupes": 1,
-   "score": 0.606,
+   "score": 0.596,
    "tier": 3
   },
   {
@@ -451,7 +572,7 @@
    "tldr": "In many ways, the new industrial revolution underway can seem like something from a distant future.  Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.",
    "published": "2026-12-07T23:05:46.000Z",
    "dupes": 1,
-   "score": 0.6,
+   "score": 0.574,
    "tier": 3
   },
   {
@@ -466,7 +587,22 @@
    "tldr": "Researchers are best equipped to solve the problems that have long stumped their fields.  At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own…",
    "published": "2026-12-07T22:09:17.000Z",
    "dupes": 1,
-   "score": 0.598,
+   "score": 0.573,
+   "tier": 3
+  },
+  {
+   "id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "source": "The Verge AI",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
+   "published": "2026-12-08T19:40:46.000Z",
+   "dupes": 1,
+   "score": 0.565,
    "tier": 3
   },
   {
@@ -481,7 +617,7 @@
    "tldr": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.",
    "published": "2026-12-08T10:49:13.000Z",
    "dupes": 1,
-   "score": 0.595,
+   "score": 0.562,
    "tier": 3
   },
   {
@@ -496,37 +632,22 @@
    "tldr": "S.  Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
    "published": "2026-12-08T06:10:57.000Z",
    "dupes": 1,
-   "score": 0.583,
+   "score": 0.553,
    "tier": 3
   },
   {
-   "id": "9b6061cc7899a5392a9f7103bd065c62100b2584",
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
+   "id": "e76564c414e579a90f632e6a7581d74e020c4b30",
+   "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+   "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals",
+   "source": "TechCrunch",
    "org": [
-    "nvidia"
+    "google"
    ],
-   "topic": "compute",
-   "tldr": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-   "published": "2026-12-07T21:16:30.000Z",
+   "topic": "gaming",
+   "tldr": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that…",
+   "published": "2026-12-09T16:33:45.000Z",
    "dupes": 1,
-   "score": 0.58,
-   "tier": 3
-  },
-  {
-   "id": "ebc9280f8e85023eaae6a5424db8381d73feb6f7",
-   "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-   "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders",
-   "source": "Ars Technica",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "\"I think you'll just be left in a state of wonder at what is out there.\"",
-   "published": "2026-12-08T02:25:21.000Z",
-   "dupes": 1,
-   "score": 0.569,
+   "score": 0.541,
    "tier": 3
   },
   {
@@ -541,52 +662,7 @@
    "tldr": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.",
    "published": "2026-12-03T23:53:06.000Z",
    "dupes": 1,
-   "score": 0.521,
-   "tier": 3
-  },
-  {
-   "id": "cf0ab3901613e2859e84eca8fa8cfb549efbfdd0",
-   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "url": "https://blogs.nvidia.com/blog/grid-data-centers",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "The grid is built for rush hour.  Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off.",
-   "published": "2026-12-03T23:41:53.000Z",
-   "dupes": 1,
-   "score": 0.521,
-   "tier": 3
-  },
-  {
-   "id": "1ae9b4efe7bd57a7092f2e32b417603bdd285a20",
-   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems.  C.",
-   "published": "2026-12-03T17:43:50.000Z",
-   "dupes": 1,
-   "score": 0.52,
-   "tier": 3
-  },
-  {
-   "id": "089844061e017c99f1578f15b3f7fc955d42d335",
-   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "C.",
-   "published": "2026-12-03T16:00:33.000Z",
-   "dupes": 1,
-   "score": 0.519,
+   "score": 0.518,
    "tier": 3
   },
   {
@@ -602,7 +678,7 @@
    "tldr": "S.  government warning, the two companies said today.",
    "published": "2026-12-05T18:12:30.000Z",
    "dupes": 1,
-   "score": 0.505,
+   "score": 0.498,
    "tier": 3
   },
   {
@@ -617,7 +693,7 @@
    "tldr": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.  From that…",
    "published": "2026-12-05T11:17:01.000Z",
    "dupes": 1,
-   "score": 0.501,
+   "score": 0.495,
    "tier": 3
   },
   {
@@ -632,38 +708,7 @@
    "tldr": "S.  Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited…",
    "published": "2026-12-05T05:51:09.000Z",
    "dupes": 1,
-   "score": 0.499,
-   "tier": 3
-  },
-  {
-   "id": "8aed509ac7439d0f7a92aac389f8662ad56a1bac",
-   "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
-   "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics",
-   "source": "The Robot Report",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "robotics",
-   "tldr": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots.  The post SafeWorld collaborates with NVIDIA to further safety testing for robotics…",
-   "published": "2026-12-02T22:37:42.000Z",
-   "dupes": 1,
-   "score": 0.468,
-   "tier": 3
-  },
-  {
-   "id": "85be454710ec2ffc292a0320a1e5aa61cd1df6d7",
-   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
-   "source": "Ars Technica",
-   "org": [
-    "xai",
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "NYT wants all Grok models trained on its articles destroyed.",
-   "published": "2026-12-08T19:22:29.000Z",
-   "dupes": 2,
-   "score": 0.466,
+   "score": 0.493,
    "tier": 3
   },
   {
@@ -680,121 +725,100 @@
    "tldr": "Sensor Tower estimates that following the launch of Grand Theft Auto 6, player counts for other games declined by 38% on PlayStation and 25% on Xbox, with Call of Duty seeing a 56% and 48% decline respectively.",
    "published": "2026-12-03T13:05:30.000Z",
    "dupes": 1,
-   "score": 0.419,
-   "tier": 3
-  },
-  {
-   "id": "84de069a9dcff68eec261803e05c8e28a2709b6d",
-   "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
-   "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "gaming",
-   "tldr": "Microsoft has announced a series of new developer-focused updates for the Xbox platform, including removing the initial approval step for game submissions, converting retail consoles into devkits, a free version of the…",
-   "published": "2026-12-02T19:00:00.000Z",
-   "dupes": 1,
    "score": 0.417,
    "tier": 3
   },
   {
-   "id": "c70ec4733d79bd88cf5e06c3033144c5c1fc900e",
-   "title": "Microsoft's latest developer update makes changes to Xbox Achievements",
-   "url": "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "gaming",
-   "tldr": "As part of the raft of developer updates that Microsoft announced today , the firm is making changes to how games can issue Achievements and Gamerscore, the game-based unlocks that the firm pioneered with Xbox 360 and…",
-   "published": "2026-12-02T19:00:00.000Z",
-   "dupes": 1,
-   "score": 0.417,
-   "tier": 3
-  },
-  {
-   "id": "3f850ce7c1cd8721f78fdd94cfe3407eec3b784b",
-   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
-   "source": "TechCrunch",
-   "org": [
-    "spacex",
-    "tesla"
-   ],
-   "topic": "space",
-   "tldr": "A whole list of reasons killed the merger.  Even so, these companies will continue to get closer.",
-   "published": "2026-12-08T23:54:44.000Z",
-   "dupes": 1,
-   "score": 0.413,
-   "tier": 3
-  },
-  {
-   "id": "aed91caca144a6c6c944611a403d3cbb33d4cd6b",
-   "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-   "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale",
-   "source": "SpaceNews",
+   "id": "530bb94551a988513a92f70c006f1f353f1ff1a1",
+   "title": "A Colorful View from the International Space Station",
+   "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station",
+   "source": "NASA",
    "org": [],
    "topic": "space",
-   "tldr": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains.  -based aerospace company expands its […] The…",
-   "published": "2026-12-09T14:00:00.000Z",
+   "tldr": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov.  28, 2026, long exposure photograph from the International Space Station as it orbited above Earth.",
+   "published": "2026-12-09T18:50:48.000Z",
    "dupes": 1,
-   "score": 0.381,
+   "score": 0.346,
    "tier": 3
   },
   {
-   "id": "97ab3d137e140d1f011121bf78f2d2b0dbe05821",
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+   "id": "d75156451f407e2454d1427b459855f964c6e501",
+   "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+   "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations",
+   "source": "The Robot Report",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods.  The post ARLOG turns AutoStore ports into 24/7 automated picking…",
+   "published": "2026-12-09T23:29:14.000Z",
+   "dupes": 1,
+   "score": 0.342,
+   "tier": 3
+  },
+  {
+   "id": "6c9de9b35b721262ff0cbd18ee50a142c62d9d50",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
    "source": "TechCrunch",
    "org": [],
    "topic": "robotics",
-   "tldr": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach.  The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning…",
-   "published": "2026-12-09T12:00:00.000Z",
+   "tldr": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "published": "2026-12-09T21:17:22.000Z",
    "dupes": 1,
-   "score": 0.364,
+   "score": 0.341,
    "tier": 3
   },
   {
-   "id": "7779eb46a797d8fb060557c68485c91f710d7bd5",
-   "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-   "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth",
-   "source": "Ars Technica · Space",
+   "id": "f3b8fc9a96b752b7c8135983238c45e7ae3096c0",
+   "title": "Finding the gaps in space situational awareness",
+   "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness",
+   "source": "SpaceNews",
+   "org": [],
+   "topic": "space",
+   "tldr": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space.  Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the…",
+   "published": "2026-12-09T18:01:26.000Z",
+   "dupes": 1,
+   "score": 0.335,
+   "tier": 3
+  },
+  {
+   "id": "ee9dc0c9a60b4e307ecaecd59ce5a65e1fec3038",
+   "title": "Inside Neuralink’s brain-controlled robot arm",
+   "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm",
+   "source": "The Robot Report",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms.  The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
+   "published": "2026-12-09T19:41:35.000Z",
+   "dupes": 1,
+   "score": 0.327,
+   "tier": 3
+  },
+  {
+   "id": "0d93152a368d1f95bd558ddbf873e38e11396437",
+   "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
+   "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones",
+   "source": "The Robot Report",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "“It was just unbelievably exciting.  \" The post A surgeon’s take on J&J’s Monarch robot for kidney stones appeared first on The Robot Report .",
+   "published": "2026-12-09T15:40:38.000Z",
+   "dupes": 1,
+   "score": 0.312,
+   "tier": 3
+  },
+  {
+   "id": "bbd0e49b6ee3330cc69f4f3f1f9bd656b16ec3cb",
+   "title": "AI’s Jevons paradox may be losing steam",
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+   "source": "TechCrunch",
    "org": [
-    "spacex",
-    "tesla"
+    "valve"
    ],
-   "topic": "space",
-   "tldr": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
-   "published": "2026-12-07T13:20:40.000Z",
+   "topic": "gaming",
+   "tldr": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+   "published": "2026-12-09T20:04:30.000Z",
    "dupes": 1,
-   "score": 0.364,
-   "tier": 3
-  },
-  {
-   "id": "3895ce7485630974ea4a523dcbff54219205311c",
-   "title": "Hunting for Hidden Fires in the Amazon",
-   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-   "published": "2026-12-09T05:01:00.000Z",
-   "dupes": 1,
-   "score": 0.35,
-   "tier": 3
-  },
-  {
-   "id": "d4d5954c3f9d2094b0055495760168966beaaa93",
-   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "D.  student at Purdue University Date: Dec.",
-   "published": "2026-12-09T02:03:37.000Z",
-   "dupes": 1,
-   "score": 0.338,
+   "score": 0.29,
    "tier": 3
   },
   {
@@ -809,7 +833,7 @@
    "tldr": "Publishers have until December 1, 2027 to order discs for new PlayStation games, as Sony still plans to end physical production by January 2028 .",
    "published": "2026-12-09T14:20:20.000Z",
    "dupes": 1,
-   "score": 0.333,
+   "score": 0.28,
    "tier": 3
   },
   {
@@ -822,7 +846,7 @@
    "tldr": "The traditional model of the games industry sees a game being built in secret, followed by a big, splashy reveal and the hope that enough players are interested in the game to make it a success.  That doesn't always…",
    "published": "2026-12-09T13:47:10.000Z",
    "dupes": 1,
-   "score": 0.328,
+   "score": 0.277,
    "tier": 3
   },
   {
@@ -835,20 +859,7 @@
    "tldr": "Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader Kings 3.",
    "published": "2026-12-09T12:09:20.000Z",
    "dupes": 1,
-   "score": 0.321,
-   "tier": 3
-  },
-  {
-   "id": "506bb9b8105f30011a46ec8053d8e688af27817e",
-   "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
-   "source": "TechCrunch",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-   "published": "2026-12-08T22:54:27.000Z",
-   "dupes": 1,
-   "score": 0.312,
+   "score": 0.272,
    "tier": 3
   },
   {
@@ -861,7 +872,7 @@
    "tldr": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
    "published": "2026-12-08T19:53:50.000Z",
    "dupes": 1,
-   "score": 0.31,
+   "score": 0.271,
    "tier": 3
   },
   {
@@ -874,7 +885,7 @@
    "tldr": "Burro is putting its robots to work in rail yards and car lots while continuing to serve growers.  It’s investing in simulation to help test its robots across a wider range of environments.",
    "published": "2026-12-08T18:44:41.000Z",
    "dupes": 1,
-   "score": 0.291,
+   "score": 0.253,
    "tier": 3
   },
   {
@@ -889,7 +900,7 @@
    "tldr": "2 billion.  ai appeared first on The Robot Report .",
    "published": "2026-12-07T22:08:42.000Z",
    "dupes": 1,
-   "score": 0.244,
+   "score": 0.22,
    "tier": 3
   },
   {
@@ -902,7 +913,7 @@
    "tldr": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.  The post Inside Motional’s road to driverless…",
    "published": "2026-12-07T18:53:47.000Z",
    "dupes": 1,
-   "score": 0.235,
+   "score": 0.213,
    "tier": 3
   },
   {
@@ -915,7 +926,7 @@
    "tldr": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution.  The post Put the right intelligence in the right place appeared first on The Robot Report .",
    "published": "2026-12-04T23:33:53.000Z",
    "dupes": 1,
-   "score": 0.175,
+   "score": 0.17,
    "tier": 3
   },
   {
@@ -928,7 +939,7 @@
    "tldr": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing.  The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on…",
    "published": "2026-12-04T19:25:21.000Z",
    "dupes": 1,
-   "score": 0.173,
+   "score": 0.169,
    "tier": 3
   },
   {
@@ -941,7 +952,7 @@
    "tldr": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.  S.",
    "published": "2026-12-03T22:58:50.000Z",
    "dupes": 1,
-   "score": 0.168,
+   "score": 0.165,
    "tier": 3
   },
   {
@@ -954,20 +965,7 @@
    "tldr": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.  The post e-con Systems launches the Darsi Ultra edge AI compute platform appeared first on…",
    "published": "2026-12-03T20:12:30.000Z",
    "dupes": 1,
-   "score": 0.167,
-   "tier": 3
-  },
-  {
-   "id": "5201f08b6d0cc1effa3e7717d945406dafec5237",
-   "title": "Enchanted Tools enters liquidation, seeks buyer",
-   "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer",
-   "source": "The Robot Report",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round.  Bids are due Dec.",
-   "published": "2026-12-02T17:34:07.000Z",
-   "dupes": 1,
-   "score": 0.163,
+   "score": 0.165,
    "tier": 3
   }
  ]
