@@ -1,6 +1,97 @@
 {
- "generated": "2026-12-13T23:57:41.971Z",
+ "generated": "2026-12-14T12:38:17.327Z",
  "items": [
+  {
+   "id": "8b234aed04f720dea05d527382ccfb7b534d33af",
+   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+   "published": "2026-12-14T04:45:19.000Z",
+   "dupes": 1,
+   "score": 0.617,
+   "tier": 1
+  },
+  {
+   "id": "3e56e12bb5cf3228699db5ad56d78c8ab1dcd9cb",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "The Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "security",
+   "tldr": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic…",
+   "published": "2026-12-14T07:57:25.000Z",
+   "dupes": 1,
+   "score": 0.608,
+   "tier": 2
+  },
+  {
+   "id": "177911766bc54539ce92f11b29dc163eac260c00",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "source": "HN · Kimi",
+   "org": [
+    "moonshot",
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-09T18:24:12.000Z",
+   "dupes": 2,
+   "score": 0.603,
+   "tier": 2
+  },
+  {
+   "id": "009ee34a540fc70489cf83f3835731766bcdf2fa",
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+   "source": "TechCrunch",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "published": "2026-12-13T19:33:17.000Z",
+   "dupes": 1,
+   "score": 0.599,
+   "tier": 2
+  },
+  {
+   "id": "da5d7c823a3047e096156bf5b54fc658c0410290",
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs",
+   "source": "BleepingComputer",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October.",
+   "published": "2026-12-14T11:46:23.000Z",
+   "dupes": 1,
+   "score": 0.591,
+   "tier": 2
+  },
+  {
+   "id": "ab185cab789206d1032117df1239196d32e986ed",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues",
+   "source": "BleepingComputer",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.",
+   "published": "2026-12-14T08:44:29.000Z",
+   "dupes": 1,
+   "score": 0.584,
+   "tier": 2
+  },
   {
    "id": "77fc56c4ac3c2f613be64dd54cab4a99b406c75c",
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -14,174 +105,134 @@
    "tldr": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
    "published": "2026-12-12T18:00:00.000Z",
    "dupes": 1,
-   "score": 0.605,
-   "tier": 1
-  },
-  {
-   "id": "ee664cb86545b692d7236cc3c6e7737ca48873a3",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-   "source": "TechCrunch",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI reportedly missed most of its revenue targets in November.",
-   "published": "2026-12-12T17:27:55.000Z",
-   "dupes": 1,
-   "score": 0.604,
+   "score": 0.564,
    "tier": 2
   },
   {
-   "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
-   "title": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "source": "OpenAI Blog",
+   "id": "4ce359c16313610614466c39335446782a73906f",
+   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "source": "Hacker News",
    "org": [
-    "openai"
+    "google"
    ],
    "topic": "ai",
-   "tldr": "3 Astra, our new flagship model for your hardest work.",
-   "published": "2026-12-11T19:00:00.000Z",
+   "tldr": "",
+   "published": "2026-12-14T10:40:24.000Z",
    "dupes": 1,
-   "score": 0.592,
+   "score": 0.562,
    "tier": 2
   },
   {
-   "id": "be3cd8a1227feda5568d44d2791199b94e10df51",
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "source": "The Verge AI",
+   "id": "fe4aa110542702e3d8f9e73dfe9003055b1a0174",
+   "title": "Google Fi adds Verizon as a second 5G network",
+   "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network",
+   "source": "Hacker News",
    "org": [
-    "openai"
+    "google"
    ],
    "topic": "ai",
-   "tldr": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
-   "published": "2026-12-12T17:24:57.000Z",
-   "dupes": 1,
-   "score": 0.572,
-   "tier": 2
-  },
-  {
-   "id": "e9e709dd7903baffc97296bfc97292ec790ab5e7",
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.  Its browser engineers assess the findings and review fixes before they reach users.",
-   "published": "2026-12-11T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.569,
-   "tier": 2
-  },
-  {
-   "id": "6038bf24f14a4bd6e1b6dee62430b5c5dd220ce3",
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.  The goal is to help stalled housing projects in San Francisco break ground.",
-   "published": "2026-12-10T15:00:00.000Z",
-   "dupes": 1,
-   "score": 0.561,
-   "tier": 2
-  },
-  {
-   "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
-   "title": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.  Learn how to secure your account, manage data, and report concerns.",
-   "published": "2026-12-10T14:00:00.000Z",
-   "dupes": 1,
-   "score": 0.56,
-   "tier": 2
-  },
-  {
-   "id": "869e6acd58c424dabb2d55096acbc5bce9f8b937",
-   "title": "Additional privacy information for Australian users",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-   "published": "2026-12-10T12:00:00.000Z",
+   "tldr": "",
+   "published": "2026-12-13T18:56:23.000Z",
    "dupes": 1,
    "score": 0.559,
    "tier": 2
   },
   {
-   "id": "f21ee4ef23ad2b695910d91973174b5a079daf87",
-   "title": "Reconstructing molecular structures with AI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "source": "OpenAI Blog",
+   "id": "c3fab9120dbca9a245c27c0b0adc329b6099876c",
+   "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom",
+   "source": "TechCrunch",
    "org": [
-    "openai"
+    "anthropic"
    ],
    "topic": "ai",
-   "tldr": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.  2 Astra matched expert results on some simpler molecular structures.",
-   "published": "2026-12-10T08:00:00.000Z",
+   "tldr": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+   "published": "2026-12-11T18:35:40.000Z",
    "dupes": 1,
-   "score": 0.556,
+   "score": 0.543,
    "tier": 2
   },
   {
-   "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "source": "OpenAI Blog",
+   "id": "dd771960aa9cfc8918e6387ae2efed4563f3a0b5",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+   "source": "Google DeepMind",
    "org": [
-    "openai",
-    "moonshot"
+    "google"
    ],
    "topic": "ai",
-   "tldr": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "published": "2026-12-09T18:00:00.000Z",
+   "tldr": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "published": "2026-12-11T14:59:34.000Z",
    "dupes": 1,
-   "score": 0.548,
+   "score": 0.528,
    "tier": 2
   },
   {
-   "id": "cb517d005a3843494079baa49b6d82d91621f321",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "source": "OpenAI Blog",
+   "id": "2ec9060bd9533f2e2cfb0b928f018c2ac51fecb9",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+   "source": "Google DeepMind",
    "org": [
-    "openai"
+    "google"
    ],
    "topic": "ai",
-   "tldr": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "published": "2026-12-09T16:00:00.000Z",
+   "tldr": "",
+   "published": "2026-12-10T17:06:40.000Z",
    "dupes": 1,
-   "score": 0.547,
+   "score": 0.519,
    "tier": 2
   },
   {
-   "id": "aac73b5de7301322fdea6f4b1096ff44b04e7453",
-   "title": "Global Azure Outage",
-   "url": "https://azure.status.microsoft/en-us/status",
-   "source": "Hacker News",
+   "id": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+   "source": "Google DeepMind",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "published": "2026-12-10T13:59:25.000Z",
+   "dupes": 1,
+   "score": 0.518,
+   "tier": 2
+  },
+  {
+   "id": "6bfe8dfb4e397151cd2e3d77735e9c2d43bd44c4",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+   "source": "Google Research",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Health & Bioscience",
+   "published": "2026-12-11T17:00:02.000Z",
+   "badges": [
+    "research"
+   ],
+   "dupes": 1,
+   "score": 0.513,
+   "tier": 3
+  },
+  {
+   "id": "278c1a4cbf98e861a89704c66c041ed0c1b1bc57",
+   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+   "source": "Microsoft Research",
    "org": [
     "microsoft"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-13T19:57:19.000Z",
+   "tldr": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward.  Microsoft's AI is at work across businesses, governments, and communities around the world.",
+   "published": "2026-12-11T02:00:19.000Z",
+   "badges": [
+    "research"
+   ],
    "dupes": 1,
-   "score": 0.545,
-   "tier": 2
+   "score": 0.513,
+   "tier": 3
   },
   {
    "id": "d304b035c868e58df4680c615280a594ef42a51f",
@@ -195,22 +246,7 @@
    "tldr": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…",
    "published": "2026-12-12T09:44:28.000Z",
    "dupes": 1,
-   "score": 0.481,
-   "tier": 2
-  },
-  {
-   "id": "0c5fa3e2c4d1e63f674eb57e281e7f4fcaf8e897",
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update.",
-   "published": "2026-12-11T08:23:15.000Z",
-   "dupes": 1,
-   "score": 0.469,
+   "score": 0.507,
    "tier": 3
   },
   {
@@ -225,7 +261,7 @@
    "tldr": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.  The software giant also warned that attackers are exploiting a…",
    "published": "2026-12-09T00:42:14.000Z",
    "dupes": 1,
-   "score": 0.466,
+   "score": 0.502,
    "tier": 3
   },
   {
@@ -240,7 +276,7 @@
    "tldr": "sys vulnerability called IIS2Bleed, according to Previdian.  5) against its decoy honeypots.",
    "published": "2026-12-11T13:37:18.000Z",
    "dupes": 1,
-   "score": 0.464,
+   "score": 0.494,
    "tier": 3
   },
   {
@@ -255,112 +291,7 @@
    "tldr": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.  1), is a case of remote code execution arising from…",
    "published": "2026-12-11T05:03:54.000Z",
    "dupes": 1,
-   "score": 0.459,
-   "tier": 3
-  },
-  {
-   "id": "21d39f33b595f9bf1e4a1178e907791aae018990",
-   "title": "Microsoft finally addresses years of complaints about Windows Search",
-   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search",
-   "source": "Ars Technica · Gadgets",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "compute",
-   "tldr": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-   "published": "2026-12-09T22:18:23.000Z",
-   "dupes": 1,
-   "score": 0.454,
-   "tier": 3
-  },
-  {
-   "id": "a92b7a7e4d3b7850bd278ba992283c99da463865",
-   "title": "Google will spin up quantum computer at MIT in 2028",
-   "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028",
-   "source": "Ars Technica · Gadgets",
-   "org": [
-    "google"
-   ],
-   "topic": "compute",
-   "tldr": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-   "published": "2026-12-09T20:36:12.000Z",
-   "dupes": 1,
-   "score": 0.447,
-   "tier": 3
-  },
-  {
-   "id": "134cf6f58fbcfa18a922c689b35ec41a1bb02ed9",
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "NET enabled.  Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates.",
-   "published": "2026-12-09T06:42:54.000Z",
-   "dupes": 1,
-   "score": 0.443,
-   "tier": 3
-  },
-  {
-   "id": "694b664bacc6069a80c87554c36b3dd83e4dec6a",
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.  Of these vulnerabilities, 811…",
-   "published": "2026-12-09T06:22:36.000Z",
-   "dupes": 1,
-   "score": 0.443,
-   "tier": 3
-  },
-  {
-   "id": "3da0b34c8060449f4b0373606d3e7d33ae920ffe",
-   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "S.  Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
-   "published": "2026-12-08T06:10:57.000Z",
-   "dupes": 1,
-   "score": 0.439,
-   "tier": 3
-  },
-  {
-   "id": "ef865790853a259ad5a004e34a9dbed556e807e3",
-   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-   "source": "The Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.",
-   "published": "2026-12-08T10:49:13.000Z",
-   "dupes": 1,
-   "score": 0.433,
-   "tier": 3
-  },
-  {
-   "id": "4379792a0806037c31728bb97cd3192fd6d1e3bb",
-   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.…",
-   "published": "2026-12-13T16:59:26.000Z",
-   "dupes": 1,
-   "score": 0.39,
+   "score": 0.49,
    "tier": 3
   },
   {
@@ -375,7 +306,119 @@
    "tldr": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.",
    "published": "2026-12-09T04:52:38.000Z",
    "dupes": 1,
-   "score": 0.385,
+   "score": 0.49,
+   "tier": 3
+  },
+  {
+   "id": "21d39f33b595f9bf1e4a1178e907791aae018990",
+   "title": "Microsoft finally addresses years of complaints about Windows Search",
+   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search",
+   "source": "Ars Technica · Gadgets",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "compute",
+   "tldr": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+   "published": "2026-12-09T22:18:23.000Z",
+   "dupes": 1,
+   "score": 0.489,
+   "tier": 3
+  },
+  {
+   "id": "134cf6f58fbcfa18a922c689b35ec41a1bb02ed9",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "NET enabled.  Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates.",
+   "published": "2026-12-09T06:42:54.000Z",
+   "dupes": 1,
+   "score": 0.479,
+   "tier": 3
+  },
+  {
+   "id": "694b664bacc6069a80c87554c36b3dd83e4dec6a",
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.  Of these vulnerabilities, 811…",
+   "published": "2026-12-09T06:22:36.000Z",
+   "dupes": 1,
+   "score": 0.479,
+   "tier": 3
+  },
+  {
+   "id": "a92b7a7e4d3b7850bd278ba992283c99da463865",
+   "title": "Google will spin up quantum computer at MIT in 2028",
+   "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028",
+   "source": "Ars Technica · Gadgets",
+   "org": [
+    "google"
+   ],
+   "topic": "compute",
+   "tldr": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+   "published": "2026-12-09T20:36:12.000Z",
+   "dupes": 1,
+   "score": 0.474,
+   "tier": 3
+  },
+  {
+   "id": "a857d3a78140b20f7156fc7b611d24cab55f4a40",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September.",
+   "published": "2026-12-14T10:40:07.000Z",
+   "dupes": 1,
+   "score": 0.377,
+   "tier": 3
+  },
+  {
+   "id": "7c671f72088225d3f3de23ead30b7d8899a297e6",
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used.  CI/CD workflows with production access should be governed like…",
+   "published": "2026-12-14T11:40:03.000Z",
+   "dupes": 1,
+   "score": 0.374,
+   "tier": 3
+  },
+  {
+   "id": "5adc62216e40d517c479c19474d5e30e7ebffc50",
+   "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+   "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "Fenris Creations has reported a data breach affecting EVE Online and EVE Vanguard players, exposing email addresses, usernames, and character names.",
+   "published": "2026-12-14T09:13:50.000Z",
+   "dupes": 2,
+   "score": 0.362,
+   "tier": 3
+  },
+  {
+   "id": "c2db900386b9c8052c3f9e1753ea64cd21ef525c",
+   "title": "Record Heat in California’s Coastal Waters",
+   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+   "published": "2026-12-14T05:01:00.000Z",
+   "dupes": 1,
+   "score": 0.357,
    "tier": 3
   },
   {
@@ -390,33 +433,61 @@
    "tldr": "Voyager 1 is now more than one light-day from Earth.",
    "published": "2026-12-11T20:07:30.000Z",
    "dupes": 2,
-   "score": 0.375,
+   "score": 0.338,
    "tier": 3
   },
   {
-   "id": "ed517efc709573f5e47aec4e0bb0e690c31d21d1",
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
-   "published": "2026-12-13T15:26:13.000Z",
+   "id": "4379792a0806037c31728bb97cd3192fd6d1e3bb",
+   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.…",
+   "published": "2026-12-13T16:59:26.000Z",
    "dupes": 1,
-   "score": 0.348,
+   "score": 0.337,
    "tier": 3
   },
   {
-   "id": "0e1a722937597c96786f7135d577bd2a9829c5a1",
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution",
-   "source": "BleepingComputer",
+   "id": "fc0616a0b989fe114da877403c66ea6eb624f692",
+   "title": "Esports team Fnatic faces administration following declining revenue and increased borrowing",
+   "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
+   "source": "GamesIndustry.biz",
    "org": [],
-   "topic": "security",
-   "tldr": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…",
-   "published": "2026-12-11T17:48:35.000Z",
-   "dupes": 3,
-   "score": 0.34,
+   "topic": "gaming",
+   "tldr": "London-based esports team Fnatic has entered administration.",
+   "published": "2026-12-14T11:38:40.000Z",
+   "dupes": 1,
+   "score": 0.326,
+   "tier": 3
+  },
+  {
+   "id": "e1c16d30a2c40a912d645eb6989353e769430f7d",
+   "title": "Free Fall without Air Resistance",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the…",
+   "published": "2026-12-11T17:04:40.000Z",
+   "dupes": 2,
+   "score": 0.278,
+   "tier": 3
+  },
+  {
+   "id": "c8f2844e771d1bb333144e922e7f64f3c8e31148",
+   "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+   "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers",
+   "source": "Ars Technica",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "See where delivery drone noise is becoming a problem and how you can track it.",
+   "published": "2026-12-11T19:25:36.000Z",
+   "dupes": 2,
+   "score": 0.272,
    "tier": 3
   },
   {
@@ -431,20 +502,7 @@
    "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
    "published": "2026-12-10T17:00:35.000Z",
    "dupes": 1,
-   "score": 0.294,
-   "tier": 3
-  },
-  {
-   "id": "e1c16d30a2c40a912d645eb6989353e769430f7d",
-   "title": "Free Fall without Air Resistance",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the…",
-   "published": "2026-12-11T17:04:40.000Z",
-   "dupes": 2,
-   "score": 0.293,
+   "score": 0.268,
    "tier": 3
   },
   {
@@ -459,48 +517,7 @@
    "tldr": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
    "published": "2026-12-11T13:34:23.000Z",
    "dupes": 1,
-   "score": 0.29,
-   "tier": 3
-  },
-  {
-   "id": "19c6a327d78a4daf0b6faa477232b0c7d464b197",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-   "source": "TechCrunch",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-   "published": "2026-12-13T15:00:00.000Z",
-   "dupes": 1,
-   "score": 0.29,
-   "tier": 3
-  },
-  {
-   "id": "c8f2844e771d1bb333144e922e7f64f3c8e31148",
-   "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-   "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers",
-   "source": "Ars Technica",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "See where delivery drone noise is becoming a problem and how you can track it.",
-   "published": "2026-12-11T19:25:36.000Z",
-   "dupes": 2,
-   "score": 0.288,
-   "tier": 3
-  },
-  {
-   "id": "3e6302f57c08327062430f8bb1e197a5323b23a4",
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
-   "source": "TechCrunch",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances.  Maybe a wall will fix things?",
-   "published": "2026-12-11T20:57:05.000Z",
-   "dupes": 1,
-   "score": 0.288,
+   "score": 0.261,
    "tier": 3
   },
   {
@@ -515,22 +532,7 @@
    "tldr": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
    "published": "2026-12-11T11:15:53.000Z",
    "dupes": 1,
-   "score": 0.287,
-   "tier": 3
-  },
-  {
-   "id": "5263ad0c38bb6263a8884206b083f0e28b3d2518",
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-   "source": "TechCrunch",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-   "published": "2026-12-11T16:10:27.000Z",
-   "dupes": 1,
-   "score": 0.284,
+   "score": 0.259,
    "tier": 3
   },
   {
@@ -545,7 +547,7 @@
    "tldr": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps…",
    "published": "2026-12-08T16:12:03.000Z",
    "dupes": 1,
-   "score": 0.281,
+   "score": 0.258,
    "tier": 3
   },
   {
@@ -560,7 +562,7 @@
    "tldr": "In many ways, the new industrial revolution underway can seem like something from a distant future.  Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.",
    "published": "2026-12-07T23:05:46.000Z",
    "dupes": 1,
-   "score": 0.28,
+   "score": 0.257,
    "tier": 3
   },
   {
@@ -575,7 +577,50 @@
    "tldr": "Researchers are best equipped to solve the problems that have long stumped their fields.  At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own…",
    "published": "2026-12-07T22:09:17.000Z",
    "dupes": 1,
-   "score": 0.279,
+   "score": 0.257,
+   "tier": 3
+  },
+  {
+   "id": "3e6302f57c08327062430f8bb1e197a5323b23a4",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+   "source": "TechCrunch",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances.  Maybe a wall will fix things?",
+   "published": "2026-12-11T20:57:05.000Z",
+   "dupes": 1,
+   "score": 0.257,
+   "tier": 3
+  },
+  {
+   "id": "5263ad0c38bb6263a8884206b083f0e28b3d2518",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+   "source": "TechCrunch",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "published": "2026-12-11T16:10:27.000Z",
+   "dupes": 1,
+   "score": 0.254,
+   "tier": 3
+  },
+  {
+   "id": "19c6a327d78a4daf0b6faa477232b0c7d464b197",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+   "source": "TechCrunch",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "published": "2026-12-13T15:00:00.000Z",
+   "dupes": 1,
+   "score": 0.253,
    "tier": 3
   },
   {
@@ -588,7 +633,33 @@
    "tldr": "95,000 pages: A transcription odyssey.",
    "published": "2026-12-12T11:00:57.000Z",
    "dupes": 1,
-   "score": 0.263,
+   "score": 0.24,
+   "tier": 3
+  },
+  {
+   "id": "86951388e90be879048cc6170a57a5492943c53e",
+   "title": "Historical Wind Tunnel Gallery",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.  These are historical photographs of wind tunnels currently…",
+   "published": "2026-12-11T19:22:28.000Z",
+   "dupes": 1,
+   "score": 0.228,
+   "tier": 3
+  },
+  {
+   "id": "7f8183682d40debc3a59cb2db8c1f68b2e138a4b",
+   "title": "What comes next for the Space Development Agency",
+   "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
+   "source": "SpaceNews",
+   "org": [],
+   "topic": "space",
+   "tldr": "S.  Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
+   "published": "2026-12-12T01:10:18.000Z",
+   "dupes": 1,
+   "score": 0.227,
    "tier": 3
   },
   {
@@ -604,33 +675,7 @@
    "tldr": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
    "published": "2026-12-07T13:20:40.000Z",
    "dupes": 1,
-   "score": 0.25,
-   "tier": 3
-  },
-  {
-   "id": "7f8183682d40debc3a59cb2db8c1f68b2e138a4b",
-   "title": "What comes next for the Space Development Agency",
-   "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
-   "source": "SpaceNews",
-   "org": [],
-   "topic": "space",
-   "tldr": "S.  Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
-   "published": "2026-12-12T01:10:18.000Z",
-   "dupes": 1,
-   "score": 0.245,
-   "tier": 3
-  },
-  {
-   "id": "86951388e90be879048cc6170a57a5492943c53e",
-   "title": "Historical Wind Tunnel Gallery",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.  These are historical photographs of wind tunnels currently…",
-   "published": "2026-12-11T19:22:28.000Z",
-   "dupes": 1,
-   "score": 0.243,
+   "score": 0.227,
    "tier": 3
   },
   {
@@ -643,20 +688,7 @@
    "tldr": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension.  Objects move within this domain in two ways.",
    "published": "2026-12-11T17:05:34.000Z",
    "dupes": 1,
-   "score": 0.24,
-   "tier": 3
-  },
-  {
-   "id": "057dc2737bdac15693b224431119c652a5bd9998",
-   "title": "Motion of Free Falling Object",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
-   "published": "2026-12-11T17:04:57.000Z",
-   "dupes": 1,
-   "score": 0.24,
+   "score": 0.225,
    "tier": 3
   },
   {
@@ -671,7 +703,7 @@
    "tldr": "Discord Phoenix promises faster load times and a smaller memory footprint.",
    "published": "2026-12-11T22:24:07.000Z",
    "dupes": 1,
-   "score": 0.237,
+   "score": 0.219,
    "tier": 3
   },
   {
@@ -684,7 +716,7 @@
    "tldr": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
    "published": "2026-12-12T00:11:21.000Z",
    "dupes": 1,
-   "score": 0.236,
+   "score": 0.218,
    "tier": 3
   },
   {
@@ -697,20 +729,7 @@
    "tldr": "Previous terms forced users to allow their footage to be used for AI training.",
    "published": "2026-12-11T18:41:06.000Z",
    "dupes": 1,
-   "score": 0.231,
-   "tier": 3
-  },
-  {
-   "id": "aa76b4dad7907cf21404d656ad70001b964bd113",
-   "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-   "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game",
-   "source": "TechCrunch",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
-   "published": "2026-12-12T16:12:00.000Z",
-   "dupes": 1,
-   "score": 0.23,
+   "score": 0.215,
    "tier": 3
   },
   {
@@ -723,7 +742,33 @@
    "tldr": "Robotics is drowning in data.  Now, the infrastructure powering physical AI must evolve before the industry can scale.",
    "published": "2026-12-11T22:37:08.000Z",
    "dupes": 1,
-   "score": 0.225,
+   "score": 0.209,
+   "tier": 3
+  },
+  {
+   "id": "aa76b4dad7907cf21404d656ad70001b964bd113",
+   "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+   "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game",
+   "source": "TechCrunch",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+   "published": "2026-12-12T16:12:00.000Z",
+   "dupes": 1,
+   "score": 0.208,
+   "tier": 3
+  },
+  {
+   "id": "2a964702e794a8be1895eac35ac180cd2348a0c7",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-10T09:18:08.000Z",
+   "dupes": 1,
+   "score": 0.205,
    "tier": 3
   },
   {
@@ -738,20 +783,33 @@
    "tldr": "Grand Theft Auto 6 unsurprisingly swept The Game Awards last night, winning eight of its nine nominations, including Game of the Year and Best Performance for Manni L.  Perez as Lucia Caminos.",
    "published": "2026-12-11T08:44:00.000Z",
    "dupes": 1,
-   "score": 0.215,
+   "score": 0.197,
    "tier": 3
   },
   {
-   "id": "2a964702e794a8be1895eac35ac180cd2348a0c7",
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "source": "Hugging Face Blog",
+   "id": "b408acb8bb70e8c39d6d1a8955a05089b554deb7",
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+   "source": "Ars Technica · Gadgets",
    "org": [],
    "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-10T09:18:08.000Z",
+   "tldr": "Panos Panay hints at smart glasses and various form factors.",
+   "published": "2026-12-10T19:48:22.000Z",
    "dupes": 1,
-   "score": 0.213,
+   "score": 0.195,
+   "tier": 3
+  },
+  {
+   "id": "5dbe0d091e14c5aee750f6cc9ff26050144dce51",
+   "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+   "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+   "published": "2026-12-10T15:15:14.000Z",
+   "dupes": 1,
+   "score": 0.192,
    "tier": 3
   },
   {
@@ -767,35 +825,7 @@
    "tldr": "More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 during Grand Theft Auto 6's 12-day launch period , according to Ampere Analysis data.",
    "published": "2026-12-10T14:03:00.000Z",
    "dupes": 1,
-   "score": 0.207,
-   "tier": 3
-  },
-  {
-   "id": "5dbe0d091e14c5aee750f6cc9ff26050144dce51",
-   "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-   "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
-   "published": "2026-12-10T15:15:14.000Z",
-   "dupes": 1,
-   "score": 0.201,
-   "tier": 3
-  },
-  {
-   "id": "18b75fef27fe51bd9dbc3a19c47ca42259a6ea84",
-   "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-   "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "sony"
-   ],
-   "topic": "gaming",
-   "tldr": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\" Read more",
-   "published": "2026-12-10T15:00:00.000Z",
-   "dupes": 1,
-   "score": 0.199,
+   "score": 0.191,
    "tier": 3
   },
   {
@@ -808,20 +838,7 @@
    "tldr": "4 ft).  The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
    "published": "2026-12-10T23:49:12.000Z",
    "dupes": 1,
-   "score": 0.198,
-   "tier": 3
-  },
-  {
-   "id": "3c6b10f7230e398aa6b7f6974a42e43de5f8afde",
-   "title": "Women-Led Games platform launches grant program for women-led and majority-women studios",
-   "url": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "Annual showcase platform Women-Led Games has launched a grant program offering $5,000 to $20,000 for women-led and majority-women studios.",
-   "published": "2026-12-11T14:59:40.000Z",
-   "dupes": 1,
-   "score": 0.198,
+   "score": 0.188,
    "tier": 3
   },
   {
@@ -834,7 +851,7 @@
    "tldr": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division.  The post Black Forest Labs acquires mimic robotics appeared first on The Robot…",
    "published": "2026-12-10T21:46:09.000Z",
    "dupes": 1,
-   "score": 0.196,
+   "score": 0.187,
    "tier": 3
   },
   {
@@ -847,20 +864,7 @@
    "tldr": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu.  The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first…",
    "published": "2026-12-10T16:27:27.000Z",
    "dupes": 1,
-   "score": 0.192,
-   "tier": 3
-  },
-  {
-   "id": "b3569292e70be05bf5a1aa22905e8a360f1003cc",
-   "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-   "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-   "published": "2026-12-09T17:57:19.000Z",
-   "dupes": 1,
-   "score": 0.188,
+   "score": 0.183,
    "tier": 3
   },
   {
@@ -873,7 +877,7 @@
    "tldr": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods.  The post ARLOG turns AutoStore ports into 24/7 automated picking…",
    "published": "2026-12-09T23:29:14.000Z",
    "dupes": 1,
-   "score": 0.181,
+   "score": 0.175,
    "tier": 3
   },
   {
@@ -886,7 +890,7 @@
    "tldr": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms.  The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
    "published": "2026-12-09T19:41:35.000Z",
    "dupes": 1,
-   "score": 0.179,
+   "score": 0.174,
    "tier": 3
   },
   {
@@ -899,7 +903,7 @@
    "tldr": "“It was just unbelievably exciting.  \" The post A surgeon’s take on J&J’s Monarch robot for kidney stones appeared first on The Robot Report .",
    "published": "2026-12-09T15:40:38.000Z",
    "dupes": 1,
-   "score": 0.177,
+   "score": 0.173,
    "tier": 3
   },
   {
@@ -912,7 +916,7 @@
    "tldr": "Burro is putting its robots to work in rail yards and car lots while continuing to serve growers.  It’s investing in simulation to help test its robots across a wider range of environments.",
    "published": "2026-12-08T18:44:41.000Z",
    "dupes": 1,
-   "score": 0.17,
+   "score": 0.167,
    "tier": 3
   },
   {
@@ -927,7 +931,7 @@
    "tldr": "2 billion.  ai appeared first on The Robot Report .",
    "published": "2026-12-07T22:08:42.000Z",
    "dupes": 1,
-   "score": 0.166,
+   "score": 0.164,
    "tier": 3
   },
   {
@@ -940,7 +944,7 @@
    "tldr": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.  The post Inside Motional’s road to driverless…",
    "published": "2026-12-07T18:53:47.000Z",
    "dupes": 1,
-   "score": 0.165,
+   "score": 0.164,
    "tier": 3
   }
  ]
