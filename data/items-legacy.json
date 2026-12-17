@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-17T20:14:10.500Z",
+ "generated": "2026-12-17T23:44:21.562Z",
  "items": [
+  {
+   "id": "59f1bf3e6f68d02625bf10eac006310d822650c9",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "Hugging Face Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T22:51:03.000Z",
+   "dupes": 1,
+   "score": 0.601,
+   "tier": 1
+  },
+  {
+   "id": "c2ba6bfb72c2b889bf03d2c5e623b1b046552d6e",
+   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+   "url": "https://lukstei.com/dsh-plugins",
+   "source": "Hacker News",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T22:30:17.000Z",
+   "dupes": 2,
+   "score": 0.597,
+   "tier": 2
+  },
   {
    "id": "7379159793efdd5e636919084ef9743f2d8035a1",
    "title": "Global post-election report",
@@ -13,8 +43,8 @@
    "tldr": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.  The report covers efforts to curb AI misuse and protect election systems.",
    "published": "2026-12-17T17:00:00.000Z",
    "dupes": 1,
-   "score": 0.609,
-   "tier": 1
+   "score": 0.57,
+   "tier": 2
   },
   {
    "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
@@ -26,7 +56,7 @@
    "tldr": "",
    "published": "2026-12-17T19:24:18.000Z",
    "dupes": 1,
-   "score": 0.601,
+   "score": 0.559,
    "tier": 2
   },
   {
@@ -41,7 +71,7 @@
    "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
    "published": "2026-12-17T17:00:35.000Z",
    "dupes": 1,
-   "score": 0.584,
+   "score": 0.545,
    "tier": 2
   },
   {
@@ -54,22 +84,7 @@
    "tldr": "",
    "published": "2026-12-17T17:52:43.000Z",
    "dupes": 1,
-   "score": 0.582,
-   "tier": 2
-  },
-  {
-   "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
-   "published": "2026-12-17T18:53:08.000Z",
-   "dupes": 1,
-   "score": 0.532,
+   "score": 0.542,
    "tier": 2
   },
   {
@@ -84,22 +99,22 @@
    "tldr": "",
    "published": "2026-12-17T17:05:34.000Z",
    "dupes": 1,
-   "score": 0.528,
+   "score": 0.498,
    "tier": 2
   },
   {
-   "id": "773bfe3304b7d92fdfeb1064fbafd3d540d4e44e",
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "source": "Hacker News",
+   "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "source": "The Verge AI",
    "org": [
-    "google"
+    "openai"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T16:45:43.000Z",
+   "tldr": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
+   "published": "2026-12-17T18:53:08.000Z",
    "dupes": 1,
-   "score": 0.527,
+   "score": 0.49,
    "tier": 2
   },
   {
@@ -114,7 +129,7 @@
    "tldr": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
    "published": "2026-12-17T18:12:25.000Z",
    "dupes": 1,
-   "score": 0.524,
+   "score": 0.483,
    "tier": 2
   },
   {
@@ -129,7 +144,7 @@
    "tldr": "",
    "published": "2026-12-17T18:00:10.000Z",
    "dupes": 1,
-   "score": 0.509,
+   "score": 0.469,
    "tier": 2
   },
   {
@@ -147,7 +162,7 @@
     "model"
    ],
    "dupes": 3,
-   "score": 0.473,
+   "score": 0.46,
    "tier": 2
   },
   {
@@ -162,7 +177,7 @@
    "tldr": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
    "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.461,
+   "score": 0.44,
    "tier": 2
   },
   {
@@ -177,8 +192,23 @@
    "tldr": "",
    "published": "2026-12-16T20:03:38.000Z",
    "dupes": 1,
-   "score": 0.438,
+   "score": 0.421,
    "tier": 2
+  },
+  {
+   "id": "cf9e7f8b7e085ae9518b627240452784ae51fc6d",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-14T12:40:17.000Z",
+   "dupes": 2,
+   "score": 0.414,
+   "tier": 3
   },
   {
    "id": "fa3cb8f4cc193f306bb2daa1e74ce863bc5e3e7c",
@@ -192,33 +222,7 @@
    "tldr": "Earth AI",
    "published": "2026-12-16T21:50:44.000Z",
    "dupes": 1,
-   "score": 0.423,
-   "tier": 2
-  },
-  {
-   "id": "2521eacaea280db2affc7cc59f5aa493ca4387da",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.423,
-   "tier": 3
-  },
-  {
-   "id": "824bc9422260b81c3ebf7bfbefffb8c364b82747",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.423,
+   "score": 0.404,
    "tier": 3
   },
   {
@@ -233,35 +237,48 @@
    "tldr": "",
    "published": "2026-12-16T16:00:35.000Z",
    "dupes": 1,
-   "score": 0.418,
+   "score": 0.403,
    "tier": 3
   },
   {
-   "id": "cf9e7f8b7e085ae9518b627240452784ae51fc6d",
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-14T12:40:17.000Z",
-   "dupes": 2,
-   "score": 0.416,
-   "tier": 3
-  },
-  {
-   "id": "19e31c1d63ba9b9d7bce8dfe232973f5597378ab",
-   "title": "Hugging Face Memo Series",
-   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "id": "2521eacaea280db2affc7cc59f5aa493ca4387da",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "source": "Hugging Face Blog",
    "org": [],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-16T12:20:44.000Z",
+   "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.365,
+   "score": 0.403,
+   "tier": 3
+  },
+  {
+   "id": "824bc9422260b81c3ebf7bfbefffb8c364b82747",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.403,
+   "tier": 3
+  },
+  {
+   "id": "fc4e8e19a6cb1f3367383df8a4f26cc1773b319f",
+   "title": "Google Search now forcing login after 30 results",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "source": "Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T00:17:40.000Z",
+   "dupes": 1,
+   "score": 0.362,
    "tier": 3
   },
   {
@@ -276,7 +293,7 @@
    "tldr": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
    "published": "2026-12-16T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.364,
+   "score": 0.356,
    "tier": 3
   },
   {
@@ -291,22 +308,20 @@
    "tldr": "Brex is testing Daybreak in application security.  Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "published": "2026-12-16T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.364,
+   "score": 0.356,
    "tier": 3
   },
   {
-   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
+   "id": "19e31c1d63ba9b9d7bce8dfe232973f5597378ab",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face Blog",
+   "org": [],
    "topic": "ai",
-   "tldr": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "published": "2026-12-15T18:00:00.000Z",
+   "tldr": "",
+   "published": "2026-12-16T12:20:44.000Z",
    "dupes": 1,
-   "score": 0.351,
+   "score": 0.352,
    "tier": 3
   },
   {
@@ -321,7 +336,22 @@
    "tldr": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.  Some flaws may be more reliably exploitable than previously thought.",
    "published": "2026-12-15T18:00:00.000Z",
    "dupes": 1,
-   "score": 0.351,
+   "score": 0.344,
+   "tier": 3
+  },
+  {
+   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "published": "2026-12-15T18:00:00.000Z",
+   "dupes": 1,
+   "score": 0.344,
    "tier": 3
   },
   {
@@ -336,7 +366,7 @@
    "tldr": "",
    "published": "2026-12-15T18:01:30.000Z",
    "dupes": 1,
-   "score": 0.351,
+   "score": 0.344,
    "tier": 3
   },
   {
@@ -354,7 +384,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.35,
+   "score": 0.344,
    "tier": 3
   },
   {
@@ -372,7 +402,7 @@
     "model"
    ],
    "dupes": 1,
-   "score": 0.347,
+   "score": 0.335,
    "tier": 3
   },
   {
@@ -387,7 +417,7 @@
    "tldr": "",
    "published": "2026-12-15T09:55:26.000Z",
    "dupes": 1,
-   "score": 0.337,
+   "score": 0.332,
    "tier": 3
   },
   {
@@ -402,7 +432,7 @@
    "tldr": "1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
    "published": "2026-12-15T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.334,
+   "score": 0.33,
    "tier": 3
   },
   {
@@ -417,7 +447,7 @@
    "tldr": "Enterprise AI use more than doubled in 2026, and agents spread across industries.  See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
    "published": "2026-12-15T06:00:00.000Z",
    "dupes": 1,
-   "score": 0.332,
+   "score": 0.328,
    "tier": 3
   },
   {
@@ -435,141 +465,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.332,
-   "tier": 3
-  },
-  {
-   "id": "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "source": "The Verge AI",
-   "org": [
-    "meta"
-   ],
-   "topic": "ai",
-   "tldr": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
-   "published": "2026-12-16T18:30:00.000Z",
-   "dupes": 1,
-   "score": 0.33,
-   "tier": 3
-  },
-  {
-   "id": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "source": "The Verge AI",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
-   "published": "2026-12-16T18:20:59.000Z",
-   "dupes": 1,
-   "score": 0.329,
-   "tier": 3
-  },
-  {
-   "id": "708d63d6d7c24a24764785572fa15d6fba8d3a32",
-   "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
-   "source": "Meta Newsroom",
-   "org": [
-    "meta"
-   ],
-   "topic": "ai",
-   "tldr": "Muse, Meta’s personal AI agent is now available in India.  The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
-   "published": "2026-12-16T05:16:27.000Z",
-   "dupes": 1,
-   "score": 0.328,
-   "tier": 3
-  },
-  {
-   "id": "f258e33b5eb5e3ada64c4f66437833726467e71f",
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-16T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.326,
-   "tier": 3
-  },
-  {
-   "id": "c0248bc467732a3fc32da4e53b97603396ce4e22",
-   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek",
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-16T16:53:55.000Z",
-   "dupes": 1,
-   "score": 0.324,
-   "tier": 3
-  },
-  {
-   "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.  Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "published": "2026-12-14T20:00:00.000Z",
-   "dupes": 1,
-   "score": 0.322,
-   "tier": 3
-  },
-  {
-   "id": "b58f395e0bf103549574fa0de870fb7da5d7abed",
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most…",
-   "published": "2026-12-16T16:33:19.000Z",
-   "dupes": 1,
-   "score": 0.321,
-   "tier": 3
-  },
-  {
-   "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
-   "title": "Meet Skydive",
-   "url": "https://openai.com/index/meet-skydive",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Skydive lets ChatGPT see and operate your Mac in real time.  Give it typed or voice instructions and guide it while it works.",
-   "published": "2026-12-14T18:00:00.000Z",
-   "dupes": 1,
-   "score": 0.32,
-   "tier": 3
-  },
-  {
-   "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
-   "title": "Is insurance the answer?",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "published": "2026-12-14T18:00:00.000Z",
-   "dupes": 1,
-   "score": 0.32,
+   "score": 0.325,
    "tier": 3
   },
   {
@@ -591,6 +487,79 @@
    "tier": 3
   },
   {
+   "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.  Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "published": "2026-12-14T20:00:00.000Z",
+   "dupes": 1,
+   "score": 0.319,
+   "tier": 3
+  },
+  {
+   "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Skydive lets ChatGPT see and operate your Mac in real time.  Give it typed or voice instructions and guide it while it works.",
+   "published": "2026-12-14T18:00:00.000Z",
+   "dupes": 1,
+   "score": 0.318,
+   "tier": 3
+  },
+  {
+   "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "published": "2026-12-14T18:00:00.000Z",
+   "dupes": 1,
+   "score": 0.318,
+   "tier": 3
+  },
+  {
+   "id": "708d63d6d7c24a24764785572fa15d6fba8d3a32",
+   "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
+   "source": "Meta Newsroom",
+   "org": [
+    "meta"
+   ],
+   "topic": "ai",
+   "tldr": "Muse, Meta’s personal AI agent is now available in India.  The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+   "published": "2026-12-16T05:16:27.000Z",
+   "dupes": 1,
+   "score": 0.318,
+   "tier": 3
+  },
+  {
+   "id": "f258e33b5eb5e3ada64c4f66437833726467e71f",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-16T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.318,
+   "tier": 3
+  },
+  {
    "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
    "title": "Preserving human understanding in the age of superintelligence",
    "url": "https://openai.com/index/preserving-human-understanding",
@@ -602,20 +571,35 @@
    "tldr": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
    "published": "2026-12-14T12:00:00.000Z",
    "dupes": 1,
-   "score": 0.316,
+   "score": 0.314,
    "tier": 3
   },
   {
-   "id": "0eed3d618a97cbf63b27744b391364af30148f05",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "source": "Hugging Face Blog",
+   "id": "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge AI",
    "org": [
-    "nvidia"
+    "meta"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-15T18:00:53.000Z",
+   "tldr": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+   "published": "2026-12-16T18:30:00.000Z",
+   "dupes": 1,
+   "score": 0.314,
+   "tier": 3
+  },
+  {
+   "id": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge AI",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+   "published": "2026-12-16T18:20:59.000Z",
    "dupes": 1,
    "score": 0.313,
    "tier": 3
@@ -632,7 +616,7 @@
    "tldr": "MIXI uses Codex to test mobile games and build tools across teams.  One employee who had never coded connected a robot to a sensor for a trial in about a week.",
    "published": "2026-12-14T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.31,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -647,7 +631,7 @@
    "tldr": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
    "published": "2026-12-14T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.31,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -662,7 +646,38 @@
    "tldr": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
    "published": "2026-12-14T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.31,
+   "score": 0.309,
+   "tier": 3
+  },
+  {
+   "id": "c0248bc467732a3fc32da4e53b97603396ce4e22",
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek",
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-16T16:53:55.000Z",
+   "dupes": 1,
+   "score": 0.309,
+   "tier": 3
+  },
+  {
+   "id": "b58f395e0bf103549574fa0de870fb7da5d7abed",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source": "The Verge AI",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most…",
+   "published": "2026-12-16T16:33:19.000Z",
+   "dupes": 1,
+   "score": 0.305,
    "tier": 3
   },
   {
@@ -675,7 +690,7 @@
    "tldr": "",
    "published": "2026-12-15T15:47:52.000Z",
    "dupes": 1,
-   "score": 0.309,
+   "score": 0.303,
    "tier": 3
   },
   {
@@ -688,22 +703,7 @@
    "tldr": "",
    "published": "2026-12-15T15:13:08.000Z",
    "dupes": 1,
-   "score": 0.308,
-   "tier": 3
-  },
-  {
-   "id": "3e457bc6400d79a1e3c85d01fd8c18ae4e5591dc",
-   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "I'm usually averse to talking to technology when a reasonable alternative exists.  But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
-   "published": "2026-12-16T13:00:00.000Z",
-   "dupes": 1,
-   "score": 0.305,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -763,7 +763,7 @@
    "tldr": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA…",
    "published": "2026-12-14T17:00:57.000Z",
    "dupes": 1,
-   "score": 0.294,
+   "score": 0.292,
    "tier": 3
   },
   {
@@ -776,7 +776,7 @@
    "tldr": "",
    "published": "2026-12-15T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.288,
+   "score": 0.285,
    "tier": 3
   },
   {
@@ -789,22 +789,7 @@
    "tldr": "",
    "published": "2026-12-15T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.288,
-   "tier": 3
-  },
-  {
-   "id": "8bdfbfb95bdb466f16775b7c76020c7ef9f8aeec",
-   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-16T09:15:56.000Z",
-   "dupes": 1,
-   "score": 0.286,
+   "score": 0.285,
    "tier": 3
   },
   {
@@ -819,7 +804,7 @@
    "tldr": "The ability to avoid giving actionable answers to harmful requests is important for AI safety.  Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective…",
    "published": "2026-12-14T17:01:03.000Z",
    "dupes": 1,
-   "score": 0.282,
+   "score": 0.279,
    "tier": 3
   },
   {
@@ -841,18 +826,18 @@
    "tier": 3
   },
   {
-   "id": "da5e58e661577a05195236626baf9daff202a136",
-   "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
-   "url": "https://twitter.com/ArtificialAnlys/status/2132946759966224819",
+   "id": "8bdfbfb95bdb466f16775b7c76020c7ef9f8aeec",
+   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
    "source": "HN · DeepSeek",
    "org": [
     "deepseek"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-16T05:21:33.000Z",
+   "published": "2026-12-16T09:15:56.000Z",
    "dupes": 1,
-   "score": 0.267,
+   "score": 0.274,
    "tier": 3
   },
   {
@@ -897,6 +882,21 @@
    "published": "2026-12-11T00:00:00.000Z",
    "dupes": 1,
    "score": 0.263,
+   "tier": 3
+  },
+  {
+   "id": "da5e58e661577a05195236626baf9daff202a136",
+   "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
+   "url": "https://twitter.com/ArtificialAnlys/status/2132946759966224819",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-16T05:21:33.000Z",
+   "dupes": 1,
+   "score": 0.257,
    "tier": 3
   }
  ]
