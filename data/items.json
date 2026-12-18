@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-18T03:30:33.108Z",
+ "generated": "2026-12-18T10:13:43.007Z",
  "items": [
-  {
-   "id": "3df2963f802c46119fb21c707d781d5a63a7dbc3",
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
-   "source": "Ars Technica",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI canceled plans to unveil the gadget this year.",
-   "published": "2026-12-17T21:45:45.000Z",
-   "dupes": 2,
-   "score": 0.751,
-   "tier": 1
-  },
   {
    "id": "41d93c085c7cf8bc12b75581fd0c4e149045219c",
    "title": "New model on Hugging Face: google/gmr-v4",
@@ -31,22 +16,37 @@
     "model"
    ],
    "dupes": 4,
-   "score": 0.746,
+   "score": 0.734,
+   "tier": 1
+  },
+  {
+   "id": "3df2963f802c46119fb21c707d781d5a63a7dbc3",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+   "source": "Ars Technica",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI canceled plans to unveil the gadget this year.",
+   "published": "2026-12-17T21:45:45.000Z",
+   "dupes": 2,
+   "score": 0.723,
    "tier": 2
   },
   {
-   "id": "9ae56c3237796a5d7e3862cbcdd57bfe82b1f5fc",
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
+   "id": "e86c773126ef292af9428f79143c171dee444f14",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "source": "Hugging Face Blog",
    "org": [
-    "anthropic"
+    "nvidia"
    ],
    "topic": "ai",
-   "tldr": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-   "published": "2026-12-18T03:17:44.000Z",
+   "tldr": "",
+   "published": "2026-12-18T05:00:13.000Z",
    "dupes": 1,
-   "score": 0.714,
+   "score": 0.698,
    "tier": 2
   },
   {
@@ -61,22 +61,7 @@
    "tldr": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act.",
    "published": "2026-12-17T15:29:51.000Z",
    "dupes": 2,
-   "score": 0.709,
-   "tier": 2
-  },
-  {
-   "id": "59f1bf3e6f68d02625bf10eac006310d822650c9",
-   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "source": "Hugging Face Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T22:51:03.000Z",
-   "dupes": 1,
-   "score": 0.701,
+   "score": 0.685,
    "tier": 2
   },
   {
@@ -91,7 +76,7 @@
    "tldr": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.  The report covers efforts to curb AI misuse and protect election systems.",
    "published": "2026-12-17T17:00:00.000Z",
    "dupes": 1,
-   "score": 0.7,
+   "score": 0.675,
    "tier": 2
   },
   {
@@ -106,7 +91,25 @@
    "tldr": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
    "published": "2026-12-17T23:22:33.000Z",
    "dupes": 1,
-   "score": 0.695,
+   "score": 0.666,
+   "tier": 2
+  },
+  {
+   "id": "75dcf071e3ca634a59c0a37da7114f5a0f197f97",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "source": "Hacker News",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-18T05:30:04.000Z",
+   "badges": [
+    "oss"
+   ],
+   "dupes": 1,
+   "score": 0.664,
    "tier": 2
   },
   {
@@ -121,7 +124,7 @@
    "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
    "published": "2026-12-17T17:00:35.000Z",
    "dupes": 1,
-   "score": 0.684,
+   "score": 0.659,
    "tier": 2
   },
   {
@@ -136,7 +139,7 @@
    "tldr": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
    "published": "2026-12-17T20:52:29.000Z",
    "dupes": 1,
-   "score": 0.684,
+   "score": 0.657,
    "tier": 2
   },
   {
@@ -151,22 +154,22 @@
    "tldr": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
    "published": "2026-12-17T16:51:38.000Z",
    "dupes": 1,
-   "score": 0.675,
+   "score": 0.65,
    "tier": 2
   },
   {
-   "id": "b7179f5afc54b353c22408dd68cbb59e172f1f38",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
-   "source": "TechCrunch",
+   "id": "9ae56c3237796a5d7e3862cbcdd57bfe82b1f5fc",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
    "org": [
     "anthropic"
    ],
    "topic": "ai",
-   "tldr": "Claude can also now live translate a conversation with another person",
-   "published": "2026-12-17T18:00:08.000Z",
+   "tldr": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "published": "2026-12-18T07:06:04.000Z",
    "dupes": 1,
-   "score": 0.672,
+   "score": 0.648,
    "tier": 2
   },
   {
@@ -181,22 +184,7 @@
    "tldr": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
    "published": "2026-12-17T17:42:57.000Z",
    "dupes": 1,
-   "score": 0.67,
-   "tier": 2
-  },
-  {
-   "id": "98485e87b11cdb2c052815fea5373b2c526ad272",
-   "title": "Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T17:05:34.000Z",
-   "dupes": 1,
-   "score": 0.653,
+   "score": 0.645,
    "tier": 2
   },
   {
@@ -211,37 +199,22 @@
    "tldr": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
    "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.644,
-   "tier": 3
+   "score": 0.627,
+   "tier": 2
   },
   {
-   "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
-   "published": "2026-12-17T18:53:08.000Z",
-   "dupes": 1,
-   "score": 0.643,
-   "tier": 3
-  },
-  {
-   "id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "source": "The Verge AI",
+   "id": "b7179f5afc54b353c22408dd68cbb59e172f1f38",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+   "source": "TechCrunch",
    "org": [
     "anthropic"
    ],
    "topic": "ai",
-   "tldr": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
-   "published": "2026-12-17T18:12:25.000Z",
+   "tldr": "Claude can also now live translate a conversation with another person",
+   "published": "2026-12-17T18:00:08.000Z",
    "dupes": 1,
-   "score": 0.64,
+   "score": 0.621,
    "tier": 3
   },
   {
@@ -256,25 +229,52 @@
    "tldr": "",
    "published": "2026-12-16T20:03:38.000Z",
    "dupes": 1,
-   "score": 0.633,
+   "score": 0.618,
    "tier": 3
   },
   {
-   "id": "6dd2adaed7878f54f141b68e1c1a85a1ce2c88cc",
-   "title": "New model on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "source": "HF · DeepSeek",
+   "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "source": "The Verge AI",
    "org": [
-    "deepseek"
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
+   "published": "2026-12-17T18:53:08.000Z",
+   "dupes": 1,
+   "score": 0.617,
+   "tier": 3
+  },
+  {
+   "id": "23695ecd0b830734f6ab9a0c3f2b76ddc7fbea3a",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+   "source": "Google DeepMind",
+   "org": [
+    "google"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-12T15:40:56.000Z",
-   "badges": [
-    "model"
+   "published": "2026-12-16T16:00:35.000Z",
+   "dupes": 1,
+   "score": 0.61,
+   "tier": 3
+  },
+  {
+   "id": "98485e87b11cdb2c052815fea5373b2c526ad272",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
    ],
-   "dupes": 4,
-   "score": 0.628,
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T17:05:34.000Z",
+   "dupes": 1,
+   "score": 0.607,
    "tier": 3
   },
   {
@@ -289,7 +289,7 @@
    "tldr": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
    "published": "2026-12-17T02:23:09.000Z",
    "dupes": 1,
-   "score": 0.618,
+   "score": 0.6,
    "tier": 3
   },
   {
@@ -304,7 +304,7 @@
    "tldr": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
    "published": "2026-12-17T00:18:13.000Z",
    "dupes": 1,
-   "score": 0.612,
+   "score": 0.595,
    "tier": 3
   },
   {
@@ -319,7 +319,7 @@
    "tldr": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA…",
    "published": "2026-12-14T17:00:57.000Z",
    "dupes": 1,
-   "score": 0.544,
+   "score": 0.539,
    "tier": 3
   },
   {
@@ -334,37 +334,7 @@
    "tldr": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
    "published": "2026-12-17T12:21:42.000Z",
    "dupes": 1,
-   "score": 0.544,
-   "tier": 3
-  },
-  {
-   "id": "cd12b8096c67e3e30bd1a08c2eb5e04965b42ed8",
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "sys kernel driver.",
-   "published": "2026-12-17T11:19:46.000Z",
-   "dupes": 1,
-   "score": 0.542,
-   "tier": 3
-  },
-  {
-   "id": "925e2b8faee306ef59048277704a24b7c4c21f99",
-   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.  The documents signal a need to industry, international partners, and academia for research,…",
-   "published": "2026-12-17T16:52:46.000Z",
-   "dupes": 1,
-   "score": 0.538,
+   "score": 0.49,
    "tier": 3
   },
   {
@@ -379,67 +349,22 @@
    "tldr": "NET flaw to breach vulnerable servers.  8), also known as NemesIIS, which allows unauthenticated remote code execution.",
    "published": "2026-12-15T09:27:30.000Z",
    "dupes": 2,
-   "score": 0.536,
+   "score": 0.489,
    "tier": 3
   },
   {
-   "id": "8ce3dbadab5d4fdb943cb53df36d6f36f12e4337",
-   "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
-   "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission",
-   "source": "SpaceNews",
+   "id": "cd12b8096c67e3e30bd1a08c2eb5e04965b42ed8",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited",
+   "source": "BleepingComputer",
    "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "East Aurora, NY — Moog Inc.  B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for…",
-   "published": "2026-12-17T15:52:56.000Z",
-   "dupes": 1,
-   "score": 0.528,
-   "tier": 3
-  },
-  {
-   "id": "0dedde7014af7fa096d3b36f382d82c4591b7a5f",
-   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-   "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Quick Summary: Click here for Roman’s FIRST IMAGES!!  Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
-   "published": "2026-12-16T21:08:26.000Z",
-   "dupes": 1,
-   "score": 0.507,
-   "tier": 3
-  },
-  {
-   "id": "3e56e12bb5cf3228699db5ad56d78c8ab1dcd9cb",
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "source": "The Hacker News",
-   "org": [
-    "anthropic"
+    "microsoft"
    ],
    "topic": "security",
-   "tldr": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic…",
-   "published": "2026-12-14T07:57:25.000Z",
+   "tldr": "sys kernel driver.",
+   "published": "2026-12-17T11:19:46.000Z",
    "dupes": 1,
-   "score": 0.506,
-   "tier": 3
-  },
-  {
-   "id": "a3562ca343ab687cd19b55e72e6b87a6fdaeaa68",
-   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-   "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.  BioSCape is NASA’s first biodiversity airborne campaign in South Africa…",
-   "published": "2026-12-16T18:53:01.000Z",
-   "dupes": 1,
-   "score": 0.504,
+   "score": 0.488,
    "tier": 3
   },
   {
@@ -454,7 +379,7 @@
    "tldr": "Tooling and permissions issues led to a delay in automated recovery.",
    "published": "2026-12-14T19:47:27.000Z",
    "dupes": 1,
-   "score": 0.482,
+   "score": 0.437,
    "tier": 3
   },
   {
@@ -469,7 +394,7 @@
    "tldr": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks…",
    "published": "2026-12-14T17:01:55.000Z",
    "dupes": 1,
-   "score": 0.473,
+   "score": 0.428,
    "tier": 3
   },
   {
@@ -485,22 +410,7 @@
    "tldr": "A lot of security advice boils down to checking who sent you something.  This week, that wouldn't have helped much.",
    "published": "2026-12-14T15:37:39.000Z",
    "dupes": 1,
-   "score": 0.472,
-   "tier": 3
-  },
-  {
-   "id": "9fbec47492580c80d58a941a185a51b24c40fbae",
-   "title": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027",
-   "url": "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "The New York Game Awards has announced the nominees for its 2027 ceremony, with Grand Theft Auto 6 nominated for eight awards across six categories.",
-   "published": "2026-12-16T09:17:50.000Z",
-   "dupes": 2,
-   "score": 0.463,
+   "score": 0.427,
    "tier": 3
   },
   {
@@ -515,7 +425,7 @@
    "tldr": "The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.",
    "published": "2026-12-17T17:51:10.000Z",
    "dupes": 1,
-   "score": 0.457,
+   "score": 0.413,
    "tier": 3
   },
   {
@@ -530,7 +440,7 @@
    "tldr": "Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale.",
    "published": "2026-12-17T15:02:00.000Z",
    "dupes": 1,
-   "score": 0.452,
+   "score": 0.409,
    "tier": 3
   },
   {
@@ -545,22 +455,22 @@
    "tldr": "14 billion.",
    "published": "2026-12-17T14:00:00.000Z",
    "dupes": 1,
-   "score": 0.451,
+   "score": 0.407,
    "tier": 3
   },
   {
-   "id": "509a1fb3d00ebf8966febdeca3b16d1a673792a1",
-   "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-   "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program",
-   "source": "Ars Technica · Space",
+   "id": "925e2b8faee306ef59048277704a24b7c4c21f99",
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+   "source": "NASA",
    "org": [
     "nasa"
    ],
    "topic": "space",
-   "tldr": "\"We look forward to working with NASA.\"",
-   "published": "2026-12-14T14:59:03.000Z",
+   "tldr": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.  The documents signal a need to industry, international partners, and academia for research,…",
+   "published": "2026-12-17T16:52:46.000Z",
    "dupes": 1,
-   "score": 0.446,
+   "score": 0.403,
    "tier": 3
   },
   {
@@ -575,22 +485,76 @@
    "tldr": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.  It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
    "published": "2026-12-18T02:01:55.000Z",
    "dupes": 1,
-   "score": 0.442,
+   "score": 0.399,
    "tier": 3
   },
   {
-   "id": "f380a557f7922e30f16f142629657ceb1cb4005d",
-   "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-   "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again",
-   "source": "Ars Technica · Space",
+   "id": "8ce3dbadab5d4fdb943cb53df36d6f36f12e4337",
+   "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
+   "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission",
+   "source": "SpaceNews",
    "org": [
     "nasa"
    ],
    "topic": "space",
-   "tldr": "Voyager 1 is now more than one light-day from Earth.",
-   "published": "2026-12-11T20:07:30.000Z",
+   "tldr": "East Aurora, NY — Moog Inc.  B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for…",
+   "published": "2026-12-17T15:52:56.000Z",
    "dupes": 1,
-   "score": 0.434,
+   "score": 0.393,
+   "tier": 3
+  },
+  {
+   "id": "e169d7d43b4eec02b770e38897dabaaa4cf3d2b3",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.",
+   "published": "2026-12-18T09:16:32.000Z",
+   "dupes": 1,
+   "score": 0.382,
+   "tier": 3
+  },
+  {
+   "id": "9fbec47492580c80d58a941a185a51b24c40fbae",
+   "title": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027",
+   "url": "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "The New York Game Awards has announced the nominees for its 2027 ceremony, with Grand Theft Auto 6 nominated for eight awards across six categories.",
+   "published": "2026-12-16T09:17:50.000Z",
+   "dupes": 1,
+   "score": 0.379,
+   "tier": 3
+  },
+  {
+   "id": "73d77e45cf9bd7fb14f080b5e149bb6aba97b627",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "S.  Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities…",
+   "published": "2026-12-18T08:56:08.000Z",
+   "dupes": 1,
+   "score": 0.373,
+   "tier": 3
+  },
+  {
+   "id": "c5c5488dd5119d4002b0f37a938ec54122b6f7a9",
+   "title": "Perseverance Update: The Martian Graffiti Artist",
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "D.  student at Imperial College London Dec.",
+   "published": "2026-12-18T06:12:30.000Z",
+   "dupes": 1,
+   "score": 0.372,
    "tier": 3
   },
   {
@@ -603,7 +567,33 @@
    "tldr": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.",
    "published": "2026-12-17T17:32:37.000Z",
    "dupes": 2,
-   "score": 0.397,
+   "score": 0.372,
+   "tier": 3
+  },
+  {
+   "id": "a866b40b4500d4e86c895b79ba937d9e5046ba38",
+   "title": "A Gold View of the Blue Planet",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+   "published": "2026-12-18T05:01:00.000Z",
+   "dupes": 1,
+   "score": 0.367,
+   "tier": 3
+  },
+  {
+   "id": "f692041222c475640ad9ba1b0a670e7cd89aa064",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
+   "published": "2026-12-17T14:27:54.000Z",
+   "dupes": 2,
+   "score": 0.361,
    "tier": 3
   },
   {
@@ -619,33 +609,46 @@
    "tldr": "Memory production for Apple's in-house modems is expected to begin in 2028.",
    "published": "2026-12-17T19:51:27.000Z",
    "dupes": 1,
-   "score": 0.393,
+   "score": 0.36,
    "tier": 3
   },
   {
-   "id": "f692041222c475640ad9ba1b0a670e7cd89aa064",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks",
-   "source": "BleepingComputer",
+   "id": "2621a255233d0a9a834720edae2609933d45959e",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "source": "The Hacker News",
    "org": [],
    "topic": "security",
-   "tldr": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
-   "published": "2026-12-17T14:27:54.000Z",
-   "dupes": 2,
-   "score": 0.385,
-   "tier": 3
-  },
-  {
-   "id": "03c63dd3fbdcdbed9324b914af44cd032185f487",
-   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [],
-   "topic": "security",
-   "tldr": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "published": "2026-12-18T00:32:48.000Z",
+   "tldr": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.  Both are high-severity privilege…",
+   "published": "2026-12-18T06:00:54.000Z",
    "dupes": 1,
-   "score": 0.38,
+   "score": 0.359,
+   "tier": 3
+  },
+  {
+   "id": "e20f692d93d667d9d57333727668f5048a9aad9f",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.  3), the vulnerability is a…",
+   "published": "2026-12-18T05:21:43.000Z",
+   "dupes": 1,
+   "score": 0.356,
+   "tier": 3
+  },
+  {
+   "id": "df185622f887c7a734cb1a68b4763555e7ae7223",
+   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "source": "Hacker News",
+   "org": [],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-18T05:40:48.000Z",
+   "dupes": 1,
+   "score": 0.349,
    "tier": 3
   },
   {
@@ -658,46 +661,20 @@
    "tldr": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec.  11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars…",
    "published": "2026-12-17T22:05:52.000Z",
    "dupes": 1,
-   "score": 0.366,
+   "score": 0.339,
    "tier": 3
   },
   {
-   "id": "c235c5e15c41ff011680fad4cd2600d7f42ae9a9",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
-   "source": "TechCrunch",
+   "id": "7558e731238dec695316f3a25465e326f56a34a7",
+   "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures",
+   "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+   "source": "GamesIndustry.biz",
    "org": [],
-   "topic": "compute",
-   "tldr": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "published": "2026-12-17T19:55:41.000Z",
+   "topic": "gaming",
+   "tldr": "The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year.",
+   "published": "2026-12-18T09:22:40.000Z",
    "dupes": 1,
-   "score": 0.36,
-   "tier": 3
-  },
-  {
-   "id": "922dc12d3fd315cb1f2270109558ad03857d398b",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.",
-   "published": "2026-12-17T20:19:23.000Z",
-   "dupes": 1,
-   "score": 0.353,
-   "tier": 3
-  },
-  {
-   "id": "367c77f965c1013d2649b9c4de1dfdf6d8ddf9f9",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.",
-   "published": "2026-12-17T19:24:00.000Z",
-   "dupes": 1,
-   "score": 0.349,
+   "score": 0.327,
    "tier": 3
   },
   {
@@ -710,7 +687,22 @@
    "tldr": "This new image from the NASA/ESA Hubble Space Telescope, released Dec.  15, 2026, features a rarely seen site of star formation.",
    "published": "2026-12-17T17:13:58.000Z",
    "dupes": 1,
-   "score": 0.346,
+   "score": 0.323,
+   "tier": 3
+  },
+  {
+   "id": "509a1fb3d00ebf8966febdeca3b16d1a673792a1",
+   "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+   "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program",
+   "source": "Ars Technica · Space",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "\"We look forward to working with NASA.\"",
+   "published": "2026-12-14T14:59:03.000Z",
+   "dupes": 1,
+   "score": 0.321,
    "tier": 3
   },
   {
@@ -723,7 +715,7 @@
    "tldr": "io.  They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews .",
    "published": "2026-12-17T18:31:12.000Z",
    "dupes": 1,
-   "score": 0.344,
+   "score": 0.319,
    "tier": 3
   },
   {
@@ -736,7 +728,22 @@
    "tldr": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its…",
    "published": "2026-12-17T16:00:00.000Z",
    "dupes": 1,
-   "score": 0.334,
+   "score": 0.311,
+   "tier": 3
+  },
+  {
+   "id": "f380a557f7922e30f16f142629657ceb1cb4005d",
+   "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+   "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again",
+   "source": "Ars Technica · Space",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Voyager 1 is now more than one light-day from Earth.",
+   "published": "2026-12-11T20:07:30.000Z",
+   "dupes": 1,
+   "score": 0.311,
    "tier": 3
   },
   {
@@ -751,7 +758,7 @@
    "tldr": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
    "published": "2026-12-17T12:15:24.000Z",
    "dupes": 1,
-   "score": 0.323,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -764,7 +771,7 @@
    "tldr": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
    "published": "2026-12-17T05:00:00.000Z",
    "dupes": 1,
-   "score": 0.306,
+   "score": 0.288,
    "tier": 3
   },
   {
@@ -777,20 +784,7 @@
    "tldr": "Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs.",
    "published": "2026-12-17T11:21:50.000Z",
    "dupes": 1,
-   "score": 0.274,
-   "tier": 3
-  },
-  {
-   "id": "ec1cd22f218104e3f6e4ae5fddfa5afc8725e6e1",
-   "title": "England's esports team crowned champions of Europe",
-   "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-   "published": "2026-12-17T13:05:17.000Z",
-   "dupes": 1,
-   "score": 0.273,
+   "score": 0.256,
    "tier": 3
   }
  ]
