@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-19T11:19:13.909Z",
+ "generated": "2026-12-19T15:58:42.437Z",
  "items": [
+  {
+   "id": "c8674f293dc35d696e8df4a6dddc93b5d230d6ae",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-19T14:06:24.000Z",
+   "dupes": 1,
+   "score": 0.542,
+   "tier": 1
+  },
+  {
+   "id": "4980d15ecb357811e28eaf985c514024e48b3f68",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "source": "Hacker News",
+   "org": [
+    "anthropic",
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-19T13:39:22.000Z",
+   "dupes": 1,
+   "score": 0.526,
+   "tier": 2
+  },
+  {
+   "id": "cf9e7f8b7e085ae9518b627240452784ae51fc6d",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-14T12:40:17.000Z",
+   "dupes": 3,
+   "score": 0.466,
+   "tier": 2
+  },
   {
    "id": "d78bbcf7d262fa9ba6386d3cea9805078437c5a5",
    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -13,8 +59,8 @@
    "tldr": "Machine Intelligence",
    "published": "2026-12-18T22:05:00.000Z",
    "dupes": 1,
-   "score": 0.485,
-   "tier": 1
+   "score": 0.451,
+   "tier": 2
   },
   {
    "id": "31f53144efefb1cc94b996eb08d3e865ba53f29f",
@@ -28,22 +74,7 @@
    "tldr": "Algorithms & Theory",
    "published": "2026-12-18T19:40:00.000Z",
    "dupes": 1,
-   "score": 0.467,
-   "tier": 2
-  },
-  {
-   "id": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-18T23:17:24.000Z",
-   "dupes": 1,
-   "score": 0.451,
+   "score": 0.435,
    "tier": 2
   },
   {
@@ -58,22 +89,7 @@
    "tldr": "Health & Bioscience",
    "published": "2026-12-18T16:53:57.000Z",
    "dupes": 1,
-   "score": 0.447,
-   "tier": 2
-  },
-  {
-   "id": "2d45cb4228140f28e2781953db727422dcedc4d1",
-   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-   "source": "Meta Newsroom",
-   "org": [
-    "meta"
-   ],
-   "topic": "ai",
-   "tldr": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more.  Today, the…",
-   "published": "2026-12-18T20:00:47.000Z",
-   "dupes": 1,
-   "score": 0.444,
+   "score": 0.419,
    "tier": 2
   },
   {
@@ -91,7 +107,37 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.44,
+   "score": 0.417,
+   "tier": 2
+  },
+  {
+   "id": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-18T23:17:24.000Z",
+   "dupes": 1,
+   "score": 0.417,
+   "tier": 2
+  },
+  {
+   "id": "2d45cb4228140f28e2781953db727422dcedc4d1",
+   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+   "source": "Meta Newsroom",
+   "org": [
+    "meta"
+   ],
+   "topic": "ai",
+   "tldr": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more.  Today, the…",
+   "published": "2026-12-18T20:00:47.000Z",
+   "dupes": 1,
+   "score": 0.412,
    "tier": 2
   },
   {
@@ -106,7 +152,7 @@
    "tldr": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
    "published": "2026-12-18T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.422,
+   "score": 0.402,
    "tier": 2
   },
   {
@@ -121,67 +167,7 @@
    "tldr": "2 brings full-duplex video to ChatGPT and the OpenAI API.  It can see what you share while listening and responding to you in real time.",
    "published": "2026-12-18T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.422,
-   "tier": 2
-  },
-  {
-   "id": "2fe628f83eba969fa66464b849053e1454add39a",
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
-   "published": "2026-12-18T23:04:08.000Z",
-   "dupes": 1,
-   "score": 0.418,
-   "tier": 2
-  },
-  {
-   "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
-   "title": "Gemini Helium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-18T16:33:12.000Z",
-   "dupes": 1,
-   "score": 0.415,
-   "tier": 2
-  },
-  {
-   "id": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
-   "title": "Anthropic's Rattle Language",
-   "url": "https://github.com/anthropics/rattle",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-18T16:15:01.000Z",
-   "dupes": 1,
-   "score": 0.411,
-   "tier": 2
-  },
-  {
-   "id": "cf9e7f8b7e085ae9518b627240452784ae51fc6d",
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-14T12:40:17.000Z",
-   "dupes": 2,
-   "score": 0.404,
+   "score": 0.402,
    "tier": 2
   },
   {
@@ -199,8 +185,53 @@
     "model"
    ],
    "dupes": 3,
-   "score": 0.397,
+   "score": 0.393,
    "tier": 2
+  },
+  {
+   "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+   "source": "Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-18T16:33:12.000Z",
+   "dupes": 1,
+   "score": 0.391,
+   "tier": 2
+  },
+  {
+   "id": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-18T16:15:01.000Z",
+   "dupes": 1,
+   "score": 0.387,
+   "tier": 3
+  },
+  {
+   "id": "2fe628f83eba969fa66464b849053e1454add39a",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "source": "The Verge AI",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+   "published": "2026-12-18T23:04:08.000Z",
+   "dupes": 1,
+   "score": 0.383,
+   "tier": 3
   },
   {
    "id": "82e2ef08ecd121b59057ba02ba7c8e9b22abe595",
@@ -214,7 +245,7 @@
    "tldr": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.39,
+   "score": 0.375,
    "tier": 3
   },
   {
@@ -229,7 +260,7 @@
    "tldr": "5, while GPT-6 raises the share of bug findings users act on by 20%.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.39,
+   "score": 0.375,
    "tier": 3
   },
   {
@@ -244,7 +275,7 @@
    "tldr": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.39,
+   "score": 0.375,
    "tier": 3
   },
   {
@@ -259,37 +290,7 @@
    "tldr": "OpenAI models sped up inference on Etched chips.  In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.39,
-   "tier": 3
-  },
-  {
-   "id": "2955448204d96171206f852add00e59cc22d6539",
-   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-18T14:57:47.000Z",
-   "dupes": 1,
-   "score": 0.373,
-   "tier": 3
-  },
-  {
-   "id": "e86c773126ef292af9428f79143c171dee444f14",
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "source": "Hugging Face Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-18T05:00:13.000Z",
-   "dupes": 1,
-   "score": 0.371,
+   "score": 0.375,
    "tier": 3
   },
   {
@@ -304,7 +305,22 @@
    "tldr": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.  The report covers efforts to curb AI misuse and protect election systems.",
    "published": "2026-12-17T17:00:00.000Z",
    "dupes": 1,
-   "score": 0.369,
+   "score": 0.357,
+   "tier": 3
+  },
+  {
+   "id": "e86c773126ef292af9428f79143c171dee444f14",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "source": "Hugging Face Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-18T05:00:13.000Z",
+   "dupes": 1,
+   "score": 0.354,
    "tier": 3
   },
   {
@@ -317,22 +333,7 @@
    "tldr": "",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.352,
-   "tier": 3
-  },
-  {
-   "id": "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.  Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is…",
-   "published": "2026-12-18T13:00:03.000Z",
-   "dupes": 1,
-   "score": 0.348,
+   "score": 0.338,
    "tier": 3
   },
   {
@@ -347,20 +348,7 @@
    "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
    "published": "2026-12-17T17:00:35.000Z",
    "dupes": 1,
-   "score": 0.344,
-   "tier": 3
-  },
-  {
-   "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T19:24:18.000Z",
-   "dupes": 1,
-   "score": 0.338,
+   "score": 0.332,
    "tier": 3
   },
   {
@@ -375,20 +363,7 @@
    "tldr": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
    "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.336,
-   "tier": 3
-  },
-  {
-   "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T17:52:43.000Z",
-   "dupes": 1,
-   "score": 0.333,
+   "score": 0.33,
    "tier": 3
   },
   {
@@ -403,7 +378,35 @@
    "tldr": "",
    "published": "2026-12-16T20:03:38.000Z",
    "dupes": 1,
-   "score": 0.331,
+   "score": 0.326,
+   "tier": 3
+  },
+  {
+   "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T19:24:18.000Z",
+   "dupes": 1,
+   "score": 0.325,
+   "tier": 3
+  },
+  {
+   "id": "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.  Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is…",
+   "published": "2026-12-18T13:00:03.000Z",
+   "dupes": 1,
+   "score": 0.324,
    "tier": 3
   },
   {
@@ -418,25 +421,20 @@
    "tldr": "",
    "published": "2026-12-16T16:00:35.000Z",
    "dupes": 1,
-   "score": 0.326,
+   "score": 0.322,
    "tier": 3
   },
   {
-   "id": "6dd2adaed7878f54f141b68e1c1a85a1ce2c88cc",
-   "title": "New model on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "source": "HF · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
+   "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "Hugging Face Blog",
+   "org": [],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-12T15:40:56.000Z",
-   "badges": [
-    "model"
-   ],
-   "dupes": 2,
-   "score": 0.318,
+   "published": "2026-12-17T17:52:43.000Z",
+   "dupes": 1,
+   "score": 0.322,
    "tier": 3
   },
   {
@@ -451,7 +449,7 @@
    "tldr": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
    "published": "2026-12-16T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.314,
+   "score": 0.312,
    "tier": 3
   },
   {
@@ -466,7 +464,7 @@
    "tldr": "Brex is testing Daybreak in application security.  Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "published": "2026-12-16T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.314,
+   "score": 0.312,
    "tier": 3
   },
   {
@@ -481,7 +479,7 @@
    "tldr": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.  Some flaws may be more reliably exploitable than previously thought.",
    "published": "2026-12-15T18:00:00.000Z",
    "dupes": 1,
-   "score": 0.311,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -496,7 +494,7 @@
    "tldr": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "published": "2026-12-15T18:00:00.000Z",
    "dupes": 1,
-   "score": 0.311,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -511,7 +509,7 @@
    "tldr": "",
    "published": "2026-12-15T18:01:30.000Z",
    "dupes": 1,
-   "score": 0.311,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -529,22 +527,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.311,
-   "tier": 3
-  },
-  {
-   "id": "b998739adf02806ac2449f65d3e61013f36ff7e1",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "published": "2026-12-15T08:00:00.000Z",
-   "dupes": 1,
-   "score": 0.308,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -559,22 +542,7 @@
    "tldr": "",
    "published": "2026-12-15T09:55:26.000Z",
    "dupes": 1,
-   "score": 0.308,
-   "tier": 3
-  },
-  {
-   "id": "fa3cb8f4cc193f306bb2daa1e74ce863bc5e3e7c",
-   "title": "Building planetary resilience against disease outbreaks",
-   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Earth AI",
-   "published": "2026-12-16T21:50:44.000Z",
-   "dupes": 1,
-   "score": 0.308,
+   "score": 0.307,
    "tier": 3
   },
   {
@@ -589,7 +557,22 @@
    "tldr": "Enterprise AI use more than doubled in 2026, and agents spread across industries.  See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
    "published": "2026-12-15T06:00:00.000Z",
    "dupes": 1,
-   "score": 0.307,
+   "score": 0.306,
+   "tier": 3
+  },
+  {
+   "id": "b998739adf02806ac2449f65d3e61013f36ff7e1",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "published": "2026-12-15T08:00:00.000Z",
+   "dupes": 1,
+   "score": 0.306,
    "tier": 3
   },
   {
@@ -604,7 +587,7 @@
    "tldr": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.  Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
    "published": "2026-12-14T20:00:00.000Z",
    "dupes": 1,
-   "score": 0.305,
+   "score": 0.304,
    "tier": 3
   },
   {
@@ -623,21 +606,6 @@
    "tier": 3
   },
   {
-   "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "published": "2026-12-14T12:00:00.000Z",
-   "dupes": 1,
-   "score": 0.304,
-   "tier": 3
-  },
-  {
    "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
    "title": "Is insurance the answer?",
    "url": "https://openai.com/index/is-insurance-the-answer",
@@ -650,6 +618,21 @@
    "published": "2026-12-14T18:00:00.000Z",
    "dupes": 1,
    "score": 0.304,
+   "tier": 3
+  },
+  {
+   "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "published": "2026-12-14T12:00:00.000Z",
+   "dupes": 1,
+   "score": 0.303,
    "tier": 3
   },
   {
@@ -698,6 +681,21 @@
    "tier": 3
   },
   {
+   "id": "fa3cb8f4cc193f306bb2daa1e74ce863bc5e3e7c",
+   "title": "Building planetary resilience against disease outbreaks",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+   "source": "Google Research",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Earth AI",
+   "published": "2026-12-16T21:50:44.000Z",
+   "dupes": 1,
+   "score": 0.302,
+   "tier": 3
+  },
+  {
    "id": "2521eacaea280db2affc7cc59f5aa493ca4387da",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -707,7 +705,7 @@
    "tldr": "",
    "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.298,
+   "score": 0.292,
    "tier": 3
   },
   {
@@ -720,22 +718,7 @@
    "tldr": "",
    "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.298,
-   "tier": 3
-  },
-  {
-   "id": "51ece29d8d93b4585cd01f245a41afb70e05f98a",
-   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "source": "The Verge AI",
-   "org": [
-    "meta"
-   ],
-   "topic": "compute",
-   "tldr": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.  It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
-   "published": "2026-12-18T02:01:55.000Z",
-   "dupes": 1,
-   "score": 0.297,
+   "score": 0.292,
    "tier": 3
   },
   {
@@ -753,7 +736,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.288,
+   "score": 0.286,
    "tier": 3
   },
   {
@@ -766,7 +749,22 @@
    "tldr": "",
    "published": "2026-12-16T12:20:44.000Z",
    "dupes": 1,
-   "score": 0.285,
+   "score": 0.282,
+   "tier": 3
+  },
+  {
+   "id": "51ece29d8d93b4585cd01f245a41afb70e05f98a",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "source": "The Verge AI",
+   "org": [
+    "meta"
+   ],
+   "topic": "compute",
+   "tldr": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.  It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
+   "published": "2026-12-18T02:01:55.000Z",
+   "dupes": 1,
+   "score": 0.281,
    "tier": 3
   },
   {
@@ -794,36 +792,6 @@
    "tldr": "",
    "published": "2026-12-16T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.277,
-   "tier": 3
-  },
-  {
-   "id": "c2ba6bfb72c2b889bf03d2c5e623b1b046552d6e",
-   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-   "url": "https://lukstei.com/dsh-plugins",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T22:30:17.000Z",
-   "dupes": 1,
-   "score": 0.277,
-   "tier": 3
-  },
-  {
-   "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
-   "published": "2026-12-17T18:53:08.000Z",
-   "dupes": 1,
    "score": 0.274,
    "tier": 3
   },
@@ -837,7 +805,7 @@
    "tldr": "",
    "published": "2026-12-15T15:47:52.000Z",
    "dupes": 1,
-   "score": 0.273,
+   "score": 0.271,
    "tier": 3
   },
   {
@@ -850,7 +818,7 @@
    "tldr": "",
    "published": "2026-12-15T15:13:08.000Z",
    "dupes": 1,
-   "score": 0.273,
+   "score": 0.271,
    "tier": 3
   },
   {
@@ -868,22 +836,7 @@
     "model"
    ],
    "dupes": 1,
-   "score": 0.272,
-   "tier": 3
-  },
-  {
-   "id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
-   "published": "2026-12-17T18:12:25.000Z",
-   "dupes": 1,
-   "score": 0.272,
+   "score": 0.268,
    "tier": 3
   },
   {
@@ -896,7 +849,50 @@
    "tldr": "",
    "published": "2026-12-15T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.268,
+   "score": 0.267,
+   "tier": 3
+  },
+  {
+   "id": "a914997cff1f97cb39f4b4609f871caffb8ca9cc",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-15T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.267,
+   "tier": 3
+  },
+  {
+   "id": "e4d3ae5851ae57fd5ee096006235613bae54f016",
+   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+   "source": "Microsoft Research",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "ai",
+   "tldr": "The ability to avoid giving actionable answers to harmful requests is important for AI safety.  Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective…",
+   "published": "2026-12-14T17:01:03.000Z",
+   "dupes": 1,
+   "score": 0.266,
+   "tier": 3
+  },
+  {
+   "id": "708d63d6d7c24a24764785572fa15d6fba8d3a32",
+   "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
+   "source": "Meta Newsroom",
+   "org": [
+    "meta"
+   ],
+   "topic": "ai",
+   "tldr": "Muse, Meta’s personal AI agent is now available in India.  The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+   "published": "2026-12-16T05:16:27.000Z",
+   "dupes": 1,
+   "score": 0.264,
    "tier": 3
   }
  ]

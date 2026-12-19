@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-19T11:19:09.458Z",
+ "generated": "2026-12-19T15:58:37.463Z",
  "items": [
+  {
+   "id": "7aa8f2228cb7987a793e1c5f6a5416117abc2cfc",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
+   "source": "BleepingComputer",
+   "org": [
+    "anthropic",
+    "openai"
+   ],
+   "topic": "security",
+   "tldr": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.  The comments have appeared on issues in OpenAI's Codex and Anthropic's…",
+   "published": "2026-12-19T15:26:32.000Z",
+   "badges": [
+    "oss"
+   ],
+   "dupes": 1,
+   "score": 0.704,
+   "tier": 1
+  },
   {
    "id": "41d93c085c7cf8bc12b75581fd0c4e149045219c",
    "title": "New model on Hugging Face: google/gmr-v4",
@@ -16,8 +35,54 @@
     "model"
    ],
    "dupes": 4,
-   "score": 0.701,
-   "tier": 1
+   "score": 0.697,
+   "tier": 2
+  },
+  {
+   "id": "c8674f293dc35d696e8df4a6dddc93b5d230d6ae",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-19T14:06:24.000Z",
+   "dupes": 1,
+   "score": 0.682,
+   "tier": 2
+  },
+  {
+   "id": "4980d15ecb357811e28eaf985c514024e48b3f68",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "source": "Hacker News",
+   "org": [
+    "anthropic",
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-19T13:39:22.000Z",
+   "dupes": 1,
+   "score": 0.675,
+   "tier": 2
+  },
+  {
+   "id": "e6d959b1ae835dece1267cffb15b221fd345c10b",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge AI",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "ai",
+   "tldr": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
+   "published": "2026-12-19T14:00:00.000Z",
+   "dupes": 1,
+   "score": 0.663,
+   "tier": 2
   },
   {
    "id": "a325a7c33da245ba81201847069f17c97daa544c",
@@ -31,22 +96,7 @@
    "tldr": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.  The result shows that a server…",
    "published": "2026-12-19T07:23:54.000Z",
    "dupes": 1,
-   "score": 0.68,
-   "tier": 2
-  },
-  {
-   "id": "1d8802d1273589c23cff0ff058c8f7f919d9cfae",
-   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
-   "source": "Ars Technica",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-   "published": "2026-12-18T21:59:31.000Z",
-   "dupes": 1,
-   "score": 0.665,
+   "score": 0.659,
    "tier": 2
   },
   {
@@ -61,37 +111,22 @@
    "tldr": "Algorithms & Theory",
    "published": "2026-12-18T19:40:00.000Z",
    "dupes": 1,
-   "score": 0.664,
+   "score": 0.649,
    "tier": 2
   },
   {
-   "id": "7df8069ab82b9fd1e1002e00c7960ff4432585ce",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-   "source": "TechCrunch",
+   "id": "1d8802d1273589c23cff0ff058c8f7f919d9cfae",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+   "source": "Ars Technica",
    "org": [
     "google"
    ],
    "topic": "ai",
-   "tldr": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-   "published": "2026-12-18T22:19:44.000Z",
+   "tldr": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "published": "2026-12-18T21:59:31.000Z",
    "dupes": 1,
-   "score": 0.658,
-   "tier": 2
-  },
-  {
-   "id": "8f6c1dc47e7fdc26807130812990c4053b17700c",
-   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Health & Bioscience",
-   "published": "2026-12-18T16:53:57.000Z",
-   "dupes": 1,
-   "score": 0.655,
+   "score": 0.648,
    "tier": 2
   },
   {
@@ -109,22 +144,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.654,
-   "tier": 2
-  },
-  {
-   "id": "3b7112032653616ada408d4c2275c2d81a27b56c",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-   "source": "TechCrunch",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "published": "2026-12-18T20:48:26.000Z",
-   "dupes": 1,
-   "score": 0.652,
+   "score": 0.641,
    "tier": 2
   },
   {
@@ -139,52 +159,52 @@
    "tldr": "OpenAI canceled plans to unveil the gadget this year.",
    "published": "2026-12-17T21:45:45.000Z",
    "dupes": 2,
-   "score": 0.65,
+   "score": 0.641,
    "tier": 2
   },
   {
-   "id": "b92221d49b5db082dbdeeca91a0fa1251ab23c49",
-   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
-   "source": "Ars Technica",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-   "published": "2026-12-18T17:00:22.000Z",
-   "dupes": 1,
-   "score": 0.647,
-   "tier": 2
-  },
-  {
-   "id": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-18T23:17:24.000Z",
-   "dupes": 1,
-   "score": 0.646,
-   "tier": 2
-  },
-  {
-   "id": "06d6426bd3ada8fee573f47cc89cca20e3daec67",
-   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-   "source": "Ars Technica",
+   "id": "7df8069ab82b9fd1e1002e00c7960ff4432585ce",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+   "source": "TechCrunch",
    "org": [
     "google"
    ],
    "topic": "ai",
-   "tldr": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-   "published": "2026-12-18T16:33:45.000Z",
+   "tldr": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "published": "2026-12-18T22:19:44.000Z",
    "dupes": 1,
-   "score": 0.646,
+   "score": 0.641,
+   "tier": 2
+  },
+  {
+   "id": "8f6c1dc47e7fdc26807130812990c4053b17700c",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+   "source": "Google Research",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Health & Bioscience",
+   "published": "2026-12-18T16:53:57.000Z",
+   "dupes": 1,
+   "score": 0.64,
+   "tier": 2
+  },
+  {
+   "id": "3b7112032653616ada408d4c2275c2d81a27b56c",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+   "source": "TechCrunch",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "published": "2026-12-18T20:48:26.000Z",
+   "dupes": 1,
+   "score": 0.636,
    "tier": 2
   },
   {
@@ -199,22 +219,22 @@
    "tldr": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
    "published": "2026-12-18T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.644,
-   "tier": 2
+   "score": 0.632,
+   "tier": 3
   },
   {
-   "id": "a5c92397d92cec3928054d91a01a4cd235def216",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy",
-   "source": "BleepingComputer",
+   "id": "ec7ab52d85d4e7915eec05a05a7faf052e94ae39",
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "source": "The Hacker News",
    "org": [
     "google"
    ],
    "topic": "security",
-   "tldr": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act.",
-   "published": "2026-12-17T15:29:51.000Z",
-   "dupes": 2,
-   "score": 0.622,
+   "tldr": "S.  Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.",
+   "published": "2026-12-17T11:30:39.000Z",
+   "dupes": 1,
+   "score": 0.544,
    "tier": 3
   },
   {
@@ -229,7 +249,7 @@
    "tldr": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the…",
    "published": "2026-12-18T20:21:49.000Z",
    "dupes": 1,
-   "score": 0.574,
+   "score": 0.534,
    "tier": 3
   },
   {
@@ -244,7 +264,7 @@
    "tldr": "S.  researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
    "published": "2026-12-18T19:22:10.000Z",
    "dupes": 1,
-   "score": 0.572,
+   "score": 0.533,
    "tier": 3
   },
   {
@@ -259,7 +279,7 @@
    "tldr": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan.  The latest…",
    "published": "2026-12-18T16:56:28.000Z",
    "dupes": 1,
-   "score": 0.568,
+   "score": 0.529,
    "tier": 3
   },
   {
@@ -274,7 +294,37 @@
    "tldr": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts…",
    "published": "2026-12-18T15:42:24.000Z",
    "dupes": 1,
-   "score": 0.566,
+   "score": 0.527,
+   "tier": 3
+  },
+  {
+   "id": "a6af540f157b2534ec6acfb6b9cd8c909f701f88",
+   "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
+   "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).",
+   "published": "2026-12-18T15:12:30.000Z",
+   "dupes": 1,
+   "score": 0.514,
+   "tier": 3
+  },
+  {
+   "id": "6be516f160892ad1fea1750c5ae8f6423418a044",
+   "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
+   "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "Grand Theft Auto 6 still accounted for 55% of its players' total gaming time three weeks post-launch, even as overall hours fell 39% and rival titles recovered a fraction of that time.",
+   "published": "2026-12-18T13:34:20.000Z",
+   "dupes": 1,
+   "score": 0.51,
    "tier": 3
   },
   {
@@ -289,7 +339,52 @@
    "tldr": "East Aurora, NY — Moog Inc.  B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for…",
    "published": "2026-12-17T15:52:56.000Z",
    "dupes": 1,
-   "score": 0.53,
+   "score": 0.494,
+   "tier": 3
+  },
+  {
+   "id": "d2878d363078c7ff9a5233694ab9f0f901b96d3a",
+   "title": "GTA 6 stole the most players from Minecraft",
+   "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.",
+   "published": "2026-12-17T17:51:10.000Z",
+   "dupes": 1,
+   "score": 0.475,
+   "tier": 3
+  },
+  {
+   "id": "fcf2213de8756e4e5adbd00851376d369c4c045f",
+   "title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+   "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale.",
+   "published": "2026-12-17T15:02:00.000Z",
+   "dupes": 1,
+   "score": 0.471,
+   "tier": 3
+  },
+  {
+   "id": "f3c258c4f78329bc6b0ffadfaf76dcd4bc9ebcc4",
+   "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+   "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "14 billion.",
+   "published": "2026-12-17T14:00:00.000Z",
+   "dupes": 1,
+   "score": 0.469,
    "tier": 3
   },
   {
@@ -305,37 +400,7 @@
    "tldr": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.  \"This will help…",
    "published": "2026-12-19T06:57:04.000Z",
    "dupes": 1,
-   "score": 0.524,
-   "tier": 3
-  },
-  {
-   "id": "a6af540f157b2534ec6acfb6b9cd8c909f701f88",
-   "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
-   "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).",
-   "published": "2026-12-18T15:12:30.000Z",
-   "dupes": 1,
-   "score": 0.492,
-   "tier": 3
-  },
-  {
-   "id": "6be516f160892ad1fea1750c5ae8f6423418a044",
-   "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
-   "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "Grand Theft Auto 6 still accounted for 55% of its players' total gaming time three weeks post-launch, even as overall hours fell 39% and rival titles recovered a fraction of that time.",
-   "published": "2026-12-18T13:34:20.000Z",
-   "dupes": 1,
-   "score": 0.49,
+   "score": 0.465,
    "tier": 3
   },
   {
@@ -350,82 +415,7 @@
    "tldr": "\"We look forward to working with NASA.\"",
    "published": "2026-12-14T14:59:03.000Z",
    "dupes": 1,
-   "score": 0.477,
-   "tier": 3
-  },
-  {
-   "id": "d2878d363078c7ff9a5233694ab9f0f901b96d3a",
-   "title": "GTA 6 stole the most players from Minecraft",
-   "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.",
-   "published": "2026-12-17T17:51:10.000Z",
-   "dupes": 1,
-   "score": 0.469,
-   "tier": 3
-  },
-  {
-   "id": "fcf2213de8756e4e5adbd00851376d369c4c045f",
-   "title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
-   "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale.",
-   "published": "2026-12-17T15:02:00.000Z",
-   "dupes": 1,
-   "score": 0.467,
-   "tier": 3
-  },
-  {
-   "id": "f3c258c4f78329bc6b0ffadfaf76dcd4bc9ebcc4",
-   "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
-   "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "14 billion.",
-   "published": "2026-12-17T14:00:00.000Z",
-   "dupes": 1,
-   "score": 0.466,
-   "tier": 3
-  },
-  {
-   "id": "51ece29d8d93b4585cd01f245a41afb70e05f98a",
-   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "source": "The Verge AI",
-   "org": [
-    "meta"
-   ],
-   "topic": "compute",
-   "tldr": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.  It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
-   "published": "2026-12-18T02:01:55.000Z",
-   "dupes": 1,
-   "score": 0.458,
-   "tier": 3
-  },
-  {
-   "id": "1112027d5901b6f1dfea35c8c3f63382b87eaa06",
-   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
-   "published": "2026-12-17T17:00:35.000Z",
-   "dupes": 1,
-   "score": 0.453,
+   "score": 0.449,
    "tier": 3
   },
   {
@@ -440,7 +430,22 @@
    "tldr": "The New York Game Awards has announced the nominees for its 2027 ceremony, with Grand Theft Auto 6 nominated for eight awards across six categories.",
    "published": "2026-12-16T09:17:50.000Z",
    "dupes": 1,
-   "score": 0.445,
+   "score": 0.442,
+   "tier": 3
+  },
+  {
+   "id": "1112027d5901b6f1dfea35c8c3f63382b87eaa06",
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
+   "published": "2026-12-17T17:00:35.000Z",
+   "dupes": 1,
+   "score": 0.427,
    "tier": 3
   },
   {
@@ -455,7 +460,7 @@
    "tldr": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
    "published": "2026-12-17T23:22:33.000Z",
    "dupes": 1,
-   "score": 0.444,
+   "score": 0.417,
    "tier": 3
   },
   {
@@ -470,7 +475,22 @@
    "tldr": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
    "published": "2026-12-17T20:52:29.000Z",
    "dupes": 1,
-   "score": 0.441,
+   "score": 0.414,
+   "tier": 3
+  },
+  {
+   "id": "51ece29d8d93b4585cd01f245a41afb70e05f98a",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "source": "The Verge AI",
+   "org": [
+    "meta"
+   ],
+   "topic": "compute",
+   "tldr": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.  It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
+   "published": "2026-12-18T02:01:55.000Z",
+   "dupes": 1,
+   "score": 0.404,
    "tier": 3
   },
   {
@@ -485,7 +505,7 @@
    "tldr": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
    "published": "2026-12-17T02:23:09.000Z",
    "dupes": 1,
-   "score": 0.425,
+   "score": 0.4,
    "tier": 3
   },
   {
@@ -500,7 +520,7 @@
    "tldr": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA…",
    "published": "2026-12-14T17:00:57.000Z",
    "dupes": 1,
-   "score": 0.419,
+   "score": 0.396,
    "tier": 3
   },
   {
@@ -513,7 +533,20 @@
    "tldr": "S.  Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known…",
    "published": "2026-12-19T06:49:06.000Z",
    "dupes": 2,
-   "score": 0.412,
+   "score": 0.392,
+   "tier": 3
+  },
+  {
+   "id": "8fe4104e19fdd69f198f14eacb91101bac9b8685",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+   "published": "2026-12-19T15:17:34.000Z",
+   "dupes": 1,
+   "score": 0.384,
    "tier": 3
   },
   {
@@ -526,7 +559,7 @@
    "tldr": "The shutdown comes amid active exploitation of a critical Windows flaw.",
    "published": "2026-12-18T20:48:59.000Z",
    "dupes": 2,
-   "score": 0.395,
+   "score": 0.379,
    "tier": 3
   },
   {
@@ -542,20 +575,7 @@
    "tldr": "Memory production for Apple's in-house modems is expected to begin in 2028.",
    "published": "2026-12-17T19:51:27.000Z",
    "dupes": 1,
-   "score": 0.364,
-   "tier": 3
-  },
-  {
-   "id": "5a93a4e957c82a004bb90612914242a540234908",
-   "title": "Cybersecurity leaders are not alright",
-   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
-   "source": "TechCrunch",
-   "org": [],
-   "topic": "security",
-   "tldr": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers.  Some believe the worst is yet to come.",
-   "published": "2026-12-19T02:45:00.000Z",
-   "dupes": 1,
-   "score": 0.355,
+   "score": 0.344,
    "tier": 3
   },
   {
@@ -568,7 +588,20 @@
    "tldr": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
    "published": "2026-12-19T03:21:02.000Z",
    "dupes": 1,
-   "score": 0.355,
+   "score": 0.338,
+   "tier": 3
+  },
+  {
+   "id": "5a93a4e957c82a004bb90612914242a540234908",
+   "title": "Cybersecurity leaders are not alright",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+   "source": "TechCrunch",
+   "org": [],
+   "topic": "security",
+   "tldr": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers.  Some believe the worst is yet to come.",
+   "published": "2026-12-19T02:45:00.000Z",
+   "dupes": 1,
+   "score": 0.337,
    "tier": 3
   },
   {
@@ -581,7 +614,7 @@
    "tldr": "\"Could there be a spot that could do that without putting the population at risk?\"",
    "published": "2026-12-18T12:00:01.000Z",
    "dupes": 2,
-   "score": 0.348,
+   "score": 0.336,
    "tier": 3
   },
   {
@@ -594,223 +627,7 @@
    "tldr": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology…",
    "published": "2026-12-18T23:22:21.000Z",
    "dupes": 1,
-   "score": 0.34,
-   "tier": 3
-  },
-  {
-   "id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
-   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
-   "source": "Ars Technica",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-   "published": "2026-12-18T21:06:44.000Z",
-   "dupes": 1,
-   "score": 0.332,
-   "tier": 3
-  },
-  {
-   "id": "a8faa656489fd7a6cbcfa5950c8f7271a3a27eac",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "45 million individuals.",
-   "published": "2026-12-18T22:41:27.000Z",
-   "dupes": 1,
-   "score": 0.331,
-   "tier": 3
-  },
-  {
-   "id": "43f92c0cf6b917386e6a16ad4e0db2763786c875",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
-   "published": "2026-12-18T21:11:31.000Z",
-   "dupes": 1,
-   "score": 0.326,
-   "tier": 3
-  },
-  {
-   "id": "559a1aa04ff3deee7b41919fd5cb4e78f5ec2c8c",
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "source": "The Hacker News",
-   "org": [],
-   "topic": "security",
-   "tldr": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to…",
-   "published": "2026-12-18T05:18:19.000Z",
-   "dupes": 2,
    "score": 0.324,
-   "tier": 3
-  },
-  {
-   "id": "16cdedc1bf5df620664bcdad95598e9144140932",
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "source": "The Hacker News",
-   "org": [
-    "apple"
-   ],
-   "topic": "security",
-   "tldr": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.",
-   "published": "2026-12-15T14:27:17.000Z",
-   "dupes": 1,
-   "score": 0.324,
-   "tier": 3
-  },
-  {
-   "id": "afe857d90ebd04a06c2eb122485e23447dda9f6c",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.",
-   "published": "2026-12-18T20:12:09.000Z",
-   "dupes": 1,
-   "score": 0.322,
-   "tier": 3
-  },
-  {
-   "id": "a7160b5a42b4bdb121689774f9ee042542b3dd2a",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked.",
-   "published": "2026-12-18T19:54:51.000Z",
-   "dupes": 1,
-   "score": 0.321,
-   "tier": 3
-  },
-  {
-   "id": "235e5a7f6245f2f7379c0c5a645326db4e36a36a",
-   "title": "Space Station Festivities",
-   "url": "https://www.nasa.gov/image-article/space-station-festivities",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity…",
-   "published": "2026-12-18T17:10:13.000Z",
-   "dupes": 1,
-   "score": 0.319,
-   "tier": 3
-  },
-  {
-   "id": "ae4bc7e3450f7ce91e2bdb94fb929e79830a034b",
-   "title": "EIC: Earth Science Technology Office",
-   "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems.  Through an open, competitive…",
-   "published": "2026-12-18T16:00:00.000Z",
-   "dupes": 1,
-   "score": 0.315,
-   "tier": 3
-  },
-  {
-   "id": "0f252200e3f7321a97d4d23ba8d9ba9c01b4e1a8",
-   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
-   "source": "Ars Technica",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-   "published": "2026-12-18T17:59:32.000Z",
-   "dupes": 1,
-   "score": 0.314,
-   "tier": 3
-  },
-  {
-   "id": "0615701eb4de33ba2be3184e8751b7f530e2d5c0",
-   "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-   "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot",
-   "source": "The Robot Report",
-   "org": [
-    "boston-dynamics"
-   ],
-   "topic": "robotics",
-   "tldr": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.  The post Boston Dynamics targets 2x speed improvement after Atlas pilot…",
-   "published": "2026-12-18T20:44:04.000Z",
-   "dupes": 1,
-   "score": 0.308,
-   "tier": 3
-  },
-  {
-   "id": "1ad49a5d059fd6d19ccabef52abb2c4f171e5ca0",
-   "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-   "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Is one-handed use obsolete?",
-   "published": "2026-12-18T15:47:52.000Z",
-   "dupes": 1,
-   "score": 0.307,
-   "tier": 3
-  },
-  {
-   "id": "c235c5e15c41ff011680fad4cd2600d7f42ae9a9",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
-   "source": "TechCrunch",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "published": "2026-12-17T19:55:41.000Z",
-   "dupes": 1,
-   "score": 0.264,
-   "tier": 3
-  },
-  {
-   "id": "e931413041f78a84707a571ddfd28c0b5f17e37a",
-   "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-   "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Is it worth putting some extra power into a standard commuter bike package?",
-   "published": "2026-12-17T17:57:09.000Z",
-   "dupes": 1,
-   "score": 0.252,
-   "tier": 3
-  },
-  {
-   "id": "374d56f94ad01b260051432057b6d803814b11d3",
-   "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
-   "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts",
-   "source": "The Robot Report",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing.  The post CreateMe wants to use robots to change how we make clothes, starting…",
-   "published": "2026-12-17T19:18:33.000Z",
-   "dupes": 1,
-   "score": 0.242,
-   "tier": 3
-  },
-  {
-   "id": "f9305bfa6580a860c6bc500df40c6f4c0a95b7a0",
-   "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
-   "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala",
-   "source": "The Robot Report",
-   "org": [
-    "intel"
-   ],
-   "topic": "robotics",
-   "tldr": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community.  The post Intel’s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot…",
-   "published": "2026-12-17T16:27:38.000Z",
-   "dupes": 1,
-   "score": 0.236,
    "tier": 3
   },
   {
@@ -825,7 +642,197 @@
    "tldr": "Tooling and permissions issues led to a delay in automated recovery.",
    "published": "2026-12-14T19:47:27.000Z",
    "dupes": 1,
-   "score": 0.232,
+   "score": 0.323,
+   "tier": 3
+  },
+  {
+   "id": "97523fa24044ab8c981b2b961c046cbd88dbebf1",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "NET flaw to breach vulnerable servers.  8), also known as NemesIIS, which allows unauthenticated remote code execution.",
+   "published": "2026-12-15T09:27:30.000Z",
+   "dupes": 1,
+   "score": 0.318,
+   "tier": 3
+  },
+  {
+   "id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
+   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
+   "source": "Ars Technica",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+   "published": "2026-12-18T21:06:44.000Z",
+   "dupes": 1,
+   "score": 0.316,
+   "tier": 3
+  },
+  {
+   "id": "a8faa656489fd7a6cbcfa5950c8f7271a3a27eac",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "45 million individuals.",
+   "published": "2026-12-18T22:41:27.000Z",
+   "dupes": 1,
+   "score": 0.315,
+   "tier": 3
+  },
+  {
+   "id": "559a1aa04ff3deee7b41919fd5cb4e78f5ec2c8c",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to…",
+   "published": "2026-12-18T05:18:19.000Z",
+   "dupes": 2,
+   "score": 0.313,
+   "tier": 3
+  },
+  {
+   "id": "43f92c0cf6b917386e6a16ad4e0db2763786c875",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
+   "published": "2026-12-18T21:11:31.000Z",
+   "dupes": 1,
+   "score": 0.31,
+   "tier": 3
+  },
+  {
+   "id": "235e5a7f6245f2f7379c0c5a645326db4e36a36a",
+   "title": "Space Station Festivities",
+   "url": "https://www.nasa.gov/image-article/space-station-festivities",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity…",
+   "published": "2026-12-18T17:10:13.000Z",
+   "dupes": 1,
+   "score": 0.305,
+   "tier": 3
+  },
+  {
+   "id": "ae4bc7e3450f7ce91e2bdb94fb929e79830a034b",
+   "title": "EIC: Earth Science Technology Office",
+   "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems.  Through an open, competitive…",
+   "published": "2026-12-18T16:00:00.000Z",
+   "dupes": 1,
+   "score": 0.302,
+   "tier": 3
+  },
+  {
+   "id": "0f252200e3f7321a97d4d23ba8d9ba9c01b4e1a8",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+   "source": "Ars Technica",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+   "published": "2026-12-18T17:59:32.000Z",
+   "dupes": 1,
+   "score": 0.3,
+   "tier": 3
+  },
+  {
+   "id": "1ad49a5d059fd6d19ccabef52abb2c4f171e5ca0",
+   "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+   "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Is one-handed use obsolete?",
+   "published": "2026-12-18T15:47:52.000Z",
+   "dupes": 1,
+   "score": 0.293,
+   "tier": 3
+  },
+  {
+   "id": "0615701eb4de33ba2be3184e8751b7f530e2d5c0",
+   "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+   "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot",
+   "source": "The Robot Report",
+   "org": [
+    "boston-dynamics"
+   ],
+   "topic": "robotics",
+   "tldr": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.  The post Boston Dynamics targets 2x speed improvement after Atlas pilot…",
+   "published": "2026-12-18T20:44:04.000Z",
+   "dupes": 1,
+   "score": 0.293,
+   "tier": 3
+  },
+  {
+   "id": "c235c5e15c41ff011680fad4cd2600d7f42ae9a9",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+   "source": "TechCrunch",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "published": "2026-12-17T19:55:41.000Z",
+   "dupes": 1,
+   "score": 0.255,
+   "tier": 3
+  },
+  {
+   "id": "e931413041f78a84707a571ddfd28c0b5f17e37a",
+   "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+   "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Is it worth putting some extra power into a standard commuter bike package?",
+   "published": "2026-12-17T17:57:09.000Z",
+   "dupes": 1,
+   "score": 0.243,
+   "tier": 3
+  },
+  {
+   "id": "374d56f94ad01b260051432057b6d803814b11d3",
+   "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+   "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts",
+   "source": "The Robot Report",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing.  The post CreateMe wants to use robots to change how we make clothes, starting…",
+   "published": "2026-12-17T19:18:33.000Z",
+   "dupes": 1,
+   "score": 0.233,
+   "tier": 3
+  },
+  {
+   "id": "f9305bfa6580a860c6bc500df40c6f4c0a95b7a0",
+   "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+   "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala",
+   "source": "The Robot Report",
+   "org": [
+    "intel"
+   ],
+   "topic": "robotics",
+   "tldr": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community.  The post Intel’s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot…",
+   "published": "2026-12-17T16:27:38.000Z",
+   "dupes": 1,
+   "score": 0.228,
    "tier": 3
   },
   {
@@ -838,7 +845,7 @@
    "tldr": "US tech firms found Russian recruiters using their AI and social media tools.",
    "published": "2026-12-16T18:47:34.000Z",
    "dupes": 1,
-   "score": 0.217,
+   "score": 0.211,
    "tier": 3
   },
   {
@@ -853,7 +860,7 @@
    "tldr": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October.  The post Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue appeared first on…",
    "published": "2026-12-16T23:35:43.000Z",
    "dupes": 1,
-   "score": 0.211,
+   "score": 0.206,
    "tier": 3
   },
   {
@@ -866,7 +873,7 @@
    "tldr": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors.  The post The best of times, the worst of times: robotics investing in 2026 appeared first on…",
    "published": "2026-12-16T20:37:46.000Z",
    "dupes": 1,
-   "score": 0.208,
+   "score": 0.203,
    "tier": 3
   },
   {
@@ -879,7 +886,7 @@
    "tldr": "Nearly a decade after its first delivery experiments, Boston Dynamics is working with Veho to tackle the technical and economic challenges of last-mile delivery.  The post Human delivery drivers are showing Spot the way…",
    "published": "2026-12-15T21:08:36.000Z",
    "dupes": 1,
-   "score": 0.187,
+   "score": 0.184,
    "tier": 3
   },
   {
@@ -892,7 +899,7 @@
    "tldr": "OmniCore RobotDriver lets developers use C++, Python, and ROS 2 to control ABB robots and collect motion data to train AI models.  The post ABB wants AI developers to put its robots to work appeared first on The Robot…",
    "published": "2026-12-15T17:51:13.000Z",
    "dupes": 1,
-   "score": 0.185,
+   "score": 0.182,
    "tier": 3
   },
   {
@@ -905,7 +912,7 @@
    "tldr": "At Saddle Creek’s facility, identical mobile manipulators are handling both trailer unloading and palletization—delivering a flexible robotic labor pool.  The post From trailer to pallet, Pixmo robots pull double duty…",
    "published": "2026-12-15T14:00:00.000Z",
    "dupes": 1,
-   "score": 0.183,
+   "score": 0.18,
    "tier": 3
   },
   {
@@ -918,7 +925,7 @@
    "tldr": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.  The post Meet the robots helping FedEx deliver packages through the holidays appeared first on The Robot Report…",
    "published": "2026-12-14T21:06:41.000Z",
    "dupes": 1,
-   "score": 0.175,
+   "score": 0.173,
    "tier": 3
   }
  ]
