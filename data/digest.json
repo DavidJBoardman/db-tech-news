@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:41:14.775Z",
+ "generated": "2026-12-20T01:35:53.691Z",
  "digest": [
   {
    "n": 1,
@@ -24,17 +24,17 @@
   },
   {
    "n": 4,
+   "title": "Don't pay Claude API rates",
+   "tldr": "",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "meta": "AI · ANTHROPIC"
+  },
+  {
+   "n": 5,
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "tldr": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.  The comments have appeared on issues in OpenAI's Codex and Anthropic's…",
    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
    "meta": "SECURITY · ANTHROPIC"
-  },
-  {
-   "n": 5,
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "tldr": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.  The result shows that a server…",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "meta": "SECURITY · GOOGLE"
   }
  ]
 }
