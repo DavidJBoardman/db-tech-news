@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:29:39.427Z",
+ "generated": "2026-12-21T23:11:56.081Z",
  "items": [
   {
    "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
@@ -13,52 +13,129 @@
    "tldr": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "published": "2026-12-21T14:00:00.000Z",
    "dupes": 2,
-   "score": 0.724,
+   "score": 0.758,
    "tier": 1
   },
   {
-   "id": "61da5091a3f27f03ac8292a2ab3ffc54c6e5c2ca",
-   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "id": "9f4f64342677e1c4c4e6dd2586539065968ed9a1",
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile",
    "source": "Hacker News",
    "org": [
-    "anthropic"
+    "google"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-21T09:32:34.000Z",
+   "published": "2026-12-21T17:48:14.000Z",
    "dupes": 1,
-   "score": 0.618,
+   "score": 0.577,
    "tier": 2
   },
   {
-   "id": "72623fe1941334dabcfb9ac10a131c57a488a908",
-   "title": "Anthropic Wants to End Humanity's Good Fortunes",
-   "url": "https://simmsreeve.com/blog/lucky",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
+   "id": "a1a890e0b687450fdaebf28d6b5efbdd3db5ff55",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face Blog",
+   "org": [],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-21T14:47:45.000Z",
+   "published": "2026-12-21T18:12:39.000Z",
    "dupes": 1,
-   "score": 0.588,
+   "score": 0.551,
    "tier": 2
   },
   {
-   "id": "27448f7f45e7123a72324807e28096440172e2b8",
-   "title": "Meta Spies on Muse Conversations",
-   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "id": "73718ec6f837737c5af2cafe9289e8d3a233f35b",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge AI",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+   "published": "2026-12-21T23:05:26.000Z",
+   "dupes": 1,
+   "score": 0.549,
+   "tier": 2
+  },
+  {
+   "id": "dbd822dd1e894139a7f37231152b62edc6ea8ff1",
+   "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
    "source": "Hacker News",
    "org": [
     "meta"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-21T12:23:01.000Z",
+   "published": "2026-12-21T22:00:36.000Z",
    "dupes": 1,
-   "score": 0.536,
+   "score": 0.546,
+   "tier": 2
+  },
+  {
+   "id": "d7185ea5b9e127b455694f6724198ee1101b969d",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-21T17:08:49.000Z",
+   "dupes": 1,
+   "score": 0.54,
+   "tier": 2
+  },
+  {
+   "id": "ee0624683589dfd1ebb5e675f160277e6e90fa10",
+   "title": "GNM – Google's new open-source 3D digital human head engine",
+   "url": "https://google.github.io/GNM",
+   "source": "Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-21T20:41:55.000Z",
+   "badges": [
+    "oss"
+   ],
+   "dupes": 1,
+   "score": 0.527,
+   "tier": 2
+  },
+  {
+   "id": "506f726f03ebbc8f3423b5c21f1bc4d87386d128",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum",
+   "source": "Hacker News",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-21T19:10:16.000Z",
+   "dupes": 1,
+   "score": 0.526,
+   "tier": 2
+  },
+  {
+   "id": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
+   "published": "2026-12-21T19:00:00.000Z",
+   "badges": [
+    "research"
+   ],
+   "dupes": 1,
+   "score": 0.498,
    "tier": 2
   },
   {
@@ -73,7 +150,7 @@
    "tldr": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
    "published": "2026-12-21T06:00:00.000Z",
    "dupes": 1,
-   "score": 0.534,
+   "score": 0.48,
    "tier": 2
   },
   {
@@ -88,22 +165,37 @@
    "tldr": "OpenAI used GPT-Ada to build two games in two weeks.  We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
    "published": "2026-12-21T05:44:00.000Z",
    "dupes": 1,
-   "score": 0.531,
+   "score": 0.479,
    "tier": 2
   },
   {
-   "id": "305e0e084d57ace67ad67226459931906a1bb29a",
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "source": "The Verge AI",
+   "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI Blog",
    "org": [
     "openai"
    ],
    "topic": "ai",
-   "tldr": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
-   "published": "2026-12-21T02:03:04.000Z",
+   "tldr": "2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "published": "2026-12-21T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.401,
+   "score": 0.443,
+   "tier": 2
+  },
+  {
+   "id": "63cf05c9cb3f9b484311291057a0ad656b61fc05",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-20T02:44:21.000Z",
+   "dupes": 1,
+   "score": 0.395,
    "tier": 2
   },
   {
@@ -121,23 +213,23 @@
     "model"
    ],
    "dupes": 3,
-   "score": 0.378,
-   "tier": 2
+   "score": 0.377,
+   "tier": 3
   },
   {
-   "id": "63cf05c9cb3f9b484311291057a0ad656b61fc05",
-   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-   "source": "HN · DeepSeek",
+   "id": "305e0e084d57ace67ad67226459931906a1bb29a",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "The Verge AI",
    "org": [
-    "deepseek"
+    "openai"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-20T02:44:21.000Z",
+   "tldr": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+   "published": "2026-12-21T02:03:04.000Z",
    "dupes": 1,
-   "score": 0.339,
-   "tier": 2
+   "score": 0.355,
+   "tier": 3
   },
   {
    "id": "7937d54a3be5daec3de13cfff543576a1791928e",
@@ -154,23 +246,8 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.318,
-   "tier": 2
-  },
-  {
-   "id": "c42d35410246bad74cda176b2faac3ccdc216c1a",
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.  If verified, it would add to a growing series of…",
-   "published": "2026-12-20T11:59:15.000Z",
-   "dupes": 1,
-   "score": 0.317,
-   "tier": 2
+   "score": 0.314,
+   "tier": 3
   },
   {
    "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
@@ -184,8 +261,8 @@
    "tldr": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
    "published": "2026-12-18T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.316,
-   "tier": 2
+   "score": 0.312,
+   "tier": 3
   },
   {
    "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
@@ -199,8 +276,8 @@
    "tldr": "2 brings full-duplex video to ChatGPT and the OpenAI API.  It can see what you share while listening and responding to you in real time.",
    "published": "2026-12-18T08:00:00.000Z",
    "dupes": 1,
-   "score": 0.316,
-   "tier": 2
+   "score": 0.312,
+   "tier": 3
   },
   {
    "id": "73dd2a7b8870ab5889b15f600137bef6535e2cb3",
@@ -214,22 +291,7 @@
    "tldr": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.312,
-   "tier": 3
-  },
-  {
-   "id": "82e2ef08ecd121b59057ba02ba7c8e9b22abe595",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "published": "2026-12-18T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.312,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -244,7 +306,7 @@
    "tldr": "5, while GPT-6 raises the share of bug findings users act on by 20%.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.312,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -259,7 +321,22 @@
    "tldr": "OpenAI models sped up inference on Etched chips.  In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.312,
+   "score": 0.309,
+   "tier": 3
+  },
+  {
+   "id": "82e2ef08ecd121b59057ba02ba7c8e9b22abe595",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "published": "2026-12-18T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -274,7 +351,7 @@
    "tldr": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.  The report covers efforts to curb AI misuse and protect election systems.",
    "published": "2026-12-17T17:00:00.000Z",
    "dupes": 1,
-   "score": 0.309,
+   "score": 0.307,
    "tier": 3
   },
   {
@@ -289,7 +366,7 @@
    "tldr": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
    "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.305,
+   "score": 0.304,
    "tier": 3
   },
   {
@@ -304,7 +381,7 @@
    "tldr": "",
    "published": "2026-12-16T20:03:38.000Z",
    "dupes": 1,
-   "score": 0.304,
+   "score": 0.303,
    "tier": 3
   },
   {
@@ -334,7 +411,7 @@
    "tldr": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
    "published": "2026-12-16T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -349,22 +426,7 @@
    "tldr": "Brex is testing Daybreak in application security.  Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "published": "2026-12-16T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
-   "tier": 3
-  },
-  {
-   "id": "d78bbcf7d262fa9ba6386d3cea9805078437c5a5",
-   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Machine Intelligence",
-   "published": "2026-12-18T22:05:00.000Z",
-   "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -428,51 +490,6 @@
    "tier": 3
   },
   {
-   "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.  Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "published": "2026-12-14T20:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 3
-  },
-  {
-   "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
-   "title": "Meet Skydive",
-   "url": "https://openai.com/index/meet-skydive",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Skydive lets ChatGPT see and operate your Mac in real time.  Give it typed or voice instructions and guide it while it works.",
-   "published": "2026-12-14T18:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 3
-  },
-  {
-   "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
-   "title": "Is insurance the answer?",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "published": "2026-12-14T18:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 3
-  },
-  {
    "id": "ae32fbd774cb5e7f6b64c37aa98b54d1301a0677",
    "title": "Lyria 4: Evolving music generation into co-production",
    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
@@ -521,6 +538,21 @@
    "tier": 3
   },
   {
+   "id": "d78bbcf7d262fa9ba6386d3cea9805078437c5a5",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+   "source": "Google Research",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "Machine Intelligence",
+   "published": "2026-12-18T22:05:00.000Z",
+   "dupes": 1,
+   "score": 0.296,
+   "tier": 3
+  },
+  {
    "id": "31f53144efefb1cc94b996eb08d3e865ba53f29f",
    "title": "Mathematical proof discovery with Gemini",
    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
@@ -532,7 +564,7 @@
    "tldr": "Algorithms & Theory",
    "published": "2026-12-18T19:40:00.000Z",
    "dupes": 1,
-   "score": 0.3,
+   "score": 0.294,
    "tier": 3
   },
   {
@@ -547,7 +579,22 @@
    "tldr": "Health & Bioscience",
    "published": "2026-12-18T16:53:57.000Z",
    "dupes": 1,
-   "score": 0.297,
+   "score": 0.292,
+   "tier": 3
+  },
+  {
+   "id": "c42d35410246bad74cda176b2faac3ccdc216c1a",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "The Verge AI",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.  If verified, it would add to a growing series of…",
+   "published": "2026-12-20T11:59:15.000Z",
+   "dupes": 1,
+   "score": 0.29,
    "tier": 3
   },
   {
@@ -562,7 +609,7 @@
    "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
    "published": "2026-12-17T17:00:35.000Z",
    "dupes": 1,
-   "score": 0.284,
+   "score": 0.282,
    "tier": 3
   },
   {
@@ -577,7 +624,7 @@
    "tldr": "Earth AI",
    "published": "2026-12-16T21:50:44.000Z",
    "dupes": 1,
-   "score": 0.279,
+   "score": 0.278,
    "tier": 3
   },
   {
@@ -595,37 +642,46 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.277,
+   "score": 0.276,
    "tier": 3
   },
   {
-   "id": "e86c773126ef292af9428f79143c171dee444f14",
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
    "source": "Hugging Face Blog",
-   "org": [
-    "nvidia"
-   ],
+   "org": [],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-18T05:00:13.000Z",
+   "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.277,
+   "score": 0.271,
    "tier": 3
   },
   {
-   "id": "7b716b1d146e18948f2c42d02f1bb7143322322e",
-   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-   "source": "NVIDIA Blog",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA…",
-   "published": "2026-12-14T17:00:57.000Z",
+   "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T19:24:18.000Z",
    "dupes": 1,
-   "score": 0.276,
+   "score": 0.27,
+   "tier": 3
+  },
+  {
+   "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "Hugging Face Blog",
+   "org": [],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T17:52:43.000Z",
+   "dupes": 1,
+   "score": 0.27,
    "tier": 3
   },
   {
@@ -640,46 +696,7 @@
    "tldr": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more.  Today, the…",
    "published": "2026-12-18T20:00:47.000Z",
    "dupes": 1,
-   "score": 0.275,
-   "tier": 3
-  },
-  {
-   "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-18T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.274,
-   "tier": 3
-  },
-  {
-   "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T19:24:18.000Z",
-   "dupes": 1,
-   "score": 0.272,
-   "tier": 3
-  },
-  {
-   "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T17:52:43.000Z",
-   "dupes": 1,
-   "score": 0.272,
+   "score": 0.269,
    "tier": 3
   },
   {
@@ -692,7 +709,7 @@
    "tldr": "",
    "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.267,
+   "score": 0.266,
    "tier": 3
   },
   {
@@ -705,7 +722,7 @@
    "tldr": "",
    "published": "2026-12-17T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.267,
+   "score": 0.266,
    "tier": 3
   },
   {
@@ -761,21 +778,6 @@
    "tier": 3
   },
   {
-   "id": "e4d3ae5851ae57fd5ee096006235613bae54f016",
-   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
-   "source": "Microsoft Research",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "ai",
-   "tldr": "The ability to avoid giving actionable answers to harmful requests is important for AI safety.  Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective…",
-   "published": "2026-12-14T17:01:03.000Z",
-   "dupes": 1,
-   "score": 0.263,
-   "tier": 3
-  },
-  {
    "id": "1c1029e3ac6adc66ec516994c85efffd15dd1c2d",
    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
    "url": "https://huggingface.co/blog/diffusersjs",
@@ -802,21 +804,19 @@
    "tier": 3
   },
   {
-   "id": "7f759c0cba7df9455ce7450b4035949fc6389477",
-   "title": "New model on Hugging Face: google/gnm-expression-mapper-v4",
-   "url": "https://huggingface.co/google/gnm-expression-mapper-v4",
-   "source": "HF · Google",
+   "id": "c0248bc467732a3fc32da4e53b97603396ce4e22",
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "source": "HN · DeepSeek",
    "org": [
-    "google"
+    "deepseek",
+    "openai"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-16T11:01:30.000Z",
-   "badges": [
-    "model"
-   ],
+   "published": "2026-12-16T16:53:55.000Z",
    "dupes": 1,
-   "score": 0.253,
+   "score": 0.263,
    "tier": 3
   },
   {
@@ -835,49 +835,21 @@
    "tier": 3
   },
   {
-   "id": "2fe628f83eba969fa66464b849053e1454add39a",
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "source": "The Verge AI",
+   "id": "7f759c0cba7df9455ce7450b4035949fc6389477",
+   "title": "New model on Hugging Face: google/gnm-expression-mapper-v4",
+   "url": "https://huggingface.co/google/gnm-expression-mapper-v4",
+   "source": "HF · Google",
    "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
-   "published": "2026-12-18T23:04:08.000Z",
-   "dupes": 1,
-   "score": 0.228,
-   "tier": 3
-  },
-  {
-   "id": "c0248bc467732a3fc32da4e53b97603396ce4e22",
-   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek",
-    "openai"
+    "google"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-16T16:53:55.000Z",
-   "dupes": 1,
-   "score": 0.226,
-   "tier": 3
-  },
-  {
-   "id": "c2ba6bfb72c2b889bf03d2c5e623b1b046552d6e",
-   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-   "url": "https://lukstei.com/dsh-plugins",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
+   "published": "2026-12-16T11:01:30.000Z",
+   "badges": [
+    "model"
    ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T22:30:17.000Z",
    "dupes": 1,
-   "score": 0.211,
+   "score": 0.252,
    "tier": 3
   },
   {
@@ -892,7 +864,37 @@
    "tldr": "",
    "published": "2026-12-16T09:15:56.000Z",
    "dupes": 1,
-   "score": 0.207,
+   "score": 0.225,
+   "tier": 3
+  },
+  {
+   "id": "c2ba6bfb72c2b889bf03d2c5e623b1b046552d6e",
+   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+   "url": "https://lukstei.com/dsh-plugins",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-17T22:30:17.000Z",
+   "dupes": 1,
+   "score": 0.222,
+   "tier": 3
+  },
+  {
+   "id": "da5e58e661577a05195236626baf9daff202a136",
+   "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
+   "url": "https://twitter.com/ArtificialAnlys/status/2132946759966224819",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-16T05:21:33.000Z",
+   "dupes": 1,
+   "score": 0.193,
    "tier": 3
   }
  ]
