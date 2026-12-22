@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:11:50.397Z",
+ "generated": "2026-12-22T04:01:24.799Z",
  "items": [
   {
    "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
@@ -13,8 +13,24 @@
    "tldr": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "published": "2026-12-21T14:00:00.000Z",
    "dupes": 2,
-   "score": 0.84,
+   "score": 0.821,
    "tier": 1
+  },
+  {
+   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+   "source": "Hacker News",
+   "org": [
+    "anthropic",
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-22T02:18:16.000Z",
+   "dupes": 2,
+   "score": 0.749,
+   "tier": 2
   },
   {
    "id": "1d5a3701ea470a4d0b92e715fcec318c32820811",
@@ -28,7 +44,7 @@
    "tldr": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "published": "2026-12-21T22:46:57.000Z",
    "dupes": 2,
-   "score": 0.768,
+   "score": 0.745,
    "tier": 2
   },
   {
@@ -43,22 +59,37 @@
    "tldr": "",
    "published": "2026-12-21T17:48:14.000Z",
    "dupes": 1,
-   "score": 0.707,
+   "score": 0.694,
    "tier": 2
   },
   {
-   "id": "6d7f51d51a1dc0866c8477539dd269688a36ebc2",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-   "source": "TechCrunch",
+   "id": "abccb1d5f0ad87de0fa5cb3338d3747fa11352b1",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "source": "The Hacker News",
    "org": [
-    "openai"
+    "microsoft"
    ],
    "topic": "security",
-   "tldr": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "published": "2026-12-21T21:35:40.000Z",
+   "tldr": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,…",
+   "published": "2026-12-22T02:28:11.000Z",
    "dupes": 1,
-   "score": 0.707,
+   "score": 0.691,
+   "tier": 2
+  },
+  {
+   "id": "7f261ffd7950021be44b8f3c12fe470f8f891890",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-22T00:09:39.000Z",
+   "dupes": 1,
+   "score": 0.689,
    "tier": 2
   },
   {
@@ -73,7 +104,52 @@
    "tldr": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
    "published": "2026-12-21T21:55:48.000Z",
    "dupes": 1,
-   "score": 0.702,
+   "score": 0.686,
+   "tier": 2
+  },
+  {
+   "id": "6d7f51d51a1dc0866c8477539dd269688a36ebc2",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+   "source": "TechCrunch",
+   "org": [
+    "openai"
+   ],
+   "topic": "security",
+   "tldr": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "published": "2026-12-21T21:35:40.000Z",
+   "dupes": 1,
+   "score": 0.685,
+   "tier": 2
+  },
+  {
+   "id": "fd53a814b1e8f979fa0f2be4abb613786726625f",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-22T03:39:25.000Z",
+   "dupes": 1,
+   "score": 0.682,
+   "tier": 2
+  },
+  {
+   "id": "424ce04dec098077c11ada3c458eb0c4f39cf7a2",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "ai",
+   "tldr": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "published": "2026-12-21T20:46:23.000Z",
+   "dupes": 1,
+   "score": 0.681,
    "tier": 2
   },
   {
@@ -88,22 +164,22 @@
    "tldr": "A clever workaround strips AI summaries while preserving useful search tools.",
    "published": "2026-12-21T22:11:56.000Z",
    "dupes": 1,
-   "score": 0.702,
+   "score": 0.679,
    "tier": 2
   },
   {
-   "id": "424ce04dec098077c11ada3c458eb0c4f39cf7a2",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
+   "id": "353ec62059fd87fda7d7b1084da230224133c38c",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+   "source": "TechCrunch",
    "org": [
-    "microsoft"
+    "anthropic"
    ],
    "topic": "ai",
-   "tldr": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-   "published": "2026-12-21T20:46:23.000Z",
+   "tldr": "Pricing will remain the same for both models.",
+   "published": "2026-12-21T19:30:00.000Z",
    "dupes": 1,
-   "score": 0.699,
+   "score": 0.676,
    "tier": 2
   },
   {
@@ -118,7 +194,7 @@
    "tldr": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
    "published": "2026-12-21T18:13:37.000Z",
    "dupes": 1,
-   "score": 0.691,
+   "score": 0.67,
    "tier": 2
   },
   {
@@ -133,175 +209,7 @@
    "tldr": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
    "published": "2026-12-21T18:05:35.000Z",
    "dupes": 1,
-   "score": 0.691,
-   "tier": 2
-  },
-  {
-   "id": "96eebf0ff2b8c7e743914dce42093e52c103deb7",
-   "title": "NASA Awards Contracts to Expand Moon Base Development",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base…",
-   "published": "2026-12-21T22:06:50.000Z",
-   "dupes": 1,
-   "score": 0.689,
-   "tier": 2
-  },
-  {
-   "id": "9f506532eac882205e27e5fc683fd58116fa8eb8",
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and…",
-   "published": "2026-12-21T21:27:20.000Z",
-   "dupes": 1,
-   "score": 0.686,
-   "tier": 2
-  },
-  {
-   "id": "810b6a6beaf783f9559bd6f836d1744dc1a0dc56",
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-   "published": "2026-12-21T21:05:16.000Z",
-   "dupes": 1,
-   "score": 0.685,
-   "tier": 2
-  },
-  {
-   "id": "83ded02c4e455fb54b5579ca92b641476017a5ce",
-   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-   "source": "TechCrunch",
-   "org": [
-    "openai"
-   ],
-   "topic": "compute",
-   "tldr": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
-   "published": "2026-12-21T16:42:11.000Z",
-   "dupes": 1,
-   "score": 0.684,
-   "tier": 2
-  },
-  {
-   "id": "dfc95b7439e7db3d3b284a8d57c49be921bc2c11",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.",
-   "published": "2026-12-21T18:53:31.000Z",
-   "dupes": 1,
-   "score": 0.678,
-   "tier": 3
-  },
-  {
-   "id": "9adcd3568737c0bc07484aad6f16656a545cce4f",
-   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "source": "The Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
-   "published": "2026-12-21T18:33:29.000Z",
-   "dupes": 1,
-   "score": 0.677,
-   "tier": 3
-  },
-  {
-   "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "published": "2026-12-21T06:00:00.000Z",
-   "dupes": 1,
-   "score": 0.675,
-   "tier": 3
-  },
-  {
-   "id": "ee0624683589dfd1ebb5e675f160277e6e90fa10",
-   "title": "GNM – Google's new open-source 3D digital human head engine",
-   "url": "https://google.github.io/GNM",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-21T20:41:55.000Z",
-   "badges": [
-    "oss"
-   ],
-   "dupes": 1,
-   "score": 0.675,
-   "tier": 3
-  },
-  {
-   "id": "bc70442d24cc56c0d4bc8befae4f79f73815f7f5",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-   "source": "TechCrunch",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "published": "2026-12-21T14:34:10.000Z",
-   "dupes": 1,
-   "score": 0.675,
-   "tier": 3
-  },
-  {
-   "id": "9559a4de8ecef2636af3f38741be479f55d9514b",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "source": "The Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
-   "published": "2026-12-21T18:09:44.000Z",
-   "dupes": 1,
-   "score": 0.675,
-   "tier": 3
-  },
-  {
-   "id": "f63c4d8b71c53fa676cfc20c2a6bca90324ef12b",
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI used GPT-Ada to build two games in two weeks.  We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "published": "2026-12-21T05:44:00.000Z",
-   "dupes": 1,
-   "score": 0.674,
+   "score": 0.67,
    "tier": 3
   },
   {
@@ -319,7 +227,130 @@
     "model"
    ],
    "dupes": 4,
-   "score": 0.67,
+   "score": 0.669,
+   "tier": 3
+  },
+  {
+   "id": "96eebf0ff2b8c7e743914dce42093e52c103deb7",
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base…",
+   "published": "2026-12-21T22:06:50.000Z",
+   "dupes": 1,
+   "score": 0.668,
+   "tier": 3
+  },
+  {
+   "id": "9f506532eac882205e27e5fc683fd58116fa8eb8",
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and…",
+   "published": "2026-12-21T21:27:20.000Z",
+   "dupes": 1,
+   "score": 0.665,
+   "tier": 3
+  },
+  {
+   "id": "83ded02c4e455fb54b5579ca92b641476017a5ce",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+   "source": "TechCrunch",
+   "org": [
+    "openai"
+   ],
+   "topic": "compute",
+   "tldr": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
+   "published": "2026-12-21T16:42:11.000Z",
+   "dupes": 1,
+   "score": 0.664,
+   "tier": 3
+  },
+  {
+   "id": "810b6a6beaf783f9559bd6f836d1744dc1a0dc56",
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+   "published": "2026-12-21T21:05:16.000Z",
+   "dupes": 1,
+   "score": 0.664,
+   "tier": 3
+  },
+  {
+   "id": "ee0624683589dfd1ebb5e675f160277e6e90fa10",
+   "title": "GNM – Google's new open-source 3D digital human head engine",
+   "url": "https://google.github.io/GNM",
+   "source": "Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-21T20:41:55.000Z",
+   "badges": [
+    "oss"
+   ],
+   "dupes": 1,
+   "score": 0.66,
+   "tier": 3
+  },
+  {
+   "id": "dfc95b7439e7db3d3b284a8d57c49be921bc2c11",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.",
+   "published": "2026-12-21T18:53:31.000Z",
+   "dupes": 1,
+   "score": 0.657,
+   "tier": 3
+  },
+  {
+   "id": "9adcd3568737c0bc07484aad6f16656a545cce4f",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "security",
+   "tldr": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
+   "published": "2026-12-21T18:33:29.000Z",
+   "dupes": 1,
+   "score": 0.656,
+   "tier": 3
+  },
+  {
+   "id": "9559a4de8ecef2636af3f38741be479f55d9514b",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "source": "The Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "security",
+   "tldr": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
+   "published": "2026-12-21T18:09:44.000Z",
+   "dupes": 1,
+   "score": 0.654,
    "tier": 3
   },
   {
@@ -334,7 +365,7 @@
    "tldr": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites.…",
    "published": "2026-12-21T16:36:57.000Z",
    "dupes": 1,
-   "score": 0.665,
+   "score": 0.646,
    "tier": 3
   },
   {
@@ -349,7 +380,7 @@
    "tldr": "Somewhere in an old database, a security bug survived for 24 years.  That's a long time for something nobody wants to find.",
    "published": "2026-12-21T15:10:41.000Z",
    "dupes": 1,
-   "score": 0.662,
+   "score": 0.643,
    "tier": 3
   },
   {
@@ -364,22 +395,7 @@
    "tldr": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
    "published": "2026-12-21T15:00:28.000Z",
    "dupes": 1,
-   "score": 0.658,
-   "tier": 3
-  },
-  {
-   "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "published": "2026-12-21T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.656,
+   "score": 0.64,
    "tier": 3
   },
   {
@@ -394,7 +410,7 @@
    "tldr": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.  The…",
    "published": "2026-12-21T12:21:36.000Z",
    "dupes": 1,
-   "score": 0.65,
+   "score": 0.632,
    "tier": 3
   },
   {
@@ -413,7 +429,7 @@
     "oss"
    ],
    "dupes": 1,
-   "score": 0.548,
+   "score": 0.541,
    "tier": 3
   },
   {
@@ -428,7 +444,7 @@
    "tldr": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.  The result shows that a server…",
    "published": "2026-12-19T07:23:54.000Z",
    "dupes": 1,
-   "score": 0.529,
+   "score": 0.524,
    "tier": 3
   },
   {
@@ -443,7 +459,22 @@
    "tldr": "OpenAI canceled plans to unveil the gadget this year.",
    "published": "2026-12-17T21:45:45.000Z",
    "dupes": 1,
-   "score": 0.51,
+   "score": 0.508,
+   "tier": 3
+  },
+  {
+   "id": "faf1780da4d82ad2e6e9f2b1489ed38d4edc2195",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "source": "The Hacker News",
+   "org": [
+    "apple"
+   ],
+   "topic": "security",
+   "tldr": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.  0), impacts MobileBackup and could allow arbitrary code execution when…",
+   "published": "2026-12-22T02:39:40.000Z",
+   "dupes": 1,
+   "score": 0.5,
    "tier": 3
   },
   {
@@ -458,7 +489,7 @@
    "tldr": "East Aurora, NY — Moog Inc.  B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for…",
    "published": "2026-12-17T15:52:56.000Z",
    "dupes": 1,
-   "score": 0.497,
+   "score": 0.495,
    "tier": 3
   },
   {
@@ -473,37 +504,7 @@
    "tldr": "S.  Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.",
    "published": "2026-12-17T11:30:39.000Z",
    "dupes": 1,
-   "score": 0.497,
-   "tier": 3
-  },
-  {
-   "id": "95949e4850ed2669bbe8aa24660f534e3e0a0e56",
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
-   "source": "NASA",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec.  17, 2026, at NASA’s Kennedy Space Center in Florida.",
-   "published": "2026-12-21T19:56:24.000Z",
-   "dupes": 1,
-   "score": 0.49,
-   "tier": 3
-  },
-  {
-   "id": "73718ec6f837737c5af2cafe9289e8d3a233f35b",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "source": "The Verge AI",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-   "published": "2026-12-21T23:05:26.000Z",
-   "dupes": 1,
-   "score": 0.481,
+   "score": 0.495,
    "tier": 3
   },
   {
@@ -518,214 +519,22 @@
    "tldr": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first…",
    "published": "2026-12-19T12:23:20.000Z",
    "dupes": 1,
-   "score": 0.459,
+   "score": 0.454,
    "tier": 3
   },
   {
-   "id": "1112027d5901b6f1dfea35c8c3f63382b87eaa06",
-   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-   "source": "NVIDIA Blog",
+   "id": "73718ec6f837737c5af2cafe9289e8d3a233f35b",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge AI",
    "org": [
     "nvidia"
    ],
    "topic": "compute",
-   "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
-   "published": "2026-12-17T17:00:35.000Z",
+   "tldr": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+   "published": "2026-12-21T23:05:26.000Z",
    "dupes": 1,
-   "score": 0.427,
-   "tier": 3
-  },
-  {
-   "id": "08e8ed41d5d5bf56a32b14afe5b1421007791791",
-   "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots",
-   "source": "Ars Technica",
-   "org": [],
-   "topic": "space",
-   "tldr": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-   "published": "2026-12-21T19:11:18.000Z",
-   "dupes": 2,
-   "score": 0.417,
-   "tier": 3
-  },
-  {
-   "id": "40c3cf6b0ec3305fdcc6e29eee93a7494c872506",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "published": "2026-12-17T23:22:33.000Z",
-   "dupes": 1,
-   "score": 0.413,
-   "tier": 3
-  },
-  {
-   "id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
-   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
-   "source": "Ars Technica",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-   "published": "2026-12-18T21:06:44.000Z",
-   "dupes": 1,
-   "score": 0.402,
-   "tier": 3
-  },
-  {
-   "id": "05fb84296e66bddd1e16b98455a615708aa9b44c",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.",
-   "published": "2026-12-21T23:00:16.000Z",
-   "dupes": 1,
-   "score": 0.386,
-   "tier": 3
-  },
-  {
-   "id": "acc247d199fddbb8d5105035c0b283970fdf38f3",
-   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it.  Join me as we take a look back at the milestones that defined the year, revisiting the…",
-   "published": "2026-12-21T20:25:40.000Z",
-   "dupes": 1,
-   "score": 0.377,
-   "tier": 3
-  },
-  {
-   "id": "041cdce2b51ac6869b58edf4ef541ce8164ca116",
-   "title": "Robots build solar farms as US solar power growth faces labor shortage",
-   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
-   "source": "Ars Technica",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-   "published": "2026-12-21T20:29:59.000Z",
-   "dupes": 1,
-   "score": 0.37,
-   "tier": 3
-  },
-  {
-   "id": "de026125773a03b78173064e7e70a9eb00f1149c",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "S.  semiconductor makers, federal organizations, and media entities.",
-   "published": "2026-12-21T19:02:59.000Z",
-   "dupes": 1,
-   "score": 0.367,
-   "tier": 3
-  },
-  {
-   "id": "28a1b3b04d77c4a9870ed445c9c456609250b434",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [],
-   "topic": "compute",
-   "tldr": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "published": "2026-12-21T15:54:41.000Z",
-   "dupes": 1,
-   "score": 0.361,
-   "tier": 3
-  },
-  {
-   "id": "bf6839663c61665bc2191f8b3618f8dd0eb3190a",
-   "title": "US Senate passes new chip export controls",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
-   "source": "TechCrunch",
-   "org": [],
-   "topic": "compute",
-   "tldr": "The House could take up the bill on Monday.",
-   "published": "2026-12-20T21:05:06.000Z",
-   "dupes": 1,
-   "score": 0.295,
-   "tier": 3
-  },
-  {
-   "id": "6fc66ca56e32f6c2cf1ce155ddcd1365a1578572",
-   "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
-   "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\".",
-   "published": "2026-12-21T13:47:10.000Z",
-   "dupes": 1,
-   "score": 0.295,
-   "tier": 3
-  },
-  {
-   "id": "a8f4d3e856bcaa891dce3eb7309f3a650f127ea9",
-   "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
-   "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.",
-   "published": "2026-12-21T10:10:40.000Z",
-   "dupes": 1,
-   "score": 0.284,
-   "tier": 3
-  },
-  {
-   "id": "a6af540f157b2534ec6acfb6b9cd8c909f701f88",
-   "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
-   "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).",
-   "published": "2026-12-18T15:12:30.000Z",
-   "dupes": 1,
-   "score": 0.243,
-   "tier": 3
-  },
-  {
-   "id": "6be516f160892ad1fea1750c5ae8f6423418a044",
-   "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
-   "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "Grand Theft Auto 6 still accounted for 55% of its players' total gaming time three weeks post-launch, even as overall hours fell 39% and rival titles recovered a fraction of that time.",
-   "published": "2026-12-18T13:34:20.000Z",
-   "dupes": 1,
-   "score": 0.242,
-   "tier": 3
-  },
-  {
-   "id": "d2878d363078c7ff9a5233694ab9f0f901b96d3a",
-   "title": "GTA 6 stole the most players from Minecraft",
-   "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "rockstar"
-   ],
-   "topic": "gaming",
-   "tldr": "The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.",
-   "published": "2026-12-17T17:51:10.000Z",
-   "dupes": 1,
-   "score": 0.237,
+   "score": 0.446,
    "tier": 3
   },
   {
@@ -741,7 +550,216 @@
    "tldr": "Memory production for Apple's in-house modems is expected to begin in 2028.",
    "published": "2026-12-17T19:51:27.000Z",
    "dupes": 1,
-   "score": 0.213,
+   "score": 0.408,
+   "tier": 3
+  },
+  {
+   "id": "1112027d5901b6f1dfea35c8c3f63382b87eaa06",
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+   "source": "NVIDIA Blog",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
+   "published": "2026-12-17T17:00:35.000Z",
+   "dupes": 1,
+   "score": 0.402,
+   "tier": 3
+  },
+  {
+   "id": "08e8ed41d5d5bf56a32b14afe5b1421007791791",
+   "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots",
+   "source": "Ars Technica",
+   "org": [],
+   "topic": "space",
+   "tldr": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+   "published": "2026-12-21T19:11:18.000Z",
+   "dupes": 2,
+   "score": 0.397,
+   "tier": 3
+  },
+  {
+   "id": "40c3cf6b0ec3305fdcc6e29eee93a7494c872506",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "published": "2026-12-17T23:22:33.000Z",
+   "dupes": 1,
+   "score": 0.388,
+   "tier": 3
+  },
+  {
+   "id": "5027ff270b410ed8e844890f99a897bfad1d2275",
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec.  18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale…",
+   "published": "2026-12-21T23:43:48.000Z",
+   "dupes": 1,
+   "score": 0.371,
+   "tier": 3
+  },
+  {
+   "id": "95949e4850ed2669bbe8aa24660f534e3e0a0e56",
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+   "source": "NASA",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec.  17, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "published": "2026-12-21T19:56:24.000Z",
+   "dupes": 1,
+   "score": 0.371,
+   "tier": 3
+  },
+  {
+   "id": "acc247d199fddbb8d5105035c0b283970fdf38f3",
+   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it.  Join me as we take a look back at the milestones that defined the year, revisiting the…",
+   "published": "2026-12-21T20:25:40.000Z",
+   "dupes": 1,
+   "score": 0.357,
+   "tier": 3
+  },
+  {
+   "id": "041cdce2b51ac6869b58edf4ef541ce8164ca116",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+   "source": "Ars Technica",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "published": "2026-12-21T20:29:59.000Z",
+   "dupes": 1,
+   "score": 0.35,
+   "tier": 3
+  },
+  {
+   "id": "28a1b3b04d77c4a9870ed445c9c456609250b434",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [],
+   "topic": "compute",
+   "tldr": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "published": "2026-12-21T15:54:41.000Z",
+   "dupes": 1,
+   "score": 0.341,
+   "tier": 3
+  },
+  {
+   "id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
+   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
+   "source": "Ars Technica",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+   "published": "2026-12-18T21:06:44.000Z",
+   "dupes": 1,
+   "score": 0.292,
+   "tier": 3
+  },
+  {
+   "id": "bf6839663c61665bc2191f8b3618f8dd0eb3190a",
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+   "source": "TechCrunch",
+   "org": [],
+   "topic": "compute",
+   "tldr": "The House could take up the bill on Monday.",
+   "published": "2026-12-20T21:05:06.000Z",
+   "dupes": 1,
+   "score": 0.283,
+   "tier": 3
+  },
+  {
+   "id": "6fc66ca56e32f6c2cf1ce155ddcd1365a1578572",
+   "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+   "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\".",
+   "published": "2026-12-21T13:47:10.000Z",
+   "dupes": 1,
+   "score": 0.28,
+   "tier": 3
+  },
+  {
+   "id": "a8f4d3e856bcaa891dce3eb7309f3a650f127ea9",
+   "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+   "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.",
+   "published": "2026-12-21T10:10:40.000Z",
+   "dupes": 1,
+   "score": 0.27,
+   "tier": 3
+  },
+  {
+   "id": "a6af540f157b2534ec6acfb6b9cd8c909f701f88",
+   "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
+   "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).",
+   "published": "2026-12-18T15:12:30.000Z",
+   "dupes": 1,
+   "score": 0.233,
+   "tier": 3
+  },
+  {
+   "id": "6be516f160892ad1fea1750c5ae8f6423418a044",
+   "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
+   "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "Grand Theft Auto 6 still accounted for 55% of its players' total gaming time three weeks post-launch, even as overall hours fell 39% and rival titles recovered a fraction of that time.",
+   "published": "2026-12-18T13:34:20.000Z",
+   "dupes": 1,
+   "score": 0.233,
+   "tier": 3
+  },
+  {
+   "id": "d2878d363078c7ff9a5233694ab9f0f901b96d3a",
+   "title": "GTA 6 stole the most players from Minecraft",
+   "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+   "source": "GamesIndustry.biz",
+   "org": [
+    "rockstar"
+   ],
+   "topic": "gaming",
+   "tldr": "The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.",
+   "published": "2026-12-17T17:51:10.000Z",
+   "dupes": 1,
+   "score": 0.228,
    "tier": 3
   },
   {
@@ -754,7 +772,7 @@
    "tldr": "Is one-handed use obsolete?",
    "published": "2026-12-18T15:47:52.000Z",
    "dupes": 1,
-   "score": 0.202,
+   "score": 0.198,
    "tier": 3
   },
   {
@@ -767,20 +785,7 @@
    "tldr": "io.  They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews .",
    "published": "2026-12-17T18:31:12.000Z",
    "dupes": 1,
-   "score": 0.194,
-   "tier": 3
-  },
-  {
-   "id": "dac3ca3f941e083981d031ef3cdcfa3909fcca5c",
-   "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-   "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem",
-   "source": "SpaceNews",
-   "org": [],
-   "topic": "space",
-   "tldr": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its…",
-   "published": "2026-12-17T16:00:00.000Z",
-   "dupes": 1,
-   "score": 0.193,
+   "score": 0.192,
    "tier": 3
   },
   {
@@ -793,7 +798,7 @@
    "tldr": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
    "published": "2026-12-17T19:18:22.000Z",
    "dupes": 1,
-   "score": 0.189,
+   "score": 0.187,
    "tier": 3
   },
   {
@@ -806,7 +811,7 @@
    "tldr": "Is it worth putting some extra power into a standard commuter bike package?",
    "published": "2026-12-17T17:57:09.000Z",
    "dupes": 1,
-   "score": 0.188,
+   "score": 0.186,
    "tier": 3
   }
  ]
