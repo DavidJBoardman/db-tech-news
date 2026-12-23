@@ -1,6 +1,21 @@
 {
- "generated": "2026-12-23T18:30:48.374Z",
+ "generated": "2026-12-23T23:37:06.769Z",
  "items": [
+  {
+   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+   "source": "Ars Technica",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "published": "2026-12-23T21:00:50.000Z",
+   "dupes": 2,
+   "score": 0.715,
+   "tier": 1
+  },
   {
    "id": "512fb54ecdf22c93d44dd8069bd9463edd56c9f2",
    "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
@@ -14,37 +29,40 @@
    "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
    "published": "2026-12-23T15:34:47.000Z",
    "dupes": 2,
-   "score": 0.725,
-   "tier": 1
-  },
-  {
-   "id": "bf066db5dfbc711ed4e6c03180f21aef3a7c321d",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
-   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "General Science",
-   "published": "2026-12-23T15:21:10.000Z",
-   "dupes": 1,
-   "score": 0.716,
+   "score": 0.704,
    "tier": 2
   },
   {
-   "id": "838522de5eff5aca0b5733e21436cbe3c108431b",
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "source": "Hacker News",
+   "id": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+   "source": "TechCrunch",
    "org": [
     "anthropic"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-23T13:19:20.000Z",
+   "tldr": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
+   "published": "2026-12-23T18:51:10.000Z",
    "dupes": 1,
-   "score": 0.69,
+   "score": 0.692,
+   "tier": 2
+  },
+  {
+   "id": "81ab2af2103da5703bfdb96c9b16cdb404c7c7cf",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "security",
+   "tldr": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October…",
+   "published": "2026-12-23T19:36:16.000Z",
+   "badges": [
+    "oss"
+   ],
+   "dupes": 1,
+   "score": 0.68,
    "tier": 2
   },
   {
@@ -59,7 +77,22 @@
    "tldr": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "published": "2026-12-23T12:36:17.000Z",
    "dupes": 1,
-   "score": 0.687,
+   "score": 0.666,
+   "tier": 2
+  },
+  {
+   "id": "bf066db5dfbc711ed4e6c03180f21aef3a7c321d",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
+   "source": "Google Research",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "General Science",
+   "published": "2026-12-23T15:21:10.000Z",
+   "dupes": 1,
+   "score": 0.665,
    "tier": 2
   },
   {
@@ -74,7 +107,7 @@
    "tldr": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
    "published": "2026-12-23T17:00:09.000Z",
    "dupes": 1,
-   "score": 0.687,
+   "score": 0.665,
    "tier": 2
   },
   {
@@ -89,22 +122,22 @@
    "tldr": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
    "published": "2026-12-23T16:02:41.000Z",
    "dupes": 1,
-   "score": 0.683,
+   "score": 0.661,
    "tier": 2
   },
   {
-   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "source": "The Verge AI",
+   "id": "c585becafe0e8bcc83a4dea0a4b6bd933ac5c422",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
    "org": [
-    "anthropic"
+    "spacex"
    ],
-   "topic": "ai",
-   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-   "published": "2026-12-23T16:07:21.000Z",
+   "topic": "space",
+   "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "published": "2026-12-23T21:48:33.000Z",
    "dupes": 1,
-   "score": 0.671,
+   "score": 0.657,
    "tier": 2
   },
   {
@@ -119,22 +152,7 @@
    "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.67,
-   "tier": 2
-  },
-  {
-   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
-   "title": "Claude is refusing to do a ton of math now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
-   "published": "2026-12-23T15:13:22.000Z",
-   "dupes": 1,
-   "score": 0.667,
+   "score": 0.654,
    "tier": 2
   },
   {
@@ -149,7 +167,37 @@
    "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
    "published": "2026-12-22T23:14:44.000Z",
    "dupes": 2,
-   "score": 0.664,
+   "score": 0.649,
+   "tier": 2
+  },
+  {
+   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+   "published": "2026-12-23T16:07:21.000Z",
+   "dupes": 1,
+   "score": 0.648,
+   "tier": 2
+  },
+  {
+   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
+   "published": "2026-12-23T15:13:22.000Z",
+   "dupes": 1,
+   "score": 0.644,
    "tier": 2
   },
   {
@@ -164,8 +212,8 @@
    "tldr": "3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "published": "2026-12-22T19:00:00.000Z",
    "dupes": 1,
-   "score": 0.655,
-   "tier": 2
+   "score": 0.641,
+   "tier": 3
   },
   {
    "id": "d99de70972303389d20c3d41a357694740411603",
@@ -179,23 +227,8 @@
    "tldr": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.…",
    "published": "2026-12-23T08:06:55.000Z",
    "dupes": 1,
-   "score": 0.652,
-   "tier": 2
-  },
-  {
-   "id": "ba04b61c7fea7e1bf767a76bc74e91b0a767409f",
-   "title": "Microsoft's 1.4B Buildings",
-   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-   "source": "Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-23T07:44:01.000Z",
-   "dupes": 1,
-   "score": 0.646,
-   "tier": 2
+   "score": 0.633,
+   "tier": 3
   },
   {
    "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
@@ -209,7 +242,7 @@
    "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "published": "2026-12-22T14:02:46.000Z",
    "dupes": 1,
-   "score": 0.641,
+   "score": 0.628,
    "tier": 3
   },
   {
@@ -224,7 +257,7 @@
    "tldr": "OpenAI uses safety cases to decide when to start or pause a training run.  We explain how teams assess alignment, containment, and monitoring.",
    "published": "2026-12-22T12:00:00.000Z",
    "dupes": 1,
-   "score": 0.636,
+   "score": 0.624,
    "tier": 3
   },
   {
@@ -239,7 +272,7 @@
    "tldr": "Machine Intelligence",
    "published": "2026-12-22T15:57:40.000Z",
    "dupes": 1,
-   "score": 0.63,
+   "score": 0.617,
    "tier": 3
   },
   {
@@ -255,7 +288,7 @@
    "tldr": "",
    "published": "2026-12-22T02:18:16.000Z",
    "dupes": 1,
-   "score": 0.622,
+   "score": 0.612,
    "tier": 3
   },
   {
@@ -270,7 +303,7 @@
    "tldr": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.",
    "published": "2026-12-22T21:25:12.000Z",
    "dupes": 1,
-   "score": 0.622,
+   "score": 0.607,
    "tier": 3
   },
   {
@@ -285,7 +318,7 @@
    "tldr": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.  m.",
    "published": "2026-12-22T22:28:49.000Z",
    "dupes": 1,
-   "score": 0.617,
+   "score": 0.602,
    "tier": 3
   },
   {
@@ -300,7 +333,22 @@
    "tldr": "Editor’s note: This advisory was updated on Dec.  S.",
    "published": "2026-12-22T21:57:06.000Z",
    "dupes": 1,
-   "score": 0.615,
+   "score": 0.601,
+   "tier": 3
+  },
+  {
+   "id": "28d968d7b7b008c06ca7a23da717a787f52f92ef",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI is opening an office in Toronto and hiring locally.  See how Canadian companies use AI to manage inventory and review financial documents.",
+   "published": "2026-12-22T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.6,
    "tier": 3
   },
   {
@@ -315,7 +363,22 @@
    "tldr": "2026 was a historic year for NASA.  Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
    "published": "2026-12-22T20:29:55.000Z",
    "dupes": 1,
-   "score": 0.611,
+   "score": 0.597,
+   "tier": 3
+  },
+  {
+   "id": "13f241aff3d8115cf062df0e7c9f103c4b7f7a3c",
+   "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+   "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+   "source": "Ars Technica",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "It turns out the holy grail of rocketry is not jeweled and golden.  It's silver and black.",
+   "published": "2026-12-22T22:30:19.000Z",
+   "dupes": 1,
+   "score": 0.595,
    "tier": 3
   },
   {
@@ -330,7 +393,22 @@
    "tldr": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…",
    "published": "2026-12-22T17:31:20.000Z",
    "dupes": 1,
-   "score": 0.602,
+   "score": 0.589,
+   "tier": 3
+  },
+  {
+   "id": "574296909e6171f3fae5babe082b557e5df76c89",
+   "title": "SpaceX recovered Starship and its booster together for the first time",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+   "source": "TechCrunch",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+   "published": "2026-12-22T20:30:12.000Z",
+   "dupes": 1,
+   "score": 0.582,
    "tier": 3
   },
   {
@@ -346,7 +424,7 @@
    "tldr": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.  5.",
    "published": "2026-12-22T12:01:04.000Z",
    "dupes": 1,
-   "score": 0.588,
+   "score": 0.576,
    "tier": 3
   },
   {
@@ -361,7 +439,7 @@
    "tldr": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
    "published": "2026-12-21T21:55:48.000Z",
    "dupes": 1,
-   "score": 0.574,
+   "score": 0.565,
    "tier": 3
   },
   {
@@ -376,7 +454,7 @@
    "tldr": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
    "published": "2026-12-21T21:35:40.000Z",
    "dupes": 1,
-   "score": 0.573,
+   "score": 0.564,
    "tier": 3
   },
   {
@@ -391,22 +469,7 @@
    "tldr": "A clever workaround strips AI summaries while preserving useful search tools.",
    "published": "2026-12-21T22:11:56.000Z",
    "dupes": 1,
-   "score": 0.566,
-   "tier": 3
-  },
-  {
-   "id": "71f7a710488c9e7b8881ac81ad211f41a2a87453",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
-   "source": "BleepingComputer",
-   "org": [
-    "apple"
-   ],
-   "topic": "security",
-   "tldr": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
-   "published": "2026-12-22T10:05:05.000Z",
-   "dupes": 2,
-   "score": 0.566,
+   "score": 0.557,
    "tier": 3
   },
   {
@@ -421,7 +484,7 @@
    "tldr": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,…",
    "published": "2026-12-22T02:28:11.000Z",
    "dupes": 1,
-   "score": 0.566,
+   "score": 0.557,
    "tier": 3
   },
   {
@@ -436,7 +499,7 @@
    "tldr": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.",
    "published": "2026-12-21T18:53:31.000Z",
    "dupes": 1,
-   "score": 0.552,
+   "score": 0.544,
    "tier": 3
   },
   {
@@ -451,7 +514,7 @@
    "tldr": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
    "published": "2026-12-21T18:33:29.000Z",
    "dupes": 1,
-   "score": 0.552,
+   "score": 0.544,
    "tier": 3
   },
   {
@@ -466,22 +529,22 @@
    "tldr": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
    "published": "2026-12-21T18:09:44.000Z",
    "dupes": 1,
-   "score": 0.551,
+   "score": 0.543,
    "tier": 3
   },
   {
-   "id": "519f96845a143a8e27555597ed0cb5eff1503b89",
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "id": "2bfa370fefb6ac67b021e14652b2e367fa8f677f",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
    "source": "The Hacker News",
    "org": [
-    "apple"
+    "microsoft"
    ],
    "topic": "security",
-   "tldr": ", Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.  ]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.",
-   "published": "2026-12-23T11:41:17.000Z",
+   "tldr": "Somewhere in an old database, a security bug survived for 24 years.  That's a long time for something nobody wants to find.",
+   "published": "2026-12-21T15:10:41.000Z",
    "dupes": 1,
-   "score": 0.546,
+   "score": 0.539,
    "tier": 3
   },
   {
@@ -496,22 +559,7 @@
    "tldr": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "published": "2026-12-22T17:21:29.000Z",
    "dupes": 1,
-   "score": 0.507,
-   "tier": 3
-  },
-  {
-   "id": "13f241aff3d8115cf062df0e7c9f103c4b7f7a3c",
-   "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-   "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
-   "source": "Ars Technica",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "It turns out the holy grail of rocketry is not jeweled and golden.  It's silver and black.",
-   "published": "2026-12-22T22:30:19.000Z",
-   "dupes": 1,
-   "score": 0.503,
+   "score": 0.496,
    "tier": 3
   },
   {
@@ -526,22 +574,7 @@
    "tldr": "OpenAI canceled plans to unveil the gadget this year.",
    "published": "2026-12-17T21:45:45.000Z",
    "dupes": 1,
-   "score": 0.496,
-   "tier": 3
-  },
-  {
-   "id": "574296909e6171f3fae5babe082b557e5df76c89",
-   "title": "SpaceX recovered Starship and its booster together for the first time",
-   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
-   "source": "TechCrunch",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-   "published": "2026-12-22T20:30:12.000Z",
-   "dupes": 1,
-   "score": 0.492,
+   "score": 0.495,
    "tier": 3
   },
   {
@@ -556,22 +589,61 @@
    "tldr": "East Aurora, NY — Moog Inc.  B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for…",
    "published": "2026-12-17T15:52:56.000Z",
    "dupes": 1,
-   "score": 0.485,
+   "score": 0.484,
    "tier": 3
   },
   {
-   "id": "d57f7af8e2e02175897debb342476000fd7ba2b9",
-   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats",
-   "source": "Ars Technica",
+   "id": "81b6e95d01a5524693b14cfc4a25b8b72ec8d83c",
+   "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+   "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+   "source": "GamesIndustry.biz",
    "org": [
-    "spacex"
+    "microsoft"
    ],
-   "topic": "space",
-   "tldr": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
-   "published": "2026-12-22T03:49:39.000Z",
+   "topic": "gaming",
+   "tldr": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first…",
+   "published": "2026-12-19T12:23:20.000Z",
    "dupes": 1,
-   "score": 0.479,
+   "score": 0.428,
+   "tier": 3
+  },
+  {
+   "id": "c5d3ce6850688a2d498c2d6ad48a1fc1a7856f25",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+   "source": "Ars Technica",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
+   "published": "2026-12-23T17:22:03.000Z",
+   "dupes": 1,
+   "score": 0.373,
+   "tier": 3
+  },
+  {
+   "id": "4ccb4f90f9527e98972c573d04d13332a4f13a40",
+   "title": "Roku's home screen is recommending Fox apps following acquisition",
+   "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Users can opt out of recommendations.",
+   "published": "2026-12-23T17:20:38.000Z",
+   "dupes": 1,
+   "score": 0.357,
+   "tier": 3
+  },
+  {
+   "id": "d4358d66df507f24da20dc41b2844ade5a0ebed4",
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "source": "Hacker News",
+   "org": [],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-23T20:02:11.000Z",
+   "dupes": 1,
+   "score": 0.353,
    "tier": 3
   },
   {
@@ -587,61 +659,7 @@
    "tldr": "Memory production for Apple's in-house modems is expected to begin in 2028.",
    "published": "2026-12-17T19:51:27.000Z",
    "dupes": 1,
-   "score": 0.462,
-   "tier": 3
-  },
-  {
-   "id": "81b6e95d01a5524693b14cfc4a25b8b72ec8d83c",
-   "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-   "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "gaming",
-   "tldr": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first…",
-   "published": "2026-12-19T12:23:20.000Z",
-   "dupes": 1,
-   "score": 0.43,
-   "tier": 3
-  },
-  {
-   "id": "c5d3ce6850688a2d498c2d6ad48a1fc1a7856f25",
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
-   "source": "Ars Technica",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
-   "published": "2026-12-23T17:22:03.000Z",
-   "dupes": 1,
-   "score": 0.397,
-   "tier": 3
-  },
-  {
-   "id": "4ccb4f90f9527e98972c573d04d13332a4f13a40",
-   "title": "Roku's home screen is recommending Fox apps following acquisition",
-   "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Users can opt out of recommendations.",
-   "published": "2026-12-23T17:20:38.000Z",
-   "dupes": 1,
-   "score": 0.381,
-   "tier": 3
-  },
-  {
-   "id": "b5e8c573e909f1417b82b42aba66b3d6332b6b4f",
-   "title": "Christmas in Low Earth Orbit",
-   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "NASA astronaut Anil Menon posted this image to X on Dec.  ” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every…",
-   "published": "2026-12-23T15:53:02.000Z",
-   "dupes": 1,
-   "score": 0.378,
+   "score": 0.353,
    "tier": 3
   },
   {
@@ -656,7 +674,7 @@
    "tldr": "",
    "published": "2026-12-23T16:29:20.000Z",
    "dupes": 1,
-   "score": 0.365,
+   "score": 0.351,
    "tier": 3
   },
   {
@@ -669,7 +687,7 @@
    "tldr": "The privilege escalation flaw dates back to December 2018.",
    "published": "2026-12-22T20:30:45.000Z",
    "dupes": 2,
-   "score": 0.354,
+   "score": 0.34,
    "tier": 3
   },
   {
@@ -682,7 +700,7 @@
    "tldr": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
    "published": "2026-12-22T20:54:28.000Z",
    "dupes": 2,
-   "score": 0.353,
+   "score": 0.339,
    "tier": 3
   },
   {
@@ -695,20 +713,7 @@
    "tldr": "biz , as the team prepares to clock off for the rest of 2026.  It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent…",
    "published": "2026-12-23T13:06:30.000Z",
    "dupes": 1,
-   "score": 0.309,
-   "tier": 3
-  },
-  {
-   "id": "4a388450f46a3b740124baf7b59a724dabc97cb6",
-   "title": "Ars Technica's top video games of 2026",
-   "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026",
-   "source": "Ars Technica",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "Wait, were there games released this year that weren't GTA VI ?",
-   "published": "2026-12-23T12:00:48.000Z",
-   "dupes": 1,
-   "score": 0.305,
+   "score": 0.292,
    "tier": 3
   },
   {
@@ -723,7 +728,20 @@
    "tldr": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.  Developers are combining frontier AI models with NVIDIA…",
    "published": "2026-12-17T17:00:35.000Z",
    "dupes": 1,
-   "score": 0.3,
+   "score": 0.288,
+   "tier": 3
+  },
+  {
+   "id": "4a388450f46a3b740124baf7b59a724dabc97cb6",
+   "title": "Ars Technica's top video games of 2026",
+   "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026",
+   "source": "Ars Technica",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "Wait, were there games released this year that weren't GTA VI ?",
+   "published": "2026-12-23T12:00:48.000Z",
+   "dupes": 1,
+   "score": 0.288,
    "tier": 3
   },
   {
@@ -736,7 +754,7 @@
    "tldr": "Companies are trying to make smart glasses less creepy.  But they're not the only devices recording everything around you.",
    "published": "2026-12-22T14:12:21.000Z",
    "dupes": 1,
-   "score": 0.281,
+   "score": 0.269,
    "tier": 3
   },
   {
@@ -749,7 +767,7 @@
    "tldr": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "published": "2026-12-21T15:54:41.000Z",
    "dupes": 1,
-   "score": 0.243,
+   "score": 0.236,
    "tier": 3
   },
   {
@@ -762,7 +780,7 @@
    "tldr": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.",
    "published": "2026-12-22T11:00:00.000Z",
    "dupes": 1,
-   "score": 0.237,
+   "score": 0.227,
    "tier": 3
   },
   {
@@ -775,7 +793,7 @@
    "tldr": "A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd.",
    "published": "2026-12-22T09:00:00.000Z",
    "dupes": 1,
-   "score": 0.233,
+   "score": 0.224,
    "tier": 3
   },
   {
@@ -787,19 +805,6 @@
    "topic": "compute",
    "tldr": "The shutdown comes amid active exploitation of a critical Windows flaw.",
    "published": "2026-12-18T20:48:59.000Z",
-   "dupes": 1,
-   "score": 0.182,
-   "tier": 3
-  },
-  {
-   "id": "1ad49a5d059fd6d19ccabef52abb2c4f171e5ca0",
-   "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-   "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Is one-handed use obsolete?",
-   "published": "2026-12-18T15:47:52.000Z",
    "dupes": 1,
    "score": 0.18,
    "tier": 3

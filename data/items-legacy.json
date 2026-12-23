@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:31:06.626Z",
+ "generated": "2026-12-23T23:37:12.321Z",
  "items": [
   {
    "id": "bf066db5dfbc711ed4e6c03180f21aef3a7c321d",
@@ -13,37 +13,20 @@
    "tldr": "General Science",
    "published": "2026-12-23T15:21:10.000Z",
    "dupes": 1,
-   "score": 0.585,
+   "score": 0.53,
    "tier": 1
   },
   {
-   "id": "838522de5eff5aca0b5733e21436cbe3c108431b",
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "id": "d4358d66df507f24da20dc41b2844ade5a0ebed4",
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
    "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-23T13:19:20.000Z",
-   "dupes": 1,
-   "score": 0.546,
-   "tier": 2
-  },
-  {
-   "id": "e1a3f745aceb871e9b25a96984500e24c995ae3c",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust",
-   "source": "Hacker News",
-   "org": [
-    "nvidia"
-   ],
+   "org": [],
    "topic": "compute",
    "tldr": "",
-   "published": "2026-12-23T16:29:20.000Z",
+   "published": "2026-12-23T20:02:11.000Z",
    "dupes": 1,
-   "score": 0.539,
+   "score": 0.518,
    "tier": 2
   },
   {
@@ -58,7 +41,22 @@
    "tldr": "",
    "published": "2026-12-23T06:27:34.000Z",
    "dupes": 2,
-   "score": 0.53,
+   "score": 0.501,
+   "tier": 2
+  },
+  {
+   "id": "e1a3f745aceb871e9b25a96984500e24c995ae3c",
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust",
+   "source": "Hacker News",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-23T16:29:20.000Z",
+   "dupes": 1,
+   "score": 0.499,
    "tier": 2
   },
   {
@@ -73,7 +71,7 @@
    "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
    "published": "2026-12-23T16:07:21.000Z",
    "dupes": 1,
-   "score": 0.519,
+   "score": 0.462,
    "tier": 2
   },
   {
@@ -88,22 +86,7 @@
    "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
    "published": "2026-12-23T15:13:22.000Z",
    "dupes": 1,
-   "score": 0.508,
-   "tier": 2
-  },
-  {
-   "id": "6ec7e19a83115e147beec16607100b2e6ebb6374",
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "source": "The Verge AI",
-   "org": [
-    "meta"
-   ],
-   "topic": "ai",
-   "tldr": "Last month, I got a strange email from Meta.  A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears…",
-   "published": "2026-12-23T12:30:00.000Z",
-   "dupes": 1,
-   "score": 0.478,
+   "score": 0.453,
    "tier": 2
   },
   {
@@ -118,22 +101,22 @@
    "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.472,
+   "score": 0.441,
    "tier": 2
   },
   {
-   "id": "ba04b61c7fea7e1bf767a76bc74e91b0a767409f",
-   "title": "Microsoft's 1.4B Buildings",
-   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-   "source": "Hacker News",
+   "id": "6ec7e19a83115e147beec16607100b2e6ebb6374",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "source": "The Verge AI",
    "org": [
-    "microsoft"
+    "meta"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-23T07:44:01.000Z",
+   "tldr": "Last month, I got a strange email from Meta.  A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears…",
+   "published": "2026-12-23T12:30:00.000Z",
    "dupes": 1,
-   "score": 0.453,
+   "score": 0.428,
    "tier": 2
   },
   {
@@ -148,7 +131,23 @@
    "tldr": "3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "published": "2026-12-22T19:00:00.000Z",
    "dupes": 1,
-   "score": 0.441,
+   "score": 0.416,
+   "tier": 2
+  },
+  {
+   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek",
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-22T02:18:16.000Z",
+   "dupes": 1,
+   "score": 0.399,
    "tier": 2
   },
   {
@@ -163,7 +162,22 @@
    "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "published": "2026-12-22T14:02:46.000Z",
    "dupes": 1,
-   "score": 0.417,
+   "score": 0.396,
+   "tier": 2
+  },
+  {
+   "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI uses safety cases to decide when to start or pause a training run.  We explain how teams assess alignment, containment, and monitoring.",
+   "published": "2026-12-22T12:00:00.000Z",
+   "dupes": 1,
+   "score": 0.389,
    "tier": 2
   },
   {
@@ -180,39 +194,8 @@
    "tldr": "",
    "published": "2026-12-22T22:12:15.000Z",
    "dupes": 2,
-   "score": 0.413,
+   "score": 0.384,
    "tier": 2
-  },
-  {
-   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek",
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-22T02:18:16.000Z",
-   "dupes": 1,
-   "score": 0.412,
-   "tier": 2
-  },
-  {
-   "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI uses safety cases to decide when to start or pause a training run.  We explain how teams assess alignment, containment, and monitoring.",
-   "published": "2026-12-22T12:00:00.000Z",
-   "dupes": 1,
-   "score": 0.408,
-   "tier": 3
   },
   {
    "id": "42986ca7bf65b98559acd62218e5f5976323af26",
@@ -226,7 +209,7 @@
    "tldr": "Machine Intelligence",
    "published": "2026-12-22T15:57:40.000Z",
    "dupes": 1,
-   "score": 0.401,
+   "score": 0.378,
    "tier": 3
   },
   {
@@ -241,7 +224,7 @@
    "tldr": "",
    "published": "2026-12-22T02:10:43.000Z",
    "dupes": 1,
-   "score": 0.375,
+   "score": 0.362,
    "tier": 3
   },
   {
@@ -256,7 +239,7 @@
    "tldr": "OpenAI is opening an office in Toronto and hiring locally.  See how Canadian companies use AI to manage inventory and review financial documents.",
    "published": "2026-12-22T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.368,
+   "score": 0.356,
    "tier": 3
   },
   {
@@ -271,22 +254,7 @@
    "tldr": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "published": "2026-12-21T14:00:00.000Z",
    "dupes": 1,
-   "score": 0.346,
-   "tier": 3
-  },
-  {
-   "id": "17308d4c212a4b0084116001f017ca657bf0beb9",
-   "title": "Mathematicians challenge OpenAI to show its receipts",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
-   "published": "2026-12-22T19:43:10.000Z",
-   "dupes": 1,
-   "score": 0.345,
+   "score": 0.338,
    "tier": 3
   },
   {
@@ -301,7 +269,7 @@
    "tldr": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
    "published": "2026-12-21T06:00:00.000Z",
    "dupes": 1,
-   "score": 0.334,
+   "score": 0.328,
    "tier": 3
   },
   {
@@ -316,7 +284,7 @@
    "tldr": "OpenAI used GPT-Ada to build two games in two weeks.  We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
    "published": "2026-12-21T05:44:00.000Z",
    "dupes": 1,
-   "score": 0.334,
+   "score": 0.328,
    "tier": 3
   },
   {
@@ -331,7 +299,7 @@
    "tldr": "2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "published": "2026-12-21T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.327,
+   "score": 0.322,
    "tier": 3
   },
   {
@@ -346,7 +314,22 @@
    "tldr": "3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
    "published": "2026-12-21T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.327,
+   "score": 0.322,
+   "tier": 3
+  },
+  {
+   "id": "17308d4c212a4b0084116001f017ca657bf0beb9",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge AI",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
+   "published": "2026-12-22T19:43:10.000Z",
+   "dupes": 1,
+   "score": 0.32,
    "tier": 3
   },
   {
@@ -359,7 +342,7 @@
    "tldr": "",
    "published": "2026-12-21T18:12:39.000Z",
    "dupes": 1,
-   "score": 0.317,
+   "score": 0.307,
    "tier": 3
   },
   {
@@ -372,22 +355,7 @@
    "tldr": "",
    "published": "2026-12-21T17:08:49.000Z",
    "dupes": 1,
-   "score": 0.315,
-   "tier": 3
-  },
-  {
-   "id": "4f1781f0ccba0930b1184308415166c7530ee00b",
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "source": "The Verge AI",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
-   "published": "2026-12-22T13:27:18.000Z",
-   "dupes": 1,
-   "score": 0.314,
+   "score": 0.305,
    "tier": 3
   },
   {
@@ -405,22 +373,7 @@
     "research"
    ],
    "dupes": 1,
-   "score": 0.303,
-   "tier": 3
-  },
-  {
-   "id": "ea13722bb6763daca305361ccae9c120e5814e4f",
-   "title": "Meta Muses can now talk to each other",
-   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "source": "The Verge AI",
-   "org": [
-    "meta"
-   ],
-   "topic": "ai",
-   "tldr": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
-   "published": "2026-12-22T10:41:22.000Z",
-   "dupes": 1,
-   "score": 0.303,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -465,7 +418,7 @@
    "tldr": "OpenAI models sped up inference on Etched chips.  In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -480,7 +433,7 @@
    "tldr": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -495,7 +448,7 @@
    "tldr": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -510,7 +463,7 @@
    "tldr": "5, while GPT-6 raises the share of bug findings users act on by 20%.",
    "published": "2026-12-18T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -544,18 +497,33 @@
    "tier": 3
   },
   {
-   "id": "057414f2b5dcbfa76a9113a6cf1eb526e75fd583",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-   "source": "Google DeepMind",
+   "id": "4f1781f0ccba0930b1184308415166c7530ee00b",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "source": "The Verge AI",
    "org": [
     "google"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-16T20:03:38.000Z",
+   "tldr": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
+   "published": "2026-12-22T13:27:18.000Z",
    "dupes": 1,
-   "score": 0.301,
+   "score": 0.294,
+   "tier": 3
+  },
+  {
+   "id": "ea13722bb6763daca305361ccae9c120e5814e4f",
+   "title": "Meta Muses can now talk to each other",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "source": "The Verge AI",
+   "org": [
+    "meta"
+   ],
+   "topic": "ai",
+   "tldr": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
+   "published": "2026-12-22T10:41:22.000Z",
+   "dupes": 1,
+   "score": 0.284,
    "tier": 3
   },
   {
@@ -570,7 +538,7 @@
    "tldr": "Machine Intelligence",
    "published": "2026-12-18T22:05:00.000Z",
    "dupes": 1,
-   "score": 0.279,
+   "score": 0.278,
    "tier": 3
   },
   {
@@ -585,7 +553,7 @@
    "tldr": "Algorithms & Theory",
    "published": "2026-12-18T19:40:00.000Z",
    "dupes": 1,
-   "score": 0.279,
+   "score": 0.278,
    "tier": 3
   },
   {
@@ -601,21 +569,6 @@
    "published": "2026-12-18T16:53:57.000Z",
    "dupes": 1,
    "score": 0.278,
-   "tier": 3
-  },
-  {
-   "id": "fa3cb8f4cc193f306bb2daa1e74ce863bc5e3e7c",
-   "title": "Building planetary resilience against disease outbreaks",
-   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Earth AI",
-   "published": "2026-12-16T21:50:44.000Z",
-   "dupes": 1,
-   "score": 0.276,
    "tier": 3
   },
   {
@@ -710,7 +663,7 @@
    "tldr": "",
    "published": "2026-12-20T02:44:21.000Z",
    "dupes": 1,
-   "score": 0.258,
+   "score": 0.255,
    "tier": 3
   },
   {
@@ -725,7 +678,7 @@
    "tldr": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more.  Today, the…",
    "published": "2026-12-18T20:00:47.000Z",
    "dupes": 1,
-   "score": 0.254,
+   "score": 0.253,
    "tier": 3
   },
   {
@@ -740,7 +693,7 @@
    "tldr": "",
    "published": "2026-12-17T22:30:17.000Z",
    "dupes": 1,
-   "score": 0.2,
+   "score": 0.199,
    "tier": 3
   }
  ]
