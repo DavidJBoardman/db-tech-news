@@ -1,6 +1,21 @@
 {
- "generated": "2026-12-24T18:09:05.367Z",
+ "generated": "2026-12-24T23:08:31.133Z",
  "items": [
+  {
+   "id": "b37816112f406033df8b0cb299a3472995975c0f",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "source": "Hacker News",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-24T20:02:13.000Z",
+   "dupes": 1,
+   "score": 0.694,
+   "tier": 1
+  },
   {
    "id": "030bc2c4c896d30146a7feaf83f55d5008fbc2b1",
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -14,52 +29,7 @@
    "tldr": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "published": "2026-12-24T15:00:00.000Z",
    "dupes": 1,
-   "score": 0.7,
-   "tier": 1
-  },
-  {
-   "id": "9b8d615d4f783b49c8baf2f907eb1c366575f4b9",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "published": "2026-12-24T10:00:00.000Z",
-   "dupes": 1,
-   "score": 0.659,
-   "tier": 2
-  },
-  {
-   "id": "7c991b5d2316956b3b527dde5d528b9e56a4b66b",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
-   "published": "2026-12-24T10:50:25.000Z",
-   "dupes": 2,
-   "score": 0.655,
-   "tier": 2
-  },
-  {
-   "id": "59aa7564c36372f1ac8d9133a9bd5e3d3f30775d",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
-   "published": "2026-12-24T10:50:37.000Z",
-   "dupes": 1,
-   "score": 0.649,
+   "score": 0.677,
    "tier": 2
   },
   {
@@ -75,7 +45,37 @@
    "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
    "published": "2026-12-23T15:34:47.000Z",
    "dupes": 2,
-   "score": 0.643,
+   "score": 0.631,
+   "tier": 2
+  },
+  {
+   "id": "59aa7564c36372f1ac8d9133a9bd5e3d3f30775d",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "The Verge AI",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
+   "published": "2026-12-24T10:50:37.000Z",
+   "dupes": 1,
+   "score": 0.629,
+   "tier": 2
+  },
+  {
+   "id": "9b8d615d4f783b49c8baf2f907eb1c366575f4b9",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "published": "2026-12-24T10:00:00.000Z",
+   "dupes": 1,
+   "score": 0.615,
    "tier": 2
   },
   {
@@ -90,7 +90,7 @@
    "tldr": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
    "published": "2026-12-23T18:51:10.000Z",
    "dupes": 1,
-   "score": 0.623,
+   "score": 0.609,
    "tier": 2
   },
   {
@@ -105,7 +105,7 @@
    "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.61,
+   "score": 0.601,
    "tier": 2
   },
   {
@@ -120,7 +120,22 @@
    "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.61,
+   "score": 0.601,
+   "tier": 2
+  },
+  {
+   "id": "ed7cb61d5d3f7f404ccbcf7b45eb3ffcfd217747",
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+   "source": "Ars Technica",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "published": "2026-12-22T23:14:44.000Z",
+   "dupes": 2,
+   "score": 0.599,
    "tier": 2
   },
   {
@@ -138,22 +153,7 @@
     "oss"
    ],
    "dupes": 1,
-   "score": 0.61,
-   "tier": 2
-  },
-  {
-   "id": "ed7cb61d5d3f7f404ccbcf7b45eb3ffcfd217747",
-   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
-   "source": "Ars Technica",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
-   "published": "2026-12-22T23:14:44.000Z",
-   "dupes": 2,
-   "score": 0.608,
+   "score": 0.595,
    "tier": 2
   },
   {
@@ -168,22 +168,7 @@
    "tldr": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "published": "2026-12-23T12:36:17.000Z",
    "dupes": 1,
-   "score": 0.606,
-   "tier": 2
-  },
-  {
-   "id": "d0ae11004a7a0cec51a8d34fad7e2a0bb5cc2088",
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
-   "published": "2026-12-23T17:00:09.000Z",
-   "dupes": 1,
-   "score": 0.602,
+   "score": 0.594,
    "tier": 2
   },
   {
@@ -198,7 +183,22 @@
    "tldr": "3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "published": "2026-12-22T19:00:00.000Z",
    "dupes": 1,
-   "score": 0.601,
+   "score": 0.593,
+   "tier": 2
+  },
+  {
+   "id": "d0ae11004a7a0cec51a8d34fad7e2a0bb5cc2088",
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
+   "published": "2026-12-23T17:00:09.000Z",
+   "dupes": 1,
+   "score": 0.589,
    "tier": 2
   },
   {
@@ -213,7 +213,7 @@
    "tldr": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
    "published": "2026-12-23T16:02:41.000Z",
    "dupes": 1,
-   "score": 0.6,
+   "score": 0.587,
    "tier": 3
   },
   {
@@ -228,7 +228,7 @@
    "tldr": "OpenAI uses safety cases to decide when to start or pause a training run.  We explain how teams assess alignment, containment, and monitoring.",
    "published": "2026-12-22T12:00:00.000Z",
    "dupes": 1,
-   "score": 0.59,
+   "score": 0.583,
    "tier": 3
   },
   {
@@ -244,37 +244,22 @@
    "tldr": "",
    "published": "2026-12-22T02:18:16.000Z",
    "dupes": 1,
-   "score": 0.585,
+   "score": 0.58,
    "tier": 3
   },
   {
-   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "source": "The Verge AI",
+   "id": "7c991b5d2316956b3b527dde5d528b9e56a4b66b",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
+   "source": "BleepingComputer",
    "org": [
-    "anthropic"
+    "microsoft"
    ],
-   "topic": "ai",
-   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-   "published": "2026-12-23T16:07:21.000Z",
-   "dupes": 1,
-   "score": 0.584,
-   "tier": 3
-  },
-  {
-   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
-   "title": "Claude is refusing to do a ton of math now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
-   "published": "2026-12-23T15:13:22.000Z",
-   "dupes": 1,
-   "score": 0.581,
+   "topic": "security",
+   "tldr": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+   "published": "2026-12-24T10:50:25.000Z",
+   "dupes": 2,
+   "score": 0.574,
    "tier": 3
   },
   {
@@ -289,22 +274,22 @@
    "tldr": "OpenAI is opening an office in Toronto and hiring locally.  See how Canadian companies use AI to manage inventory and review financial documents.",
    "published": "2026-12-22T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.575,
+   "score": 0.57,
    "tier": 3
   },
   {
-   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
-   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
-   "source": "Ars Technica",
+   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge AI",
    "org": [
-    "spacex"
+    "anthropic"
    ],
-   "topic": "space",
-   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-   "published": "2026-12-23T21:00:50.000Z",
-   "dupes": 2,
-   "score": 0.571,
+   "topic": "ai",
+   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+   "published": "2026-12-23T16:07:21.000Z",
+   "dupes": 1,
+   "score": 0.57,
    "tier": 3
   },
   {
@@ -319,7 +304,7 @@
    "tldr": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.  m.",
    "published": "2026-12-22T22:28:49.000Z",
    "dupes": 1,
-   "score": 0.562,
+   "score": 0.553,
    "tier": 3
   },
   {
@@ -334,7 +319,7 @@
    "tldr": "Editor’s note: This advisory was updated on Dec.  S.",
    "published": "2026-12-22T21:57:06.000Z",
    "dupes": 1,
-   "score": 0.561,
+   "score": 0.553,
    "tier": 3
   },
   {
@@ -349,37 +334,7 @@
    "tldr": "2026 was a historic year for NASA.  Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
    "published": "2026-12-22T20:29:55.000Z",
    "dupes": 1,
-   "score": 0.558,
-   "tier": 3
-  },
-  {
-   "id": "d99de70972303389d20c3d41a357694740411603",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.…",
-   "published": "2026-12-23T08:06:55.000Z",
-   "dupes": 1,
-   "score": 0.548,
-   "tier": 3
-  },
-  {
-   "id": "029c39817a575d90acf3e418f4a6ba2bf453ce2d",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.",
-   "published": "2026-12-22T21:25:12.000Z",
-   "dupes": 1,
-   "score": 0.544,
+   "score": 0.55,
    "tier": 3
   },
   {
@@ -395,7 +350,22 @@
    "tldr": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.  5.",
    "published": "2026-12-22T12:01:04.000Z",
    "dupes": 1,
-   "score": 0.542,
+   "score": 0.535,
+   "tier": 3
+  },
+  {
+   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+   "source": "Ars Technica",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "published": "2026-12-23T21:00:50.000Z",
+   "dupes": 2,
+   "score": 0.534,
    "tier": 3
   },
   {
@@ -410,7 +380,22 @@
    "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "published": "2026-12-24T12:52:12.000Z",
    "dupes": 1,
-   "score": 0.541,
+   "score": 0.5,
+   "tier": 3
+  },
+  {
+   "id": "d99de70972303389d20c3d41a357694740411603",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.…",
+   "published": "2026-12-23T08:06:55.000Z",
+   "dupes": 1,
+   "score": 0.472,
    "tier": 3
   },
   {
@@ -425,52 +410,7 @@
    "tldr": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…",
    "published": "2026-12-22T17:31:20.000Z",
    "dupes": 1,
-   "score": 0.533,
-   "tier": 3
-  },
-  {
-   "id": "abccb1d5f0ad87de0fa5cb3338d3747fa11352b1",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,…",
-   "published": "2026-12-22T02:28:11.000Z",
-   "dupes": 1,
-   "score": 0.522,
-   "tier": 3
-  },
-  {
-   "id": "dfc95b7439e7db3d3b284a8d57c49be921bc2c11",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.",
-   "published": "2026-12-21T18:53:31.000Z",
-   "dupes": 1,
-   "score": 0.518,
-   "tier": 3
-  },
-  {
-   "id": "2bfa370fefb6ac67b021e14652b2e367fa8f677f",
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Somewhere in an old database, a security bug survived for 24 years.  That's a long time for something nobody wants to find.",
-   "published": "2026-12-21T15:10:41.000Z",
-   "dupes": 1,
-   "score": 0.516,
+   "score": 0.458,
    "tier": 3
   },
   {
@@ -485,22 +425,22 @@
    "tldr": "It turns out the holy grail of rocketry is not jeweled and golden.  It's silver and black.",
    "published": "2026-12-22T22:30:19.000Z",
    "dupes": 1,
-   "score": 0.492,
+   "score": 0.457,
    "tier": 3
   },
   {
-   "id": "3df2963f802c46119fb21c707d781d5a63a7dbc3",
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
-   "source": "Ars Technica · Gadgets",
+   "id": "abccb1d5f0ad87de0fa5cb3338d3747fa11352b1",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "source": "The Hacker News",
    "org": [
-    "openai"
+    "microsoft"
    ],
-   "topic": "compute",
-   "tldr": "OpenAI canceled plans to unveil the gadget this year.",
-   "published": "2026-12-17T21:45:45.000Z",
+   "topic": "security",
+   "tldr": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,…",
+   "published": "2026-12-22T02:28:11.000Z",
    "dupes": 1,
-   "score": 0.492,
+   "score": 0.449,
    "tier": 3
   },
   {
@@ -515,7 +455,37 @@
    "tldr": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
    "published": "2026-12-22T20:30:12.000Z",
    "dupes": 1,
-   "score": 0.483,
+   "score": 0.448,
+   "tier": 3
+  },
+  {
+   "id": "dfc95b7439e7db3d3b284a8d57c49be921bc2c11",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.",
+   "published": "2026-12-21T18:53:31.000Z",
+   "dupes": 1,
+   "score": 0.445,
+   "tier": 3
+  },
+  {
+   "id": "2bfa370fefb6ac67b021e14652b2e367fa8f677f",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Somewhere in an old database, a security bug survived for 24 years.  That's a long time for something nobody wants to find.",
+   "published": "2026-12-21T15:10:41.000Z",
+   "dupes": 1,
+   "score": 0.443,
    "tier": 3
   },
   {
@@ -530,35 +500,7 @@
    "tldr": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "published": "2026-12-22T17:21:29.000Z",
    "dupes": 1,
-   "score": 0.45,
-   "tier": 3
-  },
-  {
-   "id": "81b6e95d01a5524693b14cfc4a25b8b72ec8d83c",
-   "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-   "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "gaming",
-   "tldr": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first…",
-   "published": "2026-12-19T12:23:20.000Z",
-   "dupes": 1,
-   "score": 0.422,
-   "tier": 3
-  },
-  {
-   "id": "b1ca902f3a6cbd26c35ab589b2e3fb262c8bbe38",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
-   "published": "2026-12-24T13:02:50.000Z",
-   "dupes": 2,
-   "score": 0.418,
+   "score": 0.389,
    "tier": 3
   },
   {
@@ -574,7 +516,20 @@
    "tldr": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.  \"This will help…",
    "published": "2026-12-19T06:57:04.000Z",
    "dupes": 1,
-   "score": 0.414,
+   "score": 0.386,
+   "tier": 3
+  },
+  {
+   "id": "0203818af4f5d262cb4343a1f6f3a2a3ceffb1b5",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+   "published": "2026-12-24T09:49:51.000Z",
+   "dupes": 2,
+   "score": 0.384,
    "tier": 3
   },
   {
@@ -589,35 +544,50 @@
    "tldr": "A clever workaround strips AI summaries while preserving useful search tools.",
    "published": "2026-12-21T22:11:56.000Z",
    "dupes": 1,
-   "score": 0.407,
+   "score": 0.381,
    "tier": 3
   },
   {
-   "id": "0203818af4f5d262cb4343a1f6f3a2a3ceffb1b5",
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
+   "id": "97bb972378f154a8f924f43f38d0c1d77cf37e51",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
    "source": "BleepingComputer",
    "org": [],
    "topic": "security",
-   "tldr": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
-   "published": "2026-12-24T09:49:51.000Z",
-   "dupes": 2,
-   "score": 0.404,
+   "tldr": "1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
+   "published": "2026-12-24T20:35:45.000Z",
+   "dupes": 1,
+   "score": 0.374,
    "tier": 3
   },
   {
-   "id": "e1a3f745aceb871e9b25a96984500e24c995ae3c",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust",
-   "source": "Hacker News",
+   "id": "81b6e95d01a5524693b14cfc4a25b8b72ec8d83c",
+   "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+   "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+   "source": "GamesIndustry.biz",
    "org": [
-    "nvidia"
+    "microsoft"
    ],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-23T16:29:20.000Z",
+   "topic": "gaming",
+   "tldr": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first…",
+   "published": "2026-12-19T12:23:20.000Z",
    "dupes": 1,
-   "score": 0.383,
+   "score": 0.373,
+   "tier": 3
+  },
+  {
+   "id": "9adcd3568737c0bc07484aad6f16656a545cce4f",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "security",
+   "tldr": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
+   "published": "2026-12-21T18:33:29.000Z",
+   "dupes": 1,
+   "score": 0.371,
    "tier": 3
   },
   {
@@ -630,20 +600,7 @@
    "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
    "published": "2026-12-24T13:00:41.000Z",
    "dupes": 1,
-   "score": 0.362,
-   "tier": 3
-  },
-  {
-   "id": "cc41ab5828287d74e92af0102ca08cb3a1ab88b9",
-   "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
-   "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
-   "published": "2026-12-24T13:17:00.000Z",
-   "dupes": 1,
-   "score": 0.311,
+   "score": 0.341,
    "tier": 3
   },
   {
@@ -656,7 +613,20 @@
    "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
    "published": "2026-12-23T17:22:03.000Z",
    "dupes": 1,
-   "score": 0.307,
+   "score": 0.294,
+   "tier": 3
+  },
+  {
+   "id": "cc41ab5828287d74e92af0102ca08cb3a1ab88b9",
+   "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
+   "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+   "published": "2026-12-24T13:17:00.000Z",
+   "dupes": 1,
+   "score": 0.294,
    "tier": 3
   },
   {
@@ -669,7 +639,7 @@
    "tldr": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
    "published": "2026-12-22T20:54:28.000Z",
    "dupes": 2,
-   "score": 0.3,
+   "score": 0.292,
    "tier": 3
   },
   {
@@ -682,7 +652,7 @@
    "tldr": "The privilege escalation flaw dates back to December 2018.",
    "published": "2026-12-22T20:30:45.000Z",
    "dupes": 2,
-   "score": 0.299,
+   "score": 0.29,
    "tier": 3
   },
   {
@@ -695,23 +665,7 @@
    "tldr": "Users can opt out of recommendations.",
    "published": "2026-12-23T17:20:38.000Z",
    "dupes": 1,
-   "score": 0.291,
-   "tier": 3
-  },
-  {
-   "id": "c35b28dc0cf984531b03df8ca8fe99636649cb4d",
-   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-   "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory",
-   "source": "Ars Technica · Gadgets",
-   "org": [
-    "apple",
-    "micron"
-   ],
-   "topic": "compute",
-   "tldr": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-   "published": "2026-12-17T19:51:27.000Z",
-   "dupes": 1,
-   "score": 0.288,
+   "score": 0.278,
    "tier": 3
   },
   {
@@ -724,7 +678,7 @@
    "tldr": "biz , as the team prepares to clock off for the rest of 2026.  It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent…",
    "published": "2026-12-23T13:06:30.000Z",
    "dupes": 1,
-   "score": 0.242,
+   "score": 0.232,
    "tier": 3
   },
   {
@@ -737,7 +691,7 @@
    "tldr": "Wait, were there games released this year that weren't GTA VI ?",
    "published": "2026-12-23T12:00:48.000Z",
    "dupes": 1,
-   "score": 0.24,
+   "score": 0.23,
    "tier": 3
   },
   {
@@ -750,7 +704,7 @@
    "tldr": "Companies are trying to make smart glasses less creepy.  But they're not the only devices recording everything around you.",
    "published": "2026-12-22T14:12:21.000Z",
    "dupes": 1,
-   "score": 0.233,
+   "score": 0.226,
    "tier": 3
   },
   {
@@ -763,7 +717,7 @@
    "tldr": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "published": "2026-12-21T15:54:41.000Z",
    "dupes": 1,
-   "score": 0.215,
+   "score": 0.21,
    "tier": 3
   },
   {
@@ -776,7 +730,7 @@
    "tldr": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.",
    "published": "2026-12-22T11:00:00.000Z",
    "dupes": 1,
-   "score": 0.201,
+   "score": 0.195,
    "tier": 3
   },
   {
@@ -789,7 +743,7 @@
    "tldr": "The shutdown comes amid active exploitation of a critical Windows flaw.",
    "published": "2026-12-18T20:48:59.000Z",
    "dupes": 1,
-   "score": 0.175,
+   "score": 0.174,
    "tier": 3
   },
   {

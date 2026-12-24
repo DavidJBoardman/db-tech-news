@@ -1,6 +1,21 @@
 {
- "generated": "2026-12-24T18:09:13.320Z",
+ "generated": "2026-12-24T23:08:36.508Z",
  "items": [
+  {
+   "id": "b37816112f406033df8b0cb299a3472995975c0f",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "source": "Hacker News",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-24T20:02:13.000Z",
+   "dupes": 1,
+   "score": 0.56,
+   "tier": 1
+  },
   {
    "id": "d259095bd86aa2f9fe69eff4edf61f382f5af5a7",
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -13,8 +28,8 @@
    "tldr": "",
    "published": "2026-12-24T11:33:09.000Z",
    "dupes": 1,
-   "score": 0.571,
-   "tier": 1
+   "score": 0.549,
+   "tier": 2
   },
   {
    "id": "1701629c505bc71f822ef102ee87c6c6b6385ecf",
@@ -28,7 +43,7 @@
    "tldr": "",
    "published": "2026-12-24T11:23:22.000Z",
    "dupes": 1,
-   "score": 0.511,
+   "score": 0.495,
    "tier": 2
   },
   {
@@ -43,7 +58,7 @@
    "tldr": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
    "published": "2026-12-24T13:08:03.000Z",
    "dupes": 1,
-   "score": 0.488,
+   "score": 0.438,
    "tier": 2
   },
   {
@@ -58,7 +73,7 @@
    "tldr": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
    "published": "2026-12-24T10:50:37.000Z",
    "dupes": 1,
-   "score": 0.464,
+   "score": 0.418,
    "tier": 2
   },
   {
@@ -73,52 +88,7 @@
    "tldr": "General Science",
    "published": "2026-12-23T15:21:10.000Z",
    "dupes": 1,
-   "score": 0.4,
-   "tier": 2
-  },
-  {
-   "id": "e1a3f745aceb871e9b25a96984500e24c995ae3c",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust",
-   "source": "Hacker News",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-23T16:29:20.000Z",
-   "dupes": 1,
-   "score": 0.38,
-   "tier": 2
-  },
-  {
-   "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-   "published": "2026-12-23T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.369,
-   "tier": 2
-  },
-  {
-   "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "published": "2026-12-23T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.369,
+   "score": 0.378,
    "tier": 2
   },
   {
@@ -134,7 +104,37 @@
    "tldr": "",
    "published": "2026-12-22T02:18:16.000Z",
    "dupes": 1,
-   "score": 0.367,
+   "score": 0.362,
+   "tier": 2
+  },
+  {
+   "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.357,
+   "tier": 2
+  },
+  {
+   "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.357,
    "tier": 2
   },
   {
@@ -149,7 +149,7 @@
    "tldr": "3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "published": "2026-12-22T19:00:00.000Z",
    "dupes": 1,
-   "score": 0.357,
+   "score": 0.347,
    "tier": 2
   },
   {
@@ -164,7 +164,7 @@
    "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "published": "2026-12-22T14:02:46.000Z",
    "dupes": 1,
-   "score": 0.347,
+   "score": 0.339,
    "tier": 2
   },
   {
@@ -179,22 +179,7 @@
    "tldr": "OpenAI uses safety cases to decide when to start or pause a training run.  We explain how teams assess alignment, containment, and monitoring.",
    "published": "2026-12-22T12:00:00.000Z",
    "dupes": 1,
-   "score": 0.343,
-   "tier": 2
-  },
-  {
-   "id": "e73662f8cc6979103dc2fc7ed0726bae5f80a167",
-   "title": "Moonshot Kimi 3.2 Flash",
-   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "source": "HN · Kimi",
-   "org": [
-    "moonshot"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-23T06:27:34.000Z",
-   "dupes": 1,
-   "score": 0.34,
+   "score": 0.336,
    "tier": 2
   },
   {
@@ -209,22 +194,22 @@
    "tldr": "",
    "published": "2026-12-22T02:10:43.000Z",
    "dupes": 1,
-   "score": 0.331,
-   "tier": 3
+   "score": 0.326,
+   "tier": 2
   },
   {
-   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "source": "The Verge AI",
+   "id": "e73662f8cc6979103dc2fc7ed0726bae5f80a167",
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "source": "HN · Kimi",
    "org": [
-    "anthropic"
+    "moonshot"
    ],
    "topic": "ai",
-   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-   "published": "2026-12-23T16:07:21.000Z",
+   "tldr": "",
+   "published": "2026-12-23T06:27:34.000Z",
    "dupes": 1,
-   "score": 0.328,
+   "score": 0.325,
    "tier": 3
   },
   {
@@ -239,7 +224,7 @@
    "tldr": "OpenAI is opening an office in Toronto and hiring locally.  See how Canadian companies use AI to manage inventory and review financial documents.",
    "published": "2026-12-22T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.327,
+   "score": 0.323,
    "tier": 3
   },
   {
@@ -254,22 +239,7 @@
    "tldr": "Machine Intelligence",
    "published": "2026-12-22T15:57:40.000Z",
    "dupes": 1,
-   "score": 0.326,
-   "tier": 3
-  },
-  {
-   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
-   "title": "Claude is refusing to do a ton of math now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
-   "published": "2026-12-23T15:13:22.000Z",
-   "dupes": 1,
-   "score": 0.324,
+   "score": 0.317,
    "tier": 3
   },
   {
@@ -284,7 +254,67 @@
    "tldr": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "published": "2026-12-21T14:00:00.000Z",
    "dupes": 1,
-   "score": 0.319,
+   "score": 0.315,
+   "tier": 3
+  },
+  {
+   "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "published": "2026-12-21T06:00:00.000Z",
+   "dupes": 1,
+   "score": 0.311,
+   "tier": 3
+  },
+  {
+   "id": "f63c4d8b71c53fa676cfc20c2a6bca90324ef12b",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI used GPT-Ada to build two games in two weeks.  We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "published": "2026-12-21T05:44:00.000Z",
+   "dupes": 1,
+   "score": 0.311,
+   "tier": 3
+  },
+  {
+   "id": "1c9692f31592071891a4b9fffa570728da91e533",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "published": "2026-12-21T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.309,
+   "tier": 3
+  },
+  {
+   "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "published": "2026-12-21T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.309,
    "tier": 3
   },
   {
@@ -301,82 +331,37 @@
    "tldr": "",
    "published": "2026-12-22T22:12:15.000Z",
    "dupes": 2,
-   "score": 0.317,
+   "score": 0.306,
    "tier": 3
   },
   {
-   "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "published": "2026-12-21T06:00:00.000Z",
-   "dupes": 1,
-   "score": 0.314,
-   "tier": 3
-  },
-  {
-   "id": "f63c4d8b71c53fa676cfc20c2a6bca90324ef12b",
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI used GPT-Ada to build two games in two weeks.  We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "published": "2026-12-21T05:44:00.000Z",
-   "dupes": 1,
-   "score": 0.314,
-   "tier": 3
-  },
-  {
-   "id": "6ec7e19a83115e147beec16607100b2e6ebb6374",
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
    "source": "The Verge AI",
    "org": [
-    "meta"
+    "anthropic"
    ],
    "topic": "ai",
-   "tldr": "Last month, I got a strange email from Meta.  A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears…",
-   "published": "2026-12-23T12:30:00.000Z",
+   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+   "published": "2026-12-23T16:07:21.000Z",
    "dupes": 1,
-   "score": 0.312,
+   "score": 0.306,
    "tier": 3
   },
   {
-   "id": "1c9692f31592071891a4b9fffa570728da91e533",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "source": "OpenAI Blog",
+   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "The Verge AI",
    "org": [
-    "openai"
+    "anthropic"
    ],
    "topic": "ai",
-   "tldr": "3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "published": "2026-12-21T00:00:00.000Z",
+   "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
+   "published": "2026-12-23T15:13:22.000Z",
    "dupes": 1,
-   "score": 0.311,
-   "tier": 3
-  },
-  {
-   "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "published": "2026-12-21T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.311,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -488,6 +473,21 @@
    "tier": 3
   },
   {
+   "id": "6ec7e19a83115e147beec16607100b2e6ebb6374",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "source": "The Verge AI",
+   "org": [
+    "meta"
+   ],
+   "topic": "ai",
+   "tldr": "Last month, I got a strange email from Meta.  A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears…",
+   "published": "2026-12-23T12:30:00.000Z",
+   "dupes": 1,
+   "score": 0.292,
+   "tier": 3
+  },
+  {
    "id": "a1a890e0b687450fdaebf28d6b5efbdd3db5ff55",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -497,7 +497,7 @@
    "tldr": "",
    "published": "2026-12-21T18:12:39.000Z",
    "dupes": 1,
-   "score": 0.284,
+   "score": 0.281,
    "tier": 3
   },
   {
@@ -510,7 +510,7 @@
    "tldr": "",
    "published": "2026-12-21T17:08:49.000Z",
    "dupes": 1,
-   "score": 0.284,
+   "score": 0.28,
    "tier": 3
   },
   {
@@ -525,7 +525,7 @@
    "tldr": "Machine Intelligence",
    "published": "2026-12-18T22:05:00.000Z",
    "dupes": 1,
-   "score": 0.277,
+   "score": 0.276,
    "tier": 3
   },
   {
@@ -572,19 +572,6 @@
    "tier": 3
   },
   {
-   "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "source": "Hugging Face Blog",
-   "org": [],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T19:24:18.000Z",
-   "dupes": 1,
-   "score": 0.263,
-   "tier": 3
-  },
-  {
    "id": "2d45cb4228140f28e2781953db727422dcedc4d1",
    "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
    "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
@@ -611,22 +598,7 @@
    "tldr": "",
    "published": "2026-12-20T02:44:21.000Z",
    "dupes": 1,
-   "score": 0.25,
-   "tier": 3
-  },
-  {
-   "id": "c2ba6bfb72c2b889bf03d2c5e623b1b046552d6e",
-   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-   "url": "https://lukstei.com/dsh-plugins",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-17T22:30:17.000Z",
-   "dupes": 1,
-   "score": 0.198,
+   "score": 0.249,
    "tier": 3
   }
  ]
