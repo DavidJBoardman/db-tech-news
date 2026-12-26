@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:55:20.876Z",
+ "generated": "2026-12-26T15:27:05.677Z",
  "items": [
   {
    "id": "e6998bf9b3b96fe8f8be090030c0705cb72b3750",
@@ -13,38 +13,157 @@
    "tldr": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
    "published": "2026-12-25T15:21:32.000Z",
    "dupes": 2,
-   "score": 0.526,
+   "score": 0.419,
    "tier": 1
   },
   {
-   "id": "ed76c0b96ecda009dabbb0e4e23ea9c8370068f6",
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "source": "Hacker News",
+   "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI Blog",
    "org": [
-    "anthropic"
+    "openai"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-25T19:58:31.000Z",
+   "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.513,
+   "score": 0.393,
    "tier": 2
   },
   {
-   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
-   "source": "HN · DeepSeek",
+   "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI Blog",
    "org": [
-    "deepseek",
-    "anthropic"
+    "openai"
    ],
    "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-22T02:18:16.000Z",
+   "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.488,
+   "score": 0.393,
+   "tier": 2
+  },
+  {
+   "id": "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "published": "2026-12-22T19:00:00.000Z",
+   "dupes": 1,
+   "score": 0.392,
+   "tier": 2
+  },
+  {
+   "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI uses safety cases to decide when to start or pause a training run.  We explain how teams assess alignment, containment, and monitoring.",
+   "published": "2026-12-22T12:00:00.000Z",
+   "dupes": 1,
+   "score": 0.39,
+   "tier": 2
+  },
+  {
+   "id": "28d968d7b7b008c06ca7a23da717a787f52f92ef",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI is opening an office in Toronto and hiring locally.  See how Canadian companies use AI to manage inventory and review financial documents.",
+   "published": "2026-12-22T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.387,
+   "tier": 2
+  },
+  {
+   "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "published": "2026-12-21T14:00:00.000Z",
+   "dupes": 1,
+   "score": 0.385,
+   "tier": 2
+  },
+  {
+   "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "published": "2026-12-21T06:00:00.000Z",
+   "dupes": 1,
+   "score": 0.384,
+   "tier": 2
+  },
+  {
+   "id": "f63c4d8b71c53fa676cfc20c2a6bca90324ef12b",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI used GPT-Ada to build two games in two weeks.  We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "published": "2026-12-21T05:44:00.000Z",
+   "dupes": 1,
+   "score": 0.384,
+   "tier": 2
+  },
+  {
+   "id": "1c9692f31592071891a4b9fffa570728da91e533",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "published": "2026-12-21T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.383,
+   "tier": 2
+  },
+  {
+   "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "published": "2026-12-21T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.383,
    "tier": 2
   },
   {
@@ -60,68 +179,140 @@
    "tldr": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "published": "2026-12-24T15:00:00.000Z",
    "dupes": 1,
-   "score": 0.481,
+   "score": 0.383,
    "tier": 2
   },
   {
-   "id": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-   "source": "TechCrunch",
+   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+   "source": "HN · DeepSeek",
    "org": [
+    "deepseek",
     "anthropic"
    ],
    "topic": "ai",
-   "tldr": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
-   "published": "2026-12-23T18:51:10.000Z",
+   "tldr": "",
+   "published": "2026-12-22T02:18:16.000Z",
    "dupes": 1,
-   "score": 0.465,
+   "score": 0.382,
    "tier": 2
   },
   {
-   "id": "a2d0dad5990f2281544e9e8d64648a2046c761b4",
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "published": "2026-12-23T12:36:17.000Z",
+   "id": "e8edcacaff2a8902c3c4a63d01df6bb606e9d7bd",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
+   "published": "2026-12-26T14:31:40.000Z",
    "dupes": 1,
-   "score": 0.461,
-   "tier": 2
+   "score": 0.382,
+   "tier": 3
   },
   {
-   "id": "9148e31342dd00b5755c79b249663887f068102b",
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+   "id": "885238e4d9485952549d82bfc3572fd9fad2770b",
+   "title": "Lost our home in Georgia to eminent domain for a data center",
+   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
    "source": "Hacker News",
-   "org": [
-    "google"
-   ],
+   "org": [],
    "topic": "compute",
    "tldr": "",
-   "published": "2026-12-25T17:35:19.000Z",
+   "published": "2026-12-26T13:05:59.000Z",
    "dupes": 1,
-   "score": 0.456,
-   "tier": 2
+   "score": 0.361,
+   "tier": 3
   },
   {
-   "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
-   "title": "Bringing real-time security oversight to AI agents",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-   "source": "Google DeepMind",
+   "id": "512fb54ecdf22c93d44dd8069bd9463edd56c9f2",
+   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
+   "source": "Ars Technica",
    "org": [
-    "google"
+    "nasa",
+    "spacex"
    ],
-   "topic": "ai",
-   "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "published": "2026-12-22T14:02:46.000Z",
+   "topic": "space",
+   "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+   "published": "2026-12-23T15:34:47.000Z",
+   "dupes": 2,
+   "score": 0.361,
+   "tier": 3
+  },
+  {
+   "id": "7c991b5d2316956b3b527dde5d528b9e56a4b66b",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
+   "source": "BleepingComputer",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+   "published": "2026-12-24T10:50:25.000Z",
+   "dupes": 2,
+   "score": 0.359,
+   "tier": 3
+  },
+  {
+   "id": "ed7cb61d5d3f7f404ccbcf7b45eb3ffcfd217747",
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+   "source": "Ars Technica",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "published": "2026-12-22T23:14:44.000Z",
+   "dupes": 2,
+   "score": 0.354,
+   "tier": 3
+  },
+  {
+   "id": "b9394972bca77a483671d6d68f4ade35b7f7270e",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.  The incident,…",
+   "published": "2026-12-26T08:47:44.000Z",
    "dupes": 1,
-   "score": 0.45,
-   "tier": 2
+   "score": 0.348,
+   "tier": 3
+  },
+  {
+   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+   "source": "Ars Technica",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "published": "2026-12-23T21:00:50.000Z",
+   "dupes": 2,
+   "score": 0.347,
+   "tier": 3
+  },
+  {
+   "id": "8823f98bd34d121b327fa987ab62d2c9a5c167c1",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "source": "The Hacker News",
+   "org": [
+    "anthropic",
+    "openai"
+   ],
+   "topic": "security",
+   "tldr": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.  5.",
+   "published": "2026-12-22T12:01:04.000Z",
+   "dupes": 1,
+   "score": 0.342,
+   "tier": 3
   },
   {
    "id": "81ab2af2103da5703bfdb96c9b16cdb404c7c7cf",
@@ -138,219 +329,7 @@
     "oss"
    ],
    "dupes": 1,
-   "score": 0.449,
-   "tier": 2
-  },
-  {
-   "id": "bf066db5dfbc711ed4e6c03180f21aef3a7c321d",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
-   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "General Science",
-   "published": "2026-12-23T15:21:10.000Z",
-   "dupes": 1,
-   "score": 0.445,
-   "tier": 2
-  },
-  {
-   "id": "8823f98bd34d121b327fa987ab62d2c9a5c167c1",
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "source": "The Hacker News",
-   "org": [
-    "anthropic",
-    "openai"
-   ],
-   "topic": "security",
-   "tldr": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.  5.",
-   "published": "2026-12-22T12:01:04.000Z",
-   "dupes": 1,
-   "score": 0.435,
-   "tier": 2
-  },
-  {
-   "id": "42986ca7bf65b98559acd62218e5f5976323af26",
-   "title": "Embedding-free topic discovery in Google Shopping",
-   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Machine Intelligence",
-   "published": "2026-12-22T15:57:40.000Z",
-   "dupes": 1,
-   "score": 0.434,
-   "tier": 2
-  },
-  {
-   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-   "published": "2026-12-23T16:07:21.000Z",
-   "dupes": 1,
-   "score": 0.431,
-   "tier": 2
-  },
-  {
-   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
-   "title": "Claude is refusing to do a ton of math now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
-   "published": "2026-12-23T15:13:22.000Z",
-   "dupes": 1,
-   "score": 0.43,
-   "tier": 3
-  },
-  {
-   "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-   "published": "2026-12-23T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.424,
-   "tier": 3
-  },
-  {
-   "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "published": "2026-12-23T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.424,
-   "tier": 3
-  },
-  {
-   "id": "a9d71f549fb462356c4190672b0db8d1f567a46e",
-   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
-   "source": "Ars Technica · Gadgets",
-   "org": [
-    "google"
-   ],
-   "topic": "compute",
-   "tldr": "A clever workaround strips AI summaries while preserving useful search tools.",
-   "published": "2026-12-21T22:11:56.000Z",
-   "dupes": 1,
-   "score": 0.406,
-   "tier": 3
-  },
-  {
-   "id": "9adcd3568737c0bc07484aad6f16656a545cce4f",
-   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "source": "The Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
-   "published": "2026-12-21T18:33:29.000Z",
-   "dupes": 1,
-   "score": 0.397,
-   "tier": 3
-  },
-  {
-   "id": "9559a4de8ecef2636af3f38741be479f55d9514b",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "source": "The Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
-   "published": "2026-12-21T18:09:44.000Z",
-   "dupes": 1,
-   "score": 0.397,
-   "tier": 3
-  },
-  {
-   "id": "448dec40e642862236421d8337ed11c5778ff681",
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "source": "The Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.  The…",
-   "published": "2026-12-21T12:21:36.000Z",
-   "dupes": 1,
-   "score": 0.396,
-   "tier": 3
-  },
-  {
-   "id": "512fb54ecdf22c93d44dd8069bd9463edd56c9f2",
-   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
-   "source": "Ars Technica",
-   "org": [
-    "nasa",
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-   "published": "2026-12-23T15:34:47.000Z",
-   "dupes": 2,
-   "score": 0.383,
-   "tier": 3
-  },
-  {
-   "id": "7c991b5d2316956b3b527dde5d528b9e56a4b66b",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
-   "published": "2026-12-24T10:50:25.000Z",
-   "dupes": 2,
-   "score": 0.383,
-   "tier": 3
-  },
-  {
-   "id": "ed7cb61d5d3f7f404ccbcf7b45eb3ffcfd217747",
-   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
-   "source": "Ars Technica",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
-   "published": "2026-12-22T23:14:44.000Z",
-   "dupes": 2,
-   "score": 0.375,
+   "score": 0.34,
    "tier": 3
   },
   {
@@ -363,22 +342,7 @@
    "tldr": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.  According to…",
    "published": "2026-12-26T06:46:11.000Z",
    "dupes": 1,
-   "score": 0.368,
-   "tier": 3
-  },
-  {
-   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
-   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
-   "source": "Ars Technica",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-   "published": "2026-12-23T21:00:50.000Z",
-   "dupes": 2,
-   "score": 0.367,
+   "score": 0.339,
    "tier": 3
   },
   {
@@ -393,7 +357,7 @@
    "tldr": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
    "published": "2026-12-24T10:00:00.000Z",
    "dupes": 1,
-   "score": 0.351,
+   "score": 0.327,
    "tier": 3
   },
   {
@@ -408,7 +372,7 @@
    "tldr": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
    "published": "2026-12-23T17:00:09.000Z",
    "dupes": 1,
-   "score": 0.339,
+   "score": 0.317,
    "tier": 3
   },
   {
@@ -423,33 +387,20 @@
    "tldr": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
    "published": "2026-12-23T16:02:41.000Z",
    "dupes": 1,
-   "score": 0.338,
+   "score": 0.316,
    "tier": 3
   },
   {
-   "id": "c160a64b505c7ac1893ff3f7e1391574b0c01aed",
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "source": "The Hacker News",
+   "id": "a323d661875b201eaa25eed481b065b0eae597d0",
+   "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
+   "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+   "source": "GamesIndustry.biz",
    "org": [],
-   "topic": "security",
-   "tldr": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.",
-   "published": "2026-12-25T22:10:54.000Z",
+   "topic": "gaming",
+   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+   "published": "2026-12-26T11:55:00.000Z",
    "dupes": 1,
-   "score": 0.331,
-   "tier": 3
-  },
-  {
-   "id": "a167c4554fe62d4788fd0c24fe677f84020cb808",
-   "title": "Thin NbP wires outperform copper in computer chips",
-   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips",
-   "source": "Hacker News",
-   "org": [],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-26T00:39:14.000Z",
-   "dupes": 1,
-   "score": 0.33,
+   "score": 0.316,
    "tier": 3
   },
   {
@@ -464,7 +415,78 @@
    "tldr": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.  m.",
    "published": "2026-12-22T22:28:49.000Z",
    "dupes": 1,
-   "score": 0.33,
+   "score": 0.309,
+   "tier": 3
+  },
+  {
+   "id": "a9d71f549fb462356c4190672b0db8d1f567a46e",
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+   "source": "Ars Technica · Gadgets",
+   "org": [
+    "google"
+   ],
+   "topic": "compute",
+   "tldr": "A clever workaround strips AI summaries while preserving useful search tools.",
+   "published": "2026-12-21T22:11:56.000Z",
+   "dupes": 1,
+   "score": 0.308,
+   "tier": 3
+  },
+  {
+   "id": "a167c4554fe62d4788fd0c24fe677f84020cb808",
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips",
+   "source": "Hacker News",
+   "org": [],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-26T00:39:14.000Z",
+   "dupes": 1,
+   "score": 0.307,
+   "tier": 3
+  },
+  {
+   "id": "c160a64b505c7ac1893ff3f7e1391574b0c01aed",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.",
+   "published": "2026-12-25T22:10:54.000Z",
+   "dupes": 1,
+   "score": 0.307,
+   "tier": 3
+  },
+  {
+   "id": "9adcd3568737c0bc07484aad6f16656a545cce4f",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "security",
+   "tldr": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
+   "published": "2026-12-21T18:33:29.000Z",
+   "dupes": 1,
+   "score": 0.299,
+   "tier": 3
+  },
+  {
+   "id": "9559a4de8ecef2636af3f38741be479f55d9514b",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "source": "The Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "security",
+   "tldr": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
+   "published": "2026-12-21T18:09:44.000Z",
+   "dupes": 1,
+   "score": 0.299,
    "tier": 3
   },
   {
@@ -479,7 +501,22 @@
    "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "published": "2026-12-24T12:52:12.000Z",
    "dupes": 1,
-   "score": 0.319,
+   "score": 0.298,
+   "tier": 3
+  },
+  {
+   "id": "448dec40e642862236421d8337ed11c5778ff681",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "security",
+   "tldr": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.  The…",
+   "published": "2026-12-21T12:21:36.000Z",
+   "dupes": 1,
+   "score": 0.298,
    "tier": 3
   },
   {
@@ -492,7 +529,7 @@
    "tldr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "published": "2026-12-25T14:01:20.000Z",
    "dupes": 1,
-   "score": 0.317,
+   "score": 0.297,
    "tier": 3
   },
   {
@@ -505,33 +542,7 @@
    "tldr": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.",
    "published": "2026-12-25T18:28:52.000Z",
    "dupes": 1,
-   "score": 0.317,
-   "tier": 3
-  },
-  {
-   "id": "89c144aa7398d08ff8bfa2e53ecda0d845bcbab2",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "source": "The Hacker News",
-   "org": [],
-   "topic": "security",
-   "tldr": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.  It called the loss \"a small amount\" of corporate cash and said the bug has been…",
-   "published": "2026-12-25T17:19:21.000Z",
-   "dupes": 1,
-   "score": 0.312,
-   "tier": 3
-  },
-  {
-   "id": "e0673355fb327aedddd8c463fd7261b0ac5048aa",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "source": "The Hacker News",
-   "org": [],
-   "topic": "security",
-   "tldr": "4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.  The attack goes through the database management tool's PostgreSQL connection code.",
-   "published": "2026-12-25T15:53:47.000Z",
-   "dupes": 1,
-   "score": 0.307,
+   "score": 0.295,
    "tier": 3
   },
   {
@@ -546,7 +557,7 @@
    "tldr": "It turns out the holy grail of rocketry is not jeweled and golden.  It's silver and black.",
    "published": "2026-12-22T22:30:19.000Z",
    "dupes": 1,
-   "score": 0.304,
+   "score": 0.286,
    "tier": 3
   },
   {
@@ -559,7 +570,7 @@
    "tldr": "This holiday season, give the gift of repairability.",
    "published": "2026-12-25T11:00:28.000Z",
    "dupes": 1,
-   "score": 0.3,
+   "score": 0.281,
    "tier": 3
   },
   {
@@ -574,7 +585,20 @@
    "tldr": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
    "published": "2026-12-22T20:30:12.000Z",
    "dupes": 1,
-   "score": 0.295,
+   "score": 0.277,
+   "tier": 3
+  },
+  {
+   "id": "3153649e04b8359ca1edee06ad7ec224570a0b06",
+   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "The privilege escalation flaw dates back to December 2018.",
+   "published": "2026-12-22T20:30:45.000Z",
+   "dupes": 2,
+   "score": 0.249,
    "tier": 3
   },
   {
@@ -589,35 +613,7 @@
    "tldr": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "published": "2026-12-22T17:21:29.000Z",
    "dupes": 1,
-   "score": 0.256,
-   "tier": 3
-  },
-  {
-   "id": "3153649e04b8359ca1edee06ad7ec224570a0b06",
-   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "The privilege escalation flaw dates back to December 2018.",
-   "published": "2026-12-22T20:30:45.000Z",
-   "dupes": 2,
-   "score": 0.253,
-   "tier": 3
-  },
-  {
-   "id": "81b6e95d01a5524693b14cfc4a25b8b72ec8d83c",
-   "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-   "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-   "source": "GamesIndustry.biz",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "gaming",
-   "tldr": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first…",
-   "published": "2026-12-19T12:23:20.000Z",
-   "dupes": 1,
-   "score": 0.252,
+   "score": 0.239,
    "tier": 3
   },
   {
@@ -630,7 +626,7 @@
    "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
    "published": "2026-12-24T13:00:41.000Z",
    "dupes": 1,
-   "score": 0.247,
+   "score": 0.236,
    "tier": 3
   },
   {
@@ -643,7 +639,7 @@
    "tldr": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.  21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of…",
    "published": "2026-12-23T22:42:08.000Z",
    "dupes": 1,
-   "score": 0.236,
+   "score": 0.228,
    "tier": 3
   },
   {
@@ -656,7 +652,7 @@
    "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
    "published": "2026-12-23T17:22:03.000Z",
    "dupes": 1,
-   "score": 0.234,
+   "score": 0.227,
    "tier": 3
   },
   {
@@ -669,7 +665,7 @@
    "tldr": "NASA astronaut Anil Menon posted this image to X on Dec.  ” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every…",
    "published": "2026-12-23T15:53:02.000Z",
    "dupes": 1,
-   "score": 0.228,
+   "score": 0.221,
    "tier": 3
   },
   {
@@ -682,7 +678,7 @@
    "tldr": "Users can opt out of recommendations.",
    "published": "2026-12-23T17:20:38.000Z",
    "dupes": 1,
-   "score": 0.218,
+   "score": 0.211,
    "tier": 3
   },
   {
@@ -695,7 +691,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-24T13:17:00.000Z",
    "dupes": 1,
-   "score": 0.216,
+   "score": 0.207,
    "tier": 3
   },
   {
@@ -708,7 +704,7 @@
    "tldr": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
    "published": "2026-12-22T20:54:28.000Z",
    "dupes": 1,
-   "score": 0.199,
+   "score": 0.194,
    "tier": 3
   },
   {
@@ -721,7 +717,7 @@
    "tldr": "Companies are trying to make smart glasses less creepy.  But they're not the only devices recording everything around you.",
    "published": "2026-12-22T14:12:21.000Z",
    "dupes": 1,
-   "score": 0.194,
+   "score": 0.19,
    "tier": 3
   },
   {
@@ -734,20 +730,7 @@
    "tldr": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "published": "2026-12-21T15:54:41.000Z",
    "dupes": 1,
-   "score": 0.191,
-   "tier": 3
-  },
-  {
-   "id": "b8ec9983d48b400b2ea5fb58a7f6f648026004d9",
-   "title": "Happy holidays from GamesIndustry.biz",
-   "url": "https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "biz , as the team prepares to clock off for the rest of 2026.  It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent…",
-   "published": "2026-12-23T13:06:30.000Z",
-   "dupes": 1,
-   "score": 0.188,
+   "score": 0.189,
    "tier": 3
   },
   {
@@ -760,7 +743,20 @@
    "tldr": "Wait, were there games released this year that weren't GTA VI ?",
    "published": "2026-12-23T12:00:48.000Z",
    "dupes": 1,
-   "score": 0.187,
+   "score": 0.182,
+   "tier": 3
+  },
+  {
+   "id": "b8ec9983d48b400b2ea5fb58a7f6f648026004d9",
+   "title": "Happy holidays from GamesIndustry.biz",
+   "url": "https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "biz , as the team prepares to clock off for the rest of 2026.  It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent…",
+   "published": "2026-12-23T13:06:30.000Z",
+   "dupes": 1,
+   "score": 0.182,
    "tier": 3
   },
   {
@@ -773,7 +769,7 @@
    "tldr": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.",
    "published": "2026-12-22T11:00:00.000Z",
    "dupes": 1,
-   "score": 0.171,
+   "score": 0.168,
    "tier": 3
   }
  ]
