@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:28:45.594Z",
+ "generated": "2026-12-26T08:55:20.876Z",
  "items": [
   {
    "id": "e6998bf9b3b96fe8f8be090030c0705cb72b3750",
@@ -13,7 +13,7 @@
    "tldr": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
    "published": "2026-12-25T15:21:32.000Z",
    "dupes": 2,
-   "score": 0.578,
+   "score": 0.526,
    "tier": 1
   },
   {
@@ -28,7 +28,7 @@
    "tldr": "",
    "published": "2026-12-25T19:58:31.000Z",
    "dupes": 1,
-   "score": 0.56,
+   "score": 0.513,
    "tier": 2
   },
   {
@@ -44,7 +44,7 @@
    "tldr": "",
    "published": "2026-12-22T02:18:16.000Z",
    "dupes": 1,
-   "score": 0.532,
+   "score": 0.488,
    "tier": 2
   },
   {
@@ -60,7 +60,7 @@
    "tldr": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "published": "2026-12-24T15:00:00.000Z",
    "dupes": 1,
-   "score": 0.53,
+   "score": 0.481,
    "tier": 2
   },
   {
@@ -75,22 +75,7 @@
    "tldr": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
    "published": "2026-12-23T18:51:10.000Z",
    "dupes": 1,
-   "score": 0.511,
-   "tier": 2
-  },
-  {
-   "id": "9148e31342dd00b5755c79b249663887f068102b",
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-25T17:35:19.000Z",
-   "dupes": 1,
-   "score": 0.507,
+   "score": 0.465,
    "tier": 2
   },
   {
@@ -105,7 +90,37 @@
    "tldr": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "published": "2026-12-23T12:36:17.000Z",
    "dupes": 1,
-   "score": 0.507,
+   "score": 0.461,
+   "tier": 2
+  },
+  {
+   "id": "9148e31342dd00b5755c79b249663887f068102b",
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+   "source": "Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-25T17:35:19.000Z",
+   "dupes": 1,
+   "score": 0.456,
+   "tier": 2
+  },
+  {
+   "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+   "source": "Google DeepMind",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "published": "2026-12-22T14:02:46.000Z",
+   "dupes": 1,
+   "score": 0.45,
    "tier": 2
   },
   {
@@ -123,22 +138,7 @@
     "oss"
    ],
    "dupes": 1,
-   "score": 0.496,
-   "tier": 2
-  },
-  {
-   "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
-   "title": "Bringing real-time security oversight to AI agents",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-   "source": "Google DeepMind",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "published": "2026-12-22T14:02:46.000Z",
-   "dupes": 1,
-   "score": 0.491,
+   "score": 0.449,
    "tier": 2
   },
   {
@@ -153,7 +153,7 @@
    "tldr": "General Science",
    "published": "2026-12-23T15:21:10.000Z",
    "dupes": 1,
-   "score": 0.488,
+   "score": 0.445,
    "tier": 2
   },
   {
@@ -169,37 +169,7 @@
    "tldr": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.  5.",
    "published": "2026-12-22T12:01:04.000Z",
    "dupes": 1,
-   "score": 0.479,
-   "tier": 2
-  },
-  {
-   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-   "published": "2026-12-23T16:07:21.000Z",
-   "dupes": 1,
-   "score": 0.477,
-   "tier": 2
-  },
-  {
-   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
-   "title": "Claude is refusing to do a ton of math now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
-   "published": "2026-12-23T15:13:22.000Z",
-   "dupes": 1,
-   "score": 0.477,
+   "score": 0.435,
    "tier": 2
   },
   {
@@ -214,7 +184,37 @@
    "tldr": "Machine Intelligence",
    "published": "2026-12-22T15:57:40.000Z",
    "dupes": 1,
-   "score": 0.476,
+   "score": 0.434,
+   "tier": 2
+  },
+  {
+   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+   "published": "2026-12-23T16:07:21.000Z",
+   "dupes": 1,
+   "score": 0.431,
+   "tier": 2
+  },
+  {
+   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "6, two of the most intelligent and capable AI models it has ever made publicly available.  So capable, apparently, that the company felt compelled to throttle them.",
+   "published": "2026-12-23T15:13:22.000Z",
+   "dupes": 1,
+   "score": 0.43,
    "tier": 3
   },
   {
@@ -229,7 +229,7 @@
    "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.458,
+   "score": 0.424,
    "tier": 3
   },
   {
@@ -244,7 +244,7 @@
    "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.458,
+   "score": 0.424,
    "tier": 3
   },
   {
@@ -259,7 +259,7 @@
    "tldr": "A clever workaround strips AI summaries while preserving useful search tools.",
    "published": "2026-12-21T22:11:56.000Z",
    "dupes": 1,
-   "score": 0.446,
+   "score": 0.406,
    "tier": 3
   },
   {
@@ -274,7 +274,7 @@
    "tldr": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
    "published": "2026-12-21T18:33:29.000Z",
    "dupes": 1,
-   "score": 0.437,
+   "score": 0.397,
    "tier": 3
   },
   {
@@ -289,7 +289,7 @@
    "tldr": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
    "published": "2026-12-21T18:09:44.000Z",
    "dupes": 1,
-   "score": 0.437,
+   "score": 0.397,
    "tier": 3
   },
   {
@@ -304,22 +304,7 @@
    "tldr": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.  The…",
    "published": "2026-12-21T12:21:36.000Z",
    "dupes": 1,
-   "score": 0.436,
-   "tier": 3
-  },
-  {
-   "id": "a325a7c33da245ba81201847069f17c97daa544c",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "The Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.  The result shows that a server…",
-   "published": "2026-12-19T07:23:54.000Z",
-   "dupes": 1,
-   "score": 0.43,
+   "score": 0.396,
    "tier": 3
   },
   {
@@ -335,22 +320,7 @@
    "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
    "published": "2026-12-23T15:34:47.000Z",
    "dupes": 2,
-   "score": 0.425,
-   "tier": 3
-  },
-  {
-   "id": "ed7cb61d5d3f7f404ccbcf7b45eb3ffcfd217747",
-   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
-   "source": "Ars Technica",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
-   "published": "2026-12-22T23:14:44.000Z",
-   "dupes": 2,
-   "score": 0.417,
+   "score": 0.383,
    "tier": 3
   },
   {
@@ -365,22 +335,35 @@
    "tldr": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
    "published": "2026-12-24T10:50:25.000Z",
    "dupes": 2,
-   "score": 0.409,
+   "score": 0.383,
    "tier": 3
   },
   {
-   "id": "9b8d615d4f783b49c8baf2f907eb1c366575f4b9",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
-   "source": "NASA",
+   "id": "ed7cb61d5d3f7f404ccbcf7b45eb3ffcfd217747",
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+   "source": "Ars Technica",
    "org": [
     "nasa"
    ],
    "topic": "space",
-   "tldr": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "published": "2026-12-24T10:00:00.000Z",
+   "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "published": "2026-12-22T23:14:44.000Z",
+   "dupes": 2,
+   "score": 0.375,
+   "tier": 3
+  },
+  {
+   "id": "90da9cebf1c7fbfa2b897480fa1bf6e94c7992e8",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.  According to…",
+   "published": "2026-12-26T06:46:11.000Z",
    "dupes": 1,
-   "score": 0.395,
+   "score": 0.368,
    "tier": 3
   },
   {
@@ -395,7 +378,22 @@
    "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
    "published": "2026-12-23T21:00:50.000Z",
    "dupes": 2,
-   "score": 0.39,
+   "score": 0.367,
+   "tier": 3
+  },
+  {
+   "id": "9b8d615d4f783b49c8baf2f907eb1c366575f4b9",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+   "source": "NASA",
+   "org": [
+    "nasa"
+   ],
+   "topic": "space",
+   "tldr": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "published": "2026-12-24T10:00:00.000Z",
+   "dupes": 1,
+   "score": 0.351,
    "tier": 3
   },
   {
@@ -410,7 +408,7 @@
    "tldr": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
    "published": "2026-12-23T17:00:09.000Z",
    "dupes": 1,
-   "score": 0.381,
+   "score": 0.339,
    "tier": 3
   },
   {
@@ -425,7 +423,33 @@
    "tldr": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
    "published": "2026-12-23T16:02:41.000Z",
    "dupes": 1,
-   "score": 0.381,
+   "score": 0.338,
+   "tier": 3
+  },
+  {
+   "id": "c160a64b505c7ac1893ff3f7e1391574b0c01aed",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.",
+   "published": "2026-12-25T22:10:54.000Z",
+   "dupes": 1,
+   "score": 0.331,
+   "tier": 3
+  },
+  {
+   "id": "a167c4554fe62d4788fd0c24fe677f84020cb808",
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips",
+   "source": "Hacker News",
+   "org": [],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-26T00:39:14.000Z",
+   "dupes": 1,
+   "score": 0.33,
    "tier": 3
   },
   {
@@ -440,48 +464,7 @@
    "tldr": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.  m.",
    "published": "2026-12-22T22:28:49.000Z",
    "dupes": 1,
-   "score": 0.372,
-   "tier": 3
-  },
-  {
-   "id": "34c71e61374c170bb0123396314536235ad47283",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Editor’s note: This advisory was updated on Dec.  S.",
-   "published": "2026-12-22T21:57:06.000Z",
-   "dupes": 1,
-   "score": 0.371,
-   "tier": 3
-  },
-  {
-   "id": "c160a64b505c7ac1893ff3f7e1391574b0c01aed",
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "source": "The Hacker News",
-   "org": [],
-   "topic": "security",
-   "tldr": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.",
-   "published": "2026-12-25T22:10:54.000Z",
-   "dupes": 1,
-   "score": 0.358,
-   "tier": 3
-  },
-  {
-   "id": "a167c4554fe62d4788fd0c24fe677f84020cb808",
-   "title": "Thin NbP wires outperform copper in computer chips – ASM International",
-   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips",
-   "source": "Hacker News",
-   "org": [],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-26T00:39:14.000Z",
-   "dupes": 1,
-   "score": 0.354,
+   "score": 0.33,
    "tier": 3
   },
   {
@@ -496,20 +479,7 @@
    "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "published": "2026-12-24T12:52:12.000Z",
    "dupes": 1,
-   "score": 0.344,
-   "tier": 3
-  },
-  {
-   "id": "e24ba72ff7ed0afa1aca7aa03834ae886905eb63",
-   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-   "source": "The Hacker News",
-   "org": [],
-   "topic": "security",
-   "tldr": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.",
-   "published": "2026-12-25T18:28:52.000Z",
-   "dupes": 1,
-   "score": 0.342,
+   "score": 0.319,
    "tier": 3
   },
   {
@@ -522,7 +492,20 @@
    "tldr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "published": "2026-12-25T14:01:20.000Z",
    "dupes": 1,
-   "score": 0.34,
+   "score": 0.317,
+   "tier": 3
+  },
+  {
+   "id": "e24ba72ff7ed0afa1aca7aa03834ae886905eb63",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.",
+   "published": "2026-12-25T18:28:52.000Z",
+   "dupes": 1,
+   "score": 0.317,
    "tier": 3
   },
   {
@@ -535,7 +518,7 @@
    "tldr": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.  It called the loss \"a small amount\" of corporate cash and said the bug has been…",
    "published": "2026-12-25T17:19:21.000Z",
    "dupes": 1,
-   "score": 0.337,
+   "score": 0.312,
    "tier": 3
   },
   {
@@ -548,7 +531,7 @@
    "tldr": "4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.  The attack goes through the database management tool's PostgreSQL connection code.",
    "published": "2026-12-25T15:53:47.000Z",
    "dupes": 1,
-   "score": 0.331,
+   "score": 0.307,
    "tier": 3
   },
   {
@@ -563,7 +546,7 @@
    "tldr": "It turns out the holy grail of rocketry is not jeweled and golden.  It's silver and black.",
    "published": "2026-12-22T22:30:19.000Z",
    "dupes": 1,
-   "score": 0.325,
+   "score": 0.304,
    "tier": 3
   },
   {
@@ -576,7 +559,7 @@
    "tldr": "This holiday season, give the gift of repairability.",
    "published": "2026-12-25T11:00:28.000Z",
    "dupes": 1,
-   "score": 0.321,
+   "score": 0.3,
    "tier": 3
   },
   {
@@ -591,7 +574,7 @@
    "tldr": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
    "published": "2026-12-22T20:30:12.000Z",
    "dupes": 1,
-   "score": 0.316,
+   "score": 0.295,
    "tier": 3
   },
   {
@@ -606,7 +589,20 @@
    "tldr": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "published": "2026-12-22T17:21:29.000Z",
    "dupes": 1,
-   "score": 0.274,
+   "score": 0.256,
+   "tier": 3
+  },
+  {
+   "id": "3153649e04b8359ca1edee06ad7ec224570a0b06",
+   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "The privilege escalation flaw dates back to December 2018.",
+   "published": "2026-12-22T20:30:45.000Z",
+   "dupes": 2,
+   "score": 0.253,
    "tier": 3
   },
   {
@@ -621,7 +617,7 @@
    "tldr": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first…",
    "published": "2026-12-19T12:23:20.000Z",
    "dupes": 1,
-   "score": 0.269,
+   "score": 0.252,
    "tier": 3
   },
   {
@@ -634,20 +630,7 @@
    "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
    "published": "2026-12-24T13:00:41.000Z",
    "dupes": 1,
-   "score": 0.26,
-   "tier": 3
-  },
-  {
-   "id": "3153649e04b8359ca1edee06ad7ec224570a0b06",
-   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "The privilege escalation flaw dates back to December 2018.",
-   "published": "2026-12-22T20:30:45.000Z",
-   "dupes": 2,
-   "score": 0.258,
+   "score": 0.247,
    "tier": 3
   },
   {
@@ -660,7 +643,7 @@
    "tldr": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.  21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of…",
    "published": "2026-12-23T22:42:08.000Z",
    "dupes": 1,
-   "score": 0.245,
+   "score": 0.236,
    "tier": 3
   },
   {
@@ -673,7 +656,20 @@
    "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
    "published": "2026-12-23T17:22:03.000Z",
    "dupes": 1,
-   "score": 0.242,
+   "score": 0.234,
+   "tier": 3
+  },
+  {
+   "id": "b5e8c573e909f1417b82b42aba66b3d6332b6b4f",
+   "title": "Christmas in Low Earth Orbit",
+   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "NASA astronaut Anil Menon posted this image to X on Dec.  ” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every…",
+   "published": "2026-12-23T15:53:02.000Z",
+   "dupes": 1,
+   "score": 0.228,
    "tier": 3
   },
   {
@@ -686,7 +682,7 @@
    "tldr": "Users can opt out of recommendations.",
    "published": "2026-12-23T17:20:38.000Z",
    "dupes": 1,
-   "score": 0.226,
+   "score": 0.218,
    "tier": 3
   },
   {
@@ -699,7 +695,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-24T13:17:00.000Z",
    "dupes": 1,
-   "score": 0.226,
+   "score": 0.216,
    "tier": 3
   },
   {
@@ -712,7 +708,7 @@
    "tldr": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
    "published": "2026-12-22T20:54:28.000Z",
    "dupes": 1,
-   "score": 0.204,
+   "score": 0.199,
    "tier": 3
   },
   {
@@ -725,7 +721,7 @@
    "tldr": "Companies are trying to make smart glasses less creepy.  But they're not the only devices recording everything around you.",
    "published": "2026-12-22T14:12:21.000Z",
    "dupes": 1,
-   "score": 0.198,
+   "score": 0.194,
    "tier": 3
   },
   {
@@ -738,7 +734,7 @@
    "tldr": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "published": "2026-12-21T15:54:41.000Z",
    "dupes": 1,
-   "score": 0.194,
+   "score": 0.191,
    "tier": 3
   },
   {
@@ -751,7 +747,7 @@
    "tldr": "biz , as the team prepares to clock off for the rest of 2026.  It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent…",
    "published": "2026-12-23T13:06:30.000Z",
    "dupes": 1,
-   "score": 0.194,
+   "score": 0.188,
    "tier": 3
   },
   {
@@ -764,7 +760,7 @@
    "tldr": "Wait, were there games released this year that weren't GTA VI ?",
    "published": "2026-12-23T12:00:48.000Z",
    "dupes": 1,
-   "score": 0.193,
+   "score": 0.187,
    "tier": 3
   },
   {
@@ -777,7 +773,7 @@
    "tldr": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.",
    "published": "2026-12-22T11:00:00.000Z",
    "dupes": 1,
-   "score": 0.174,
+   "score": 0.171,
    "tier": 3
   }
  ]
