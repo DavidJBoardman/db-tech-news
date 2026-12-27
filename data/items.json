@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:45:26.727Z",
+ "generated": "2026-12-27T21:13:14.376Z",
  "items": [
   {
    "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
@@ -13,8 +13,23 @@
    "tldr": "",
    "published": "2026-12-27T14:50:31.000Z",
    "dupes": 2,
-   "score": 0.552,
+   "score": 0.631,
    "tier": 1
+  },
+  {
+   "id": "ee7dbe58634772cf6e0ee03156928675e77843f2",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "source": "TechCrunch",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "published": "2026-12-27T19:32:22.000Z",
+   "dupes": 1,
+   "score": 0.545,
+   "tier": 2
   },
   {
    "id": "e6998bf9b3b96fe8f8be090030c0705cb72b3750",
@@ -28,7 +43,7 @@
    "tldr": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
    "published": "2026-12-25T15:21:32.000Z",
    "dupes": 2,
-   "score": 0.434,
+   "score": 0.516,
    "tier": 2
   },
   {
@@ -43,33 +58,7 @@
    "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "published": "2026-12-22T14:02:46.000Z",
    "dupes": 1,
-   "score": 0.39,
-   "tier": 2
-  },
-  {
-   "id": "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
-   "published": "2026-12-27T16:40:59.000Z",
-   "dupes": 1,
-   "score": 0.387,
-   "tier": 2
-  },
-  {
-   "id": "6f46d6998f04db5579006ed70180f118e07e5d25",
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
-   "published": "2026-12-27T15:37:46.000Z",
-   "dupes": 1,
-   "score": 0.381,
+   "score": 0.474,
    "tier": 2
   },
   {
@@ -84,7 +73,7 @@
    "tldr": "General Science",
    "published": "2026-12-23T15:21:10.000Z",
    "dupes": 1,
-   "score": 0.379,
+   "score": 0.463,
    "tier": 2
   },
   {
@@ -99,22 +88,7 @@
    "tldr": "Machine Intelligence",
    "published": "2026-12-22T15:57:40.000Z",
    "dupes": 1,
-   "score": 0.374,
-   "tier": 2
-  },
-  {
-   "id": "2439b5d51133b30269eae5c30861d429c25c1b82",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "source": "Hacker News",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-27T13:29:24.000Z",
-   "dupes": 1,
-   "score": 0.354,
+   "score": 0.459,
    "tier": 2
   },
   {
@@ -129,7 +103,7 @@
    "tldr": "A clever workaround strips AI summaries while preserving useful search tools.",
    "published": "2026-12-21T22:11:56.000Z",
    "dupes": 1,
-   "score": 0.348,
+   "score": 0.432,
    "tier": 2
   },
   {
@@ -144,7 +118,7 @@
    "tldr": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
    "published": "2026-12-21T18:33:29.000Z",
    "dupes": 1,
-   "score": 0.339,
+   "score": 0.424,
    "tier": 2
   },
   {
@@ -159,7 +133,7 @@
    "tldr": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
    "published": "2026-12-21T18:09:44.000Z",
    "dupes": 1,
-   "score": 0.339,
+   "score": 0.424,
    "tier": 2
   },
   {
@@ -174,8 +148,62 @@
    "tldr": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.  The…",
    "published": "2026-12-21T12:21:36.000Z",
    "dupes": 1,
-   "score": 0.339,
+   "score": 0.424,
    "tier": 2
+  },
+  {
+   "id": "fd570beb6c838ea239653577fbe618f0ac1d6a14",
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+   "source": "TechCrunch",
+   "org": [],
+   "topic": "security",
+   "tldr": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+   "published": "2026-12-27T17:18:49.000Z",
+   "dupes": 1,
+   "score": 0.376,
+   "tier": 2
+  },
+  {
+   "id": "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+   "published": "2026-12-27T16:40:59.000Z",
+   "dupes": 1,
+   "score": 0.365,
+   "tier": 2
+  },
+  {
+   "id": "6f46d6998f04db5579006ed70180f118e07e5d25",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
+   "published": "2026-12-27T15:37:46.000Z",
+   "dupes": 1,
+   "score": 0.36,
+   "tier": 2
+  },
+  {
+   "id": "2439b5d51133b30269eae5c30861d429c25c1b82",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "Hacker News",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-27T13:29:24.000Z",
+   "dupes": 1,
+   "score": 0.346,
+   "tier": 3
   },
   {
    "id": "e71396dcaac6210ba440a0956acd123eade577e7",
@@ -187,22 +215,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-27T16:12:00.000Z",
    "dupes": 1,
-   "score": 0.328,
-   "tier": 2
-  },
-  {
-   "id": "acd902f271f8f23329fdaaedf297fcb25118f1cd",
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "source": "Hacker News",
-   "org": [
-    "intel"
-   ],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-27T04:46:00.000Z",
-   "dupes": 1,
-   "score": 0.316,
+   "score": 0.311,
    "tier": 3
   },
   {
@@ -215,7 +228,7 @@
    "tldr": "3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "published": "2026-12-26T21:30:32.000Z",
    "dupes": 1,
-   "score": 0.316,
+   "score": 0.302,
    "tier": 3
   },
   {
@@ -230,7 +243,7 @@
    "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.311,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -245,7 +258,7 @@
    "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.311,
+   "score": 0.301,
    "tier": 3
   },
   {
@@ -260,7 +273,7 @@
    "tldr": "3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "published": "2026-12-22T19:00:00.000Z",
    "dupes": 1,
-   "score": 0.31,
+   "score": 0.3,
    "tier": 3
   },
   {
@@ -275,23 +288,7 @@
    "tldr": "OpenAI uses safety cases to decide when to start or pause a training run.  We explain how teams assess alignment, containment, and monitoring.",
    "published": "2026-12-22T12:00:00.000Z",
    "dupes": 1,
-   "score": 0.309,
-   "tier": 3
-  },
-  {
-   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek",
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-22T02:18:16.000Z",
-   "dupes": 1,
-   "score": 0.308,
+   "score": 0.299,
    "tier": 3
   },
   {
@@ -306,7 +303,7 @@
    "tldr": "OpenAI is opening an office in Toronto and hiring locally.  See how Canadian companies use AI to manage inventory and review financial documents.",
    "published": "2026-12-22T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.307,
+   "score": 0.297,
    "tier": 3
   },
   {
@@ -321,7 +318,7 @@
    "tldr": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "published": "2026-12-21T14:00:00.000Z",
    "dupes": 1,
-   "score": 0.306,
+   "score": 0.297,
    "tier": 3
   },
   {
@@ -336,7 +333,7 @@
    "tldr": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
    "published": "2026-12-24T10:50:25.000Z",
    "dupes": 2,
-   "score": 0.298,
+   "score": 0.291,
    "tier": 3
   },
   {
@@ -352,20 +349,7 @@
    "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
    "published": "2026-12-23T15:34:47.000Z",
    "dupes": 2,
-   "score": 0.294,
-   "tier": 3
-  },
-  {
-   "id": "e298ed032d4d57487e1dfba2fcbbd14b94110ec9",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-   "published": "2026-12-26T16:49:38.000Z",
-   "dupes": 1,
-   "score": 0.294,
+   "score": 0.287,
    "tier": 3
   },
   {
@@ -380,20 +364,7 @@
    "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
    "published": "2026-12-22T23:14:44.000Z",
    "dupes": 2,
-   "score": 0.29,
-   "tier": 3
-  },
-  {
-   "id": "12b161a32d72862d0d95fef18008d9b587f213cb",
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…",
-   "published": "2026-12-26T15:32:34.000Z",
-   "dupes": 1,
-   "score": 0.29,
+   "score": 0.284,
    "tier": 3
   },
   {
@@ -408,7 +379,33 @@
    "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
    "published": "2026-12-23T21:00:50.000Z",
    "dupes": 2,
-   "score": 0.287,
+   "score": 0.281,
+   "tier": 3
+  },
+  {
+   "id": "e298ed032d4d57487e1dfba2fcbbd14b94110ec9",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+   "published": "2026-12-26T16:49:38.000Z",
+   "dupes": 1,
+   "score": 0.281,
+   "tier": 3
+  },
+  {
+   "id": "12b161a32d72862d0d95fef18008d9b587f213cb",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…",
+   "published": "2026-12-26T15:32:34.000Z",
+   "dupes": 1,
+   "score": 0.278,
    "tier": 3
   },
   {
@@ -421,36 +418,20 @@
    "tldr": "4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
    "published": "2026-12-26T14:31:40.000Z",
    "dupes": 1,
-   "score": 0.287,
+   "score": 0.275,
    "tier": 3
   },
   {
-   "id": "b9394972bca77a483671d6d68f4ade35b7f7270e",
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "source": "The Hacker News",
+   "id": "0203818af4f5d262cb4343a1f6f3a2a3ceffb1b5",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
+   "source": "BleepingComputer",
    "org": [],
    "topic": "security",
-   "tldr": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.  The incident,…",
-   "published": "2026-12-26T08:47:44.000Z",
-   "dupes": 1,
-   "score": 0.264,
-   "tier": 3
-  },
-  {
-   "id": "8823f98bd34d121b327fa987ab62d2c9a5c167c1",
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "source": "The Hacker News",
-   "org": [
-    "anthropic",
-    "openai"
-   ],
-   "topic": "security",
-   "tldr": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.  5.",
-   "published": "2026-12-22T12:01:04.000Z",
-   "dupes": 1,
-   "score": 0.261,
+   "tldr": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+   "published": "2026-12-24T09:49:51.000Z",
+   "dupes": 2,
+   "score": 0.254,
    "tier": 3
   },
   {
@@ -465,7 +446,7 @@
    "tldr": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
    "published": "2026-12-24T10:00:00.000Z",
    "dupes": 1,
-   "score": 0.255,
+   "score": 0.248,
    "tier": 3
   },
   {
@@ -480,7 +461,7 @@
    "tldr": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
    "published": "2026-12-23T17:00:09.000Z",
    "dupes": 1,
-   "score": 0.25,
+   "score": 0.243,
    "tier": 3
   },
   {
@@ -495,7 +476,7 @@
    "tldr": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
    "published": "2026-12-23T16:02:41.000Z",
    "dupes": 1,
-   "score": 0.249,
+   "score": 0.243,
    "tier": 3
   },
   {
@@ -508,20 +489,7 @@
    "tldr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "published": "2026-12-25T14:01:20.000Z",
    "dupes": 1,
-   "score": 0.243,
-   "tier": 3
-  },
-  {
-   "id": "a323d661875b201eaa25eed481b065b0eae597d0",
-   "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
-   "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
-   "published": "2026-12-26T11:55:00.000Z",
-   "dupes": 1,
-   "score": 0.243,
+   "score": 0.236,
    "tier": 3
   },
   {
@@ -534,7 +502,20 @@
    "tldr": "The privilege escalation flaw dates back to December 2018.",
    "published": "2026-12-22T20:30:45.000Z",
    "dupes": 2,
-   "score": 0.237,
+   "score": 0.236,
+   "tier": 3
+  },
+  {
+   "id": "a323d661875b201eaa25eed481b065b0eae597d0",
+   "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
+   "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+   "published": "2026-12-26T11:55:00.000Z",
+   "dupes": 1,
+   "score": 0.234,
    "tier": 3
   },
   {
@@ -549,20 +530,7 @@
    "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "published": "2026-12-24T12:52:12.000Z",
    "dupes": 1,
-   "score": 0.233,
-   "tier": 3
-  },
-  {
-   "id": "ddbaaa2beeb14136ef1874777725b9ef37220d10",
-   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "This holiday season, give the gift of repairability.",
-   "published": "2026-12-25T11:00:28.000Z",
-   "dupes": 1,
-   "score": 0.231,
+   "score": 0.226,
    "tier": 3
   },
   {
@@ -577,20 +545,20 @@
    "tldr": "It turns out the holy grail of rocketry is not jeweled and golden.  It's silver and black.",
    "published": "2026-12-22T22:30:19.000Z",
    "dupes": 1,
-   "score": 0.229,
+   "score": 0.224,
    "tier": 3
   },
   {
-   "id": "dcf77845e1f45147a59e4670b9460681c3e49788",
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
-   "source": "NASA",
+   "id": "ddbaaa2beeb14136ef1874777725b9ef37220d10",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+   "source": "Ars Technica · Gadgets",
    "org": [],
-   "topic": "space",
-   "tldr": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.  21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of…",
-   "published": "2026-12-23T22:42:08.000Z",
+   "topic": "compute",
+   "tldr": "This holiday season, give the gift of repairability.",
+   "published": "2026-12-25T11:00:28.000Z",
    "dupes": 1,
-   "score": 0.208,
+   "score": 0.224,
    "tier": 3
   },
   {
@@ -603,18 +571,18 @@
    "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
    "published": "2026-12-23T17:22:03.000Z",
    "dupes": 1,
-   "score": 0.207,
+   "score": 0.205,
    "tier": 3
   },
   {
-   "id": "e535d6cdaae93bafbb42c229cd2862b855c6885c",
-   "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-   "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
-   "source": "Ars Technica · Gadgets",
+   "id": "dcf77845e1f45147a59e4670b9460681c3e49788",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+   "source": "NASA",
    "org": [],
-   "topic": "compute",
-   "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-   "published": "2026-12-24T13:00:41.000Z",
+   "topic": "space",
+   "tldr": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.  21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of…",
+   "published": "2026-12-23T22:42:08.000Z",
    "dupes": 1,
    "score": 0.205,
    "tier": 3
@@ -629,7 +597,20 @@
    "tldr": "NASA astronaut Anil Menon posted this image to X on Dec.  ” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every…",
    "published": "2026-12-23T15:53:02.000Z",
    "dupes": 1,
-   "score": 0.204,
+   "score": 0.202,
+   "tier": 3
+  },
+  {
+   "id": "e535d6cdaae93bafbb42c229cd2862b855c6885c",
+   "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+   "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+   "published": "2026-12-24T13:00:41.000Z",
+   "dupes": 1,
+   "score": 0.201,
    "tier": 3
   },
   {
@@ -644,7 +625,7 @@
    "tldr": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "published": "2026-12-22T17:21:29.000Z",
    "dupes": 1,
-   "score": 0.196,
+   "score": 0.191,
    "tier": 3
   },
   {
@@ -657,7 +638,7 @@
    "tldr": "Users can opt out of recommendations.",
    "published": "2026-12-23T17:20:38.000Z",
    "dupes": 1,
-   "score": 0.191,
+   "score": 0.189,
    "tier": 3
   },
   {
@@ -670,7 +651,7 @@
    "tldr": "4 million) factory that opened in October.  The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews .",
    "published": "2026-12-22T17:24:28.000Z",
    "dupes": 1,
-   "score": 0.187,
+   "score": 0.186,
    "tier": 3
   },
   {
@@ -683,7 +664,7 @@
    "tldr": "Sparkwing is going to geostationary orbit.  The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial…",
    "published": "2026-12-22T15:00:00.000Z",
    "dupes": 1,
-   "score": 0.186,
+   "score": 0.185,
    "tier": 3
   },
   {
@@ -696,7 +677,7 @@
    "tldr": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "published": "2026-12-21T15:54:41.000Z",
    "dupes": 1,
-   "score": 0.183,
+   "score": 0.182,
    "tier": 3
   },
   {
@@ -709,20 +690,7 @@
    "tldr": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
    "published": "2026-12-22T20:54:28.000Z",
    "dupes": 1,
-   "score": 0.182,
-   "tier": 3
-  },
-  {
-   "id": "cc41ab5828287d74e92af0102ca08cb3a1ab88b9",
-   "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
-   "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
-   "published": "2026-12-24T13:17:00.000Z",
-   "dupes": 1,
-   "score": 0.182,
+   "score": 0.181,
    "tier": 3
   },
   {
@@ -735,7 +703,20 @@
    "tldr": "Companies are trying to make smart glasses less creepy.  But they're not the only devices recording everything around you.",
    "published": "2026-12-22T14:12:21.000Z",
    "dupes": 1,
-   "score": 0.18,
+   "score": 0.179,
+   "tier": 3
+  },
+  {
+   "id": "cc41ab5828287d74e92af0102ca08cb3a1ab88b9",
+   "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
+   "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+   "published": "2026-12-24T13:17:00.000Z",
+   "dupes": 1,
+   "score": 0.179,
    "tier": 3
   },
   {
@@ -748,7 +729,7 @@
    "tldr": "Wait, were there games released this year that weren't GTA VI ?",
    "published": "2026-12-23T12:00:48.000Z",
    "dupes": 1,
-   "score": 0.168,
+   "score": 0.166,
    "tier": 3
   },
   {
@@ -761,7 +742,7 @@
    "tldr": "biz , as the team prepares to clock off for the rest of 2026.  It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent…",
    "published": "2026-12-23T13:06:30.000Z",
    "dupes": 1,
-   "score": 0.168,
+   "score": 0.166,
    "tier": 3
   }
  ]
