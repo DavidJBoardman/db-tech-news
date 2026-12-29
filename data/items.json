@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-29T02:42:54.064Z",
+ "generated": "2026-12-29T10:18:27.919Z",
  "items": [
-  {
-   "id": "b5ded3646b579c03afa6cfabd66cec003506aa81",
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-28T12:36:17.000Z",
-   "dupes": 1,
-   "score": 0.702,
-   "tier": 1
-  },
   {
    "id": "6d30b833ec75d5da54277eb75d80ca0b89f917da",
    "title": "Check if Claude Desktop's hidden device check ran on your computer",
@@ -28,8 +13,8 @@
    "tldr": "",
    "published": "2026-12-28T20:36:56.000Z",
    "dupes": 1,
-   "score": 0.685,
-   "tier": 2
+   "score": 0.622,
+   "tier": 1
   },
   {
    "id": "02098b1a61cb41f2b29553c0581190e7f8fdeb95",
@@ -43,22 +28,7 @@
    "tldr": "",
    "published": "2026-12-29T01:18:53.000Z",
    "dupes": 1,
-   "score": 0.68,
-   "tier": 2
-  },
-  {
-   "id": "0ee1ce9f9388b87db46ea1a6c0f27bb314620d7b",
-   "title": "Fraude – Anthropic Wall of Shame",
-   "url": "https://edison-land.github.io/fraude?lang=en",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-28T20:39:57.000Z",
-   "dupes": 1,
-   "score": 0.672,
+   "score": 0.605,
    "tier": 2
   },
   {
@@ -73,7 +43,7 @@
    "tldr": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
    "published": "2026-12-28T15:23:54.000Z",
    "dupes": 1,
-   "score": 0.656,
+   "score": 0.556,
    "tier": 2
   },
   {
@@ -90,37 +60,7 @@
    "tldr": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves…",
    "published": "2026-12-28T15:47:05.000Z",
    "dupes": 1,
-   "score": 0.65,
-   "tier": 2
-  },
-  {
-   "id": "72532303c9b90b17216208ab14d514c72d0378a3",
-   "title": "Microsoft to disable Exchange Online basic auth by default in January",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
-   "published": "2026-12-28T14:39:18.000Z",
-   "dupes": 1,
-   "score": 0.534,
-   "tier": 2
-  },
-  {
-   "id": "bc9a940b67d718fbb04f50888d9c2aadeb8272a5",
-   "title": "Microsoft Teams now lets admins block custom file extensions",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
-   "published": "2026-12-28T13:28:56.000Z",
-   "dupes": 1,
-   "score": 0.532,
+   "score": 0.549,
    "tier": 2
   },
   {
@@ -135,7 +75,7 @@
    "tldr": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "published": "2026-12-23T12:36:17.000Z",
    "dupes": 1,
-   "score": 0.505,
+   "score": 0.495,
    "tier": 2
   },
   {
@@ -153,23 +93,22 @@
     "oss"
    ],
    "dupes": 1,
-   "score": 0.491,
+   "score": 0.48,
    "tier": 2
   },
   {
-   "id": "8823f98bd34d121b327fa987ab62d2c9a5c167c1",
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "source": "The Hacker News",
+   "id": "72532303c9b90b17216208ab14d514c72d0378a3",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
+   "source": "BleepingComputer",
    "org": [
-    "anthropic",
-    "openai"
+    "microsoft"
    ],
    "topic": "security",
-   "tldr": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.  5.",
-   "published": "2026-12-22T12:01:04.000Z",
+   "tldr": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
+   "published": "2026-12-28T14:39:18.000Z",
    "dupes": 1,
-   "score": 0.485,
+   "score": 0.473,
    "tier": 2
   },
   {
@@ -184,7 +123,22 @@
    "tldr": "",
    "published": "2026-12-28T19:51:59.000Z",
    "dupes": 2,
-   "score": 0.477,
+   "score": 0.471,
+   "tier": 2
+  },
+  {
+   "id": "bc9a940b67d718fbb04f50888d9c2aadeb8272a5",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
+   "source": "BleepingComputer",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
+   "published": "2026-12-28T13:28:56.000Z",
+   "dupes": 1,
+   "score": 0.471,
    "tier": 2
   },
   {
@@ -199,7 +153,20 @@
    "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
    "published": "2026-12-23T16:07:21.000Z",
    "dupes": 1,
-   "score": 0.474,
+   "score": 0.464,
+   "tier": 2
+  },
+  {
+   "id": "4b54d97be563f718d99626383219dff32adc9194",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
+   "published": "2026-12-29T08:14:58.000Z",
+   "dupes": 2,
+   "score": 0.432,
    "tier": 2
   },
   {
@@ -214,7 +181,37 @@
    "tldr": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
    "published": "2026-12-28T20:33:01.000Z",
    "dupes": 1,
-   "score": 0.473,
+   "score": 0.422,
+   "tier": 2
+  },
+  {
+   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "source": "Google DeepMind",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-27T14:50:31.000Z",
+   "dupes": 1,
+   "score": 0.42,
+   "tier": 2
+  },
+  {
+   "id": "f45ee87f7c531f4989afff623164da79c0d2dfb5",
+   "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+   "url": "https://github.com/JacksonDam/32Silicon",
+   "source": "Hacker News",
+   "org": [
+    "apple"
+   ],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-29T05:21:30.000Z",
+   "dupes": 1,
+   "score": 0.417,
    "tier": 3
   },
   {
@@ -229,22 +226,22 @@
    "tldr": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
    "published": "2026-12-29T01:44:59.000Z",
    "dupes": 1,
-   "score": 0.465,
+   "score": 0.411,
    "tier": 3
   },
   {
-   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-   "source": "Google DeepMind",
+   "id": "7eaa7eb58abd465f81d24d6c1867f919c50f72eb",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
    "org": [
-    "google"
+    "apple"
    ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-27T14:50:31.000Z",
+   "topic": "security",
+   "tldr": "Cover up the first half of a few stories this week and try to guess how the attackers got in.  Someone's been digging through the board's emails for bank details.",
+   "published": "2026-12-28T17:00:39.000Z",
    "dupes": 1,
-   "score": 0.464,
+   "score": 0.406,
    "tier": 3
   },
   {
@@ -259,22 +256,7 @@
    "tldr": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.  An attacker who can intercept a…",
    "published": "2026-12-24T06:32:03.000Z",
    "dupes": 1,
-   "score": 0.448,
-   "tier": 3
-  },
-  {
-   "id": "e6998bf9b3b96fe8f8be090030c0705cb72b3750",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
-   "source": "BleepingComputer",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
-   "published": "2026-12-25T15:21:32.000Z",
-   "dupes": 2,
-   "score": 0.446,
+   "score": 0.399,
    "tier": 3
   },
   {
@@ -289,22 +271,7 @@
    "tldr": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.…",
    "published": "2026-12-23T08:06:55.000Z",
    "dupes": 1,
-   "score": 0.445,
-   "tier": 3
-  },
-  {
-   "id": "4e3d83064b28391600588e9ba82e46b76ebb7aaa",
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "source": "The Hacker News",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…",
-   "published": "2026-12-22T17:31:20.000Z",
-   "dupes": 1,
-   "score": 0.444,
+   "score": 0.396,
    "tier": 3
   },
   {
@@ -319,7 +286,20 @@
    "tldr": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
    "published": "2026-12-27T19:32:22.000Z",
    "dupes": 1,
-   "score": 0.438,
+   "score": 0.393,
+   "tier": 3
+  },
+  {
+   "id": "be4d448567e88c6fafba9a283c2e6915a4ac0717",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their…",
+   "published": "2026-12-29T09:16:32.000Z",
+   "dupes": 1,
+   "score": 0.382,
    "tier": 3
   },
   {
@@ -334,7 +314,7 @@
    "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "published": "2026-12-22T14:02:46.000Z",
    "dupes": 1,
-   "score": 0.418,
+   "score": 0.381,
    "tier": 3
   },
   {
@@ -349,7 +329,63 @@
    "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.41,
+   "score": 0.375,
+   "tier": 3
+  },
+  {
+   "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.375,
+   "tier": 3
+  },
+  {
+   "id": "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "published": "2026-12-22T19:00:00.000Z",
+   "dupes": 1,
+   "score": 0.375,
+   "tier": 3
+  },
+  {
+   "id": "10b019e7896d71d3cd38e21ea9bbcf8fe8270b90",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.  0), is a case of missing authentication for a critical…",
+   "published": "2026-12-29T07:50:25.000Z",
+   "dupes": 1,
+   "score": 0.367,
+   "tier": 3
+  },
+  {
+   "id": "e81137fbc70d543250cca6f06882dd055bacd8ab",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.  \"Exploitation of the zero-day…",
+   "published": "2026-12-29T04:18:04.000Z",
+   "dupes": 1,
+   "score": 0.35,
    "tier": 3
   },
   {
@@ -364,7 +400,7 @@
    "tldr": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.  With this growth, about two-thirds…",
    "published": "2026-12-28T20:58:44.000Z",
    "dupes": 1,
-   "score": 0.38,
+   "score": 0.342,
    "tier": 3
   },
   {
@@ -379,33 +415,7 @@
    "tldr": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "published": "2026-12-22T17:21:29.000Z",
    "dupes": 1,
-   "score": 0.377,
-   "tier": 3
-  },
-  {
-   "id": "7394f170089306d836de581f0f3368d4e59b9d58",
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.",
-   "published": "2026-12-28T22:51:08.000Z",
-   "dupes": 1,
-   "score": 0.368,
-   "tier": 3
-  },
-  {
-   "id": "60fce2bf138a3046f0eea9c8e922a8413130ef2b",
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
-   "published": "2026-12-28T21:37:41.000Z",
-   "dupes": 1,
-   "score": 0.363,
+   "score": 0.337,
    "tier": 3
   },
   {
@@ -418,7 +428,7 @@
    "tldr": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
    "published": "2026-12-28T15:25:51.000Z",
    "dupes": 1,
-   "score": 0.342,
+   "score": 0.317,
    "tier": 3
   },
   {
@@ -431,7 +441,7 @@
    "tldr": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.  18 image from NASA’s James Webb Space Telescope.",
    "published": "2026-12-28T15:13:01.000Z",
    "dupes": 1,
-   "score": 0.342,
+   "score": 0.316,
    "tier": 3
   },
   {
@@ -444,22 +454,7 @@
    "tldr": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.  The post Robotics Summit 2027 call for speakers ends Dec.",
    "published": "2026-12-28T17:04:21.000Z",
    "dupes": 1,
-   "score": 0.326,
-   "tier": 3
-  },
-  {
-   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
-   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
-   "source": "Ars Technica",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-   "published": "2026-12-23T21:00:50.000Z",
-   "dupes": 2,
-   "score": 0.324,
+   "score": 0.299,
    "tier": 3
   },
   {
@@ -474,7 +469,7 @@
    "tldr": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
    "published": "2026-12-28T03:37:58.000Z",
    "dupes": 1,
-   "score": 0.304,
+   "score": 0.283,
    "tier": 3
   },
   {
@@ -487,22 +482,7 @@
    "tldr": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
    "published": "2026-12-28T21:27:00.000Z",
    "dupes": 1,
-   "score": 0.303,
-   "tier": 3
-  },
-  {
-   "id": "9b8d615d4f783b49c8baf2f907eb1c366575f4b9",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
-   "source": "NASA",
-   "org": [
-    "nasa"
-   ],
-   "topic": "space",
-   "tldr": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "published": "2026-12-24T10:00:00.000Z",
-   "dupes": 1,
-   "score": 0.294,
+   "score": 0.278,
    "tier": 3
   },
   {
@@ -515,7 +495,7 @@
    "tldr": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
    "published": "2026-12-27T22:15:00.000Z",
    "dupes": 1,
-   "score": 0.289,
+   "score": 0.271,
    "tier": 3
   },
   {
@@ -528,7 +508,35 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-28T11:01:00.000Z",
    "dupes": 1,
-   "score": 0.276,
+   "score": 0.255,
+   "tier": 3
+  },
+  {
+   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+   "source": "Ars Technica",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "published": "2026-12-23T21:00:50.000Z",
+   "dupes": 2,
+   "score": 0.247,
+   "tier": 3
+  },
+  {
+   "id": "3cd06eb94c9ca2320a747710e66463701634b523",
+   "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+   "url": "https://github.com/kklemon/gpucc",
+   "source": "Hacker News",
+   "org": [],
+   "topic": "compute",
+   "tldr": "",
+   "published": "2026-12-27T22:56:12.000Z",
+   "dupes": 1,
+   "score": 0.244,
    "tier": 3
   },
   {
@@ -544,22 +552,7 @@
    "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
    "published": "2026-12-23T15:34:47.000Z",
    "dupes": 1,
-   "score": 0.268,
-   "tier": 3
-  },
-  {
-   "id": "c585becafe0e8bcc83a4dea0a4b6bd933ac5c422",
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "published": "2026-12-24T12:52:12.000Z",
-   "dupes": 1,
-   "score": 0.267,
+   "score": 0.244,
    "tier": 3
   },
   {
@@ -574,7 +567,7 @@
    "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
    "published": "2026-12-22T23:14:44.000Z",
    "dupes": 1,
-   "score": 0.267,
+   "score": 0.243,
    "tier": 3
   },
   {
@@ -587,20 +580,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-27T16:12:00.000Z",
    "dupes": 1,
-   "score": 0.231,
-   "tier": 3
-  },
-  {
-   "id": "3153649e04b8359ca1edee06ad7ec224570a0b06",
-   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "The privilege escalation flaw dates back to December 2018.",
-   "published": "2026-12-22T20:30:45.000Z",
-   "dupes": 2,
-   "score": 0.229,
+   "score": 0.218,
    "tier": 3
   },
   {
@@ -613,20 +593,7 @@
    "tldr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "published": "2026-12-25T14:01:20.000Z",
    "dupes": 1,
-   "score": 0.206,
-   "tier": 3
-  },
-  {
-   "id": "ddbaaa2beeb14136ef1874777725b9ef37220d10",
-   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "This holiday season, give the gift of repairability.",
-   "published": "2026-12-25T11:00:28.000Z",
-   "dupes": 1,
-   "score": 0.196,
+   "score": 0.201,
    "tier": 3
   },
   {
@@ -639,7 +606,35 @@
    "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
    "published": "2026-12-23T17:22:03.000Z",
    "dupes": 1,
-   "score": 0.194,
+   "score": 0.192,
+   "tier": 3
+  },
+  {
+   "id": "ddbaaa2beeb14136ef1874777725b9ef37220d10",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "This holiday season, give the gift of repairability.",
+   "published": "2026-12-25T11:00:28.000Z",
+   "dupes": 1,
+   "score": 0.191,
+   "tier": 3
+  },
+  {
+   "id": "c585becafe0e8bcc83a4dea0a4b6bd933ac5c422",
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "published": "2026-12-24T12:52:12.000Z",
+   "dupes": 1,
+   "score": 0.189,
    "tier": 3
   },
   {
@@ -652,7 +647,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-26T11:55:00.000Z",
    "dupes": 1,
-   "score": 0.192,
+   "score": 0.186,
    "tier": 3
   },
   {
@@ -665,7 +660,7 @@
    "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
    "published": "2026-12-24T13:00:41.000Z",
    "dupes": 1,
-   "score": 0.184,
+   "score": 0.182,
    "tier": 3
   },
   {
@@ -678,7 +673,7 @@
    "tldr": "4 million) factory that opened in October.  The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews .",
    "published": "2026-12-22T17:24:28.000Z",
    "dupes": 1,
-   "score": 0.18,
+   "score": 0.179,
    "tier": 3
   },
   {
@@ -691,7 +686,7 @@
    "tldr": "Sparkwing is going to geostationary orbit.  The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial…",
    "published": "2026-12-22T15:00:00.000Z",
    "dupes": 1,
-   "score": 0.18,
+   "score": 0.179,
    "tier": 3
   },
   {
@@ -704,7 +699,7 @@
    "tldr": "Users can opt out of recommendations.",
    "published": "2026-12-23T17:20:38.000Z",
    "dupes": 1,
-   "score": 0.178,
+   "score": 0.176,
    "tier": 3
   },
   {
@@ -717,7 +712,20 @@
    "tldr": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
    "published": "2026-12-22T20:54:28.000Z",
    "dupes": 1,
-   "score": 0.174,
+   "score": 0.173,
+   "tier": 3
+  },
+  {
+   "id": "3153649e04b8359ca1edee06ad7ec224570a0b06",
+   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "The privilege escalation flaw dates back to December 2018.",
+   "published": "2026-12-22T20:30:45.000Z",
+   "dupes": 1,
+   "score": 0.173,
    "tier": 3
   },
   {
@@ -730,7 +738,7 @@
    "tldr": "Companies are trying to make smart glasses less creepy.  But they're not the only devices recording everything around you.",
    "published": "2026-12-22T14:12:21.000Z",
    "dupes": 1,
-   "score": 0.173,
+   "score": 0.172,
    "tier": 3
   },
   {
@@ -743,7 +751,7 @@
    "tldr": "Ion uses fiber-optic shape-sensing technology to navigate the lung’s intricate airways, helping physicians biopsy and pinpoint tiny tumors.  The post Finding tiny lung tumors is just the beginning for Intuitive’s Ion…",
    "published": "2026-12-23T20:26:49.000Z",
    "dupes": 1,
-   "score": 0.17,
+   "score": 0.168,
    "tier": 3
   },
   {
@@ -756,7 +764,7 @@
    "tldr": "Demonstrating the ability of a robot to perform a specific task is one thing, but engineering it to perform multiple tasks reliably throughout a manufacturing shift is a very different and complex challenge.  Ricky…",
    "published": "2026-12-22T18:21:20.000Z",
    "dupes": 1,
-   "score": 0.165,
+   "score": 0.164,
    "tier": 3
   },
   {
@@ -769,7 +777,7 @@
    "tldr": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
    "published": "2026-12-22T15:22:25.000Z",
    "dupes": 1,
-   "score": 0.164,
+   "score": 0.163,
    "tier": 3
   }
  ]
