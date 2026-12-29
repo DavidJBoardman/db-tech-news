@@ -1,34 +1,64 @@
 {
- "generated": "2026-12-29T10:18:33.544Z",
+ "generated": "2026-12-29T18:11:30.786Z",
  "items": [
   {
-   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "id": "d67f36dfc85e86ff8120694234b5bb897c2a7fe7",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
    "source": "Hacker News",
    "org": [
-    "deepseek"
+    "google"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-28T19:51:59.000Z",
-   "dupes": 2,
-   "score": 0.56,
+   "published": "2026-12-29T14:16:35.000Z",
+   "dupes": 1,
+   "score": 0.63,
    "tier": 1
   },
   {
-   "id": "6d30b833ec75d5da54277eb75d80ca0b89f917da",
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "source": "Hacker News",
    "org": [
     "anthropic"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-28T20:36:56.000Z",
+   "published": "2026-12-29T11:12:53.000Z",
+   "dupes": 2,
+   "score": 0.598,
+   "tier": 2
+  },
+  {
+   "id": "267d9a2dafc27024f0cf2b8f0164e3f0cd790934",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-29T14:26:54.000Z",
    "dupes": 1,
-   "score": 0.557,
+   "score": 0.578,
+   "tier": 2
+  },
+  {
+   "id": "ba1488b8e8197d92f5e4ba156a1b63b11d7f5bf0",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "source": "Hacker News",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-29T15:45:09.000Z",
+   "dupes": 1,
+   "score": 0.548,
    "tier": 2
   },
   {
@@ -43,20 +73,67 @@
    "tldr": "",
    "published": "2026-12-29T01:18:53.000Z",
    "dupes": 1,
-   "score": 0.549,
+   "score": 0.533,
    "tier": 2
   },
   {
-   "id": "f45ee87f7c531f4989afff623164da79c0d2dfb5",
-   "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-   "url": "https://github.com/JacksonDam/32Silicon",
+   "id": "42d3ffd57d6ce4dc62f3c438bd8a94949da7ada7",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
    "source": "Hacker News",
-   "org": [],
-   "topic": "compute",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
    "tldr": "",
-   "published": "2026-12-29T05:21:30.000Z",
+   "published": "2026-12-29T15:18:47.000Z",
    "dupes": 1,
-   "score": 0.493,
+   "score": 0.528,
+   "tier": 2
+  },
+  {
+   "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Claude's version of Google Docs makes perfect sense.  If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+   "published": "2026-12-29T13:00:00.000Z",
+   "dupes": 1,
+   "score": 0.487,
+   "tier": 2
+  },
+  {
+   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-28T19:51:59.000Z",
+   "dupes": 1,
+   "score": 0.458,
+   "tier": 2
+  },
+  {
+   "id": "57cdfa7864de35979318da4fd406324918f13899",
+   "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
+   "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-29T08:49:39.000Z",
+   "dupes": 1,
+   "score": 0.436,
    "tier": 2
   },
   {
@@ -71,7 +148,7 @@
    "tldr": "",
    "published": "2026-12-27T14:50:31.000Z",
    "dupes": 1,
-   "score": 0.366,
+   "score": 0.348,
    "tier": 2
   },
   {
@@ -120,64 +197,6 @@
    "tier": 2
   },
   {
-   "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI uses safety cases to decide when to start or pause a training run.  We explain how teams assess alignment, containment, and monitoring.",
-   "published": "2026-12-22T12:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 2
-  },
-  {
-   "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
-   "title": "Bringing real-time security oversight to AI agents",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-   "source": "Google DeepMind",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "published": "2026-12-22T14:02:46.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 2
-  },
-  {
-   "id": "3cd06eb94c9ca2320a747710e66463701634b523",
-   "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-   "url": "https://github.com/kklemon/gpucc",
-   "source": "Hacker News",
-   "org": [],
-   "topic": "compute",
-   "tldr": "",
-   "published": "2026-12-27T22:56:12.000Z",
-   "dupes": 1,
-   "score": 0.297,
-   "tier": 2
-  },
-  {
-   "id": "d8942b51902438aff9bb9c99752394251b148d3d",
-   "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-   "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-27T22:55:25.000Z",
-   "dupes": 1,
-   "score": 0.289,
-   "tier": 2
-  },
-  {
    "id": "bf066db5dfbc711ed4e6c03180f21aef3a7c321d",
    "title": "Transforming raw NMR spectra into precise molecular structures",
    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
@@ -188,21 +207,6 @@
    "topic": "ai",
    "tldr": "General Science",
    "published": "2026-12-23T15:21:00.000Z",
-   "dupes": 1,
-   "score": 0.277,
-   "tier": 2
-  },
-  {
-   "id": "42986ca7bf65b98559acd62218e5f5976323af26",
-   "title": "Embedding-free topic discovery in Google Shopping",
-   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "Machine Intelligence",
-   "published": "2026-12-22T15:57:40.000Z",
    "dupes": 1,
    "score": 0.276,
    "tier": 3
@@ -219,7 +223,22 @@
    "tldr": "",
    "published": "2026-12-23T06:27:34.000Z",
    "dupes": 1,
-   "score": 0.273,
+   "score": 0.266,
+   "tier": 3
+  },
+  {
+   "id": "d8942b51902438aff9bb9c99752394251b148d3d",
+   "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+   "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-27T22:55:25.000Z",
+   "dupes": 1,
+   "score": 0.264,
    "tier": 3
   },
   {
@@ -250,51 +269,6 @@
    "topic": "ai",
    "tldr": "",
    "published": "2026-12-25T16:15:17.000Z",
-   "dupes": 1,
-   "score": 0.205,
-   "tier": 3
-  },
-  {
-   "id": "ef080b5efb9135a8a66de5937fc72a2db13feb8e",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge AI",
-   "org": [
-    "meta"
-   ],
-   "topic": "ai",
-   "tldr": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
-   "published": "2026-12-24T13:08:03.000Z",
-   "dupes": 1,
-   "score": 0.204,
-   "tier": 3
-  },
-  {
-   "id": "59aa7564c36372f1ac8d9133a9bd5e3d3f30775d",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge AI",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
-   "published": "2026-12-24T10:50:37.000Z",
-   "dupes": 1,
-   "score": 0.204,
-   "tier": 3
-  },
-  {
-   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-   "published": "2026-12-23T16:07:21.000Z",
    "dupes": 1,
    "score": 0.202,
    "tier": 3
