@@ -1,40 +1,40 @@
 {
- "generated": "2026-12-29T18:11:24.104Z",
+ "generated": "2026-12-29T23:49:39.642Z",
  "digest": [
   {
    "n": 1,
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "tldr": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
-   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
-   "meta": "SECURITY · GOOGLE · TIER 1"
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "tldr": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test.",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
+   "meta": "SECURITY · ANTHROPIC · TIER 1"
   },
   {
    "n": 2,
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "tldr": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.  In a statement posted today,…",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "meta": "SECURITY · ANTHROPIC"
+  },
+  {
+   "n": 3,
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "tldr": "Claude's version of Google Docs makes perfect sense.  If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "meta": "AI · ANTHROPIC"
+  },
+  {
+   "n": 4,
    "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "tldr": "",
+   "tldr": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "meta": "AI · ANTHROPIC"
   },
   {
-   "n": 3,
-   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "tldr": "",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-   "meta": "AI · GOOGLE"
-  },
-  {
-   "n": 4,
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "tldr": "",
-   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "meta": "AI · ANTHROPIC"
-  },
-  {
    "n": 5,
-   "title": "Removing a fraud prevention test from Claude",
-   "tldr": "",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "meta": "AI · ANTHROPIC"
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "tldr": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+   "meta": "SECURITY · GOOGLE"
   }
  ]
 }
