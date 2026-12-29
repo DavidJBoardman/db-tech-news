@@ -1,6 +1,21 @@
 {
- "generated": "2026-12-28T19:39:32.324Z",
+ "generated": "2026-12-29T02:42:59.415Z",
  "items": [
+  {
+   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "Hacker News",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-28T19:51:59.000Z",
+   "dupes": 2,
+   "score": 0.556,
+   "tier": 1
+  },
   {
    "id": "b5ded3646b579c03afa6cfabd66cec003506aa81",
    "title": "Anthropic is stealing researchers' work and banning their accounts?",
@@ -13,22 +28,52 @@
    "tldr": "",
    "published": "2026-12-28T12:36:17.000Z",
    "dupes": 1,
-   "score": 0.548,
-   "tier": 1
+   "score": 0.553,
+   "tier": 2
   },
   {
-   "id": "5837efec41d73713b9d980c3b99ee8b047fc3b56",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "id": "02098b1a61cb41f2b29553c0581190e7f8fdeb95",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
    "source": "Hacker News",
    "org": [
     "anthropic"
    ],
    "topic": "ai",
    "tldr": "",
-   "published": "2026-12-28T02:32:15.000Z",
+   "published": "2026-12-29T01:18:53.000Z",
    "dupes": 1,
-   "score": 0.531,
+   "score": 0.539,
+   "tier": 2
+  },
+  {
+   "id": "6d30b833ec75d5da54277eb75d80ca0b89f917da",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-28T20:36:56.000Z",
+   "dupes": 1,
+   "score": 0.535,
+   "tier": 2
+  },
+  {
+   "id": "0ee1ce9f9388b87db46ea1a6c0f27bb314620d7b",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude?lang=en",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-28T20:39:57.000Z",
+   "dupes": 1,
+   "score": 0.511,
    "tier": 2
   },
   {
@@ -43,7 +88,7 @@
    "tldr": "",
    "published": "2026-12-27T14:50:31.000Z",
    "dupes": 1,
-   "score": 0.415,
+   "score": 0.388,
    "tier": 2
   },
   {
@@ -58,7 +103,7 @@
    "tldr": "",
    "published": "2026-12-27T22:55:25.000Z",
    "dupes": 1,
-   "score": 0.349,
+   "score": 0.313,
    "tier": 2
   },
   {
@@ -73,7 +118,7 @@
    "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 2
   },
   {
@@ -88,7 +133,7 @@
    "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "published": "2026-12-23T00:00:00.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.301,
    "tier": 2
   },
   {
@@ -122,21 +167,6 @@
    "tier": 2
   },
   {
-   "id": "28d968d7b7b008c06ca7a23da717a787f52f92ef",
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "source": "OpenAI Blog",
-   "org": [
-    "openai"
-   ],
-   "topic": "ai",
-   "tldr": "OpenAI is opening an office in Toronto and hiring locally.  See how Canadian companies use AI to manage inventory and review financial documents.",
-   "published": "2026-12-22T00:00:00.000Z",
-   "dupes": 1,
-   "score": 0.301,
-   "tier": 2
-  },
-  {
    "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
    "title": "Bringing real-time security oversight to AI agents",
    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
@@ -163,7 +193,7 @@
    "tldr": "General Science",
    "published": "2026-12-23T15:21:00.000Z",
    "dupes": 1,
-   "score": 0.278,
+   "score": 0.277,
    "tier": 2
   },
   {
@@ -179,23 +209,7 @@
    "published": "2026-12-22T15:57:40.000Z",
    "dupes": 1,
    "score": 0.276,
-   "tier": 2
-  },
-  {
-   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek",
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-22T02:18:16.000Z",
-   "dupes": 1,
-   "score": 0.264,
-   "tier": 2
+   "tier": 3
   },
   {
    "id": "773d5df01ef3ea8840f835e66578cccecc01683b",
@@ -226,7 +240,7 @@
    "tldr": "",
    "published": "2026-12-23T06:27:34.000Z",
    "dupes": 1,
-   "score": 0.222,
+   "score": 0.232,
    "tier": 3
   },
   {
@@ -241,7 +255,7 @@
    "tldr": "",
    "published": "2026-12-25T16:15:17.000Z",
    "dupes": 1,
-   "score": 0.209,
+   "score": 0.206,
    "tier": 3
   },
   {
@@ -256,7 +270,7 @@
    "tldr": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
    "published": "2026-12-24T13:08:03.000Z",
    "dupes": 1,
-   "score": 0.207,
+   "score": 0.205,
    "tier": 3
   },
   {
@@ -271,7 +285,7 @@
    "tldr": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
    "published": "2026-12-24T10:50:37.000Z",
    "dupes": 1,
-   "score": 0.206,
+   "score": 0.205,
    "tier": 3
   },
   {
@@ -286,7 +300,7 @@
    "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
    "published": "2026-12-23T16:07:21.000Z",
    "dupes": 1,
-   "score": 0.203,
+   "score": 0.202,
    "tier": 3
   }
  ]

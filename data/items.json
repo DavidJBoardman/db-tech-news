@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-28T19:39:27.349Z",
+ "generated": "2026-12-29T02:42:54.064Z",
  "items": [
-  {
-   "id": "5837efec41d73713b9d980c3b99ee8b047fc3b56",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "source": "Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-28T02:32:15.000Z",
-   "dupes": 1,
-   "score": 0.68,
-   "tier": 1
-  },
   {
    "id": "b5ded3646b579c03afa6cfabd66cec003506aa81",
    "title": "Anthropic is stealing researchers' work and banning their accounts?",
@@ -28,7 +13,52 @@
    "tldr": "",
    "published": "2026-12-28T12:36:17.000Z",
    "dupes": 1,
-   "score": 0.664,
+   "score": 0.702,
+   "tier": 1
+  },
+  {
+   "id": "6d30b833ec75d5da54277eb75d80ca0b89f917da",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-28T20:36:56.000Z",
+   "dupes": 1,
+   "score": 0.685,
+   "tier": 2
+  },
+  {
+   "id": "02098b1a61cb41f2b29553c0581190e7f8fdeb95",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-29T01:18:53.000Z",
+   "dupes": 1,
+   "score": 0.68,
+   "tier": 2
+  },
+  {
+   "id": "0ee1ce9f9388b87db46ea1a6c0f27bb314620d7b",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude?lang=en",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-28T20:39:57.000Z",
+   "dupes": 1,
+   "score": 0.672,
    "tier": 2
   },
   {
@@ -43,7 +73,7 @@
    "tldr": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
    "published": "2026-12-28T15:23:54.000Z",
    "dupes": 1,
-   "score": 0.651,
+   "score": 0.656,
    "tier": 2
   },
   {
@@ -60,22 +90,37 @@
    "tldr": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves…",
    "published": "2026-12-28T15:47:05.000Z",
    "dupes": 1,
-   "score": 0.644,
+   "score": 0.65,
    "tier": 2
   },
   {
-   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-   "source": "Google DeepMind",
+   "id": "72532303c9b90b17216208ab14d514c72d0378a3",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
+   "source": "BleepingComputer",
    "org": [
-    "google"
+    "microsoft"
    ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-27T14:50:31.000Z",
+   "topic": "security",
+   "tldr": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
+   "published": "2026-12-28T14:39:18.000Z",
    "dupes": 1,
-   "score": 0.512,
+   "score": 0.534,
+   "tier": 2
+  },
+  {
+   "id": "bc9a940b67d718fbb04f50888d9c2aadeb8272a5",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
+   "source": "BleepingComputer",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "security",
+   "tldr": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
+   "published": "2026-12-28T13:28:56.000Z",
+   "dupes": 1,
+   "score": 0.532,
    "tier": 2
   },
   {
@@ -90,23 +135,7 @@
    "tldr": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "published": "2026-12-23T12:36:17.000Z",
    "dupes": 1,
-   "score": 0.507,
-   "tier": 2
-  },
-  {
-   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek",
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-22T02:18:16.000Z",
-   "dupes": 1,
-   "score": 0.501,
+   "score": 0.505,
    "tier": 2
   },
   {
@@ -124,37 +153,7 @@
     "oss"
    ],
    "dupes": 1,
-   "score": 0.493,
-   "tier": 2
-  },
-  {
-   "id": "e6998bf9b3b96fe8f8be090030c0705cb72b3750",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
-   "source": "BleepingComputer",
-   "org": [
-    "google"
-   ],
-   "topic": "security",
-   "tldr": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
-   "published": "2026-12-25T15:21:32.000Z",
-   "dupes": 2,
-   "score": 0.488,
-   "tier": 2
-  },
-  {
-   "id": "ee7dbe58634772cf6e0ee03156928675e77843f2",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-   "source": "TechCrunch",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-   "published": "2026-12-27T19:32:22.000Z",
-   "dupes": 1,
-   "score": 0.487,
+   "score": 0.491,
    "tier": 2
   },
   {
@@ -170,36 +169,21 @@
    "tldr": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.  5.",
    "published": "2026-12-22T12:01:04.000Z",
    "dupes": 1,
-   "score": 0.486,
+   "score": 0.485,
    "tier": 2
   },
   {
-   "id": "72532303c9b90b17216208ab14d514c72d0378a3",
-   "title": "Microsoft to disable Exchange Online basic auth by default in January",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
-   "source": "BleepingComputer",
+   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "Hacker News",
    "org": [
-    "microsoft"
+    "deepseek"
    ],
-   "topic": "security",
-   "tldr": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
-   "published": "2026-12-28T14:39:18.000Z",
-   "dupes": 1,
-   "score": 0.48,
-   "tier": 2
-  },
-  {
-   "id": "bc9a940b67d718fbb04f50888d9c2aadeb8272a5",
-   "title": "Microsoft Teams now lets admins block custom file extensions",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
-   "source": "BleepingComputer",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "security",
-   "tldr": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
-   "published": "2026-12-28T13:28:56.000Z",
-   "dupes": 1,
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-28T19:51:59.000Z",
+   "dupes": 2,
    "score": 0.477,
    "tier": 2
   },
@@ -215,108 +199,82 @@
    "tldr": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
    "published": "2026-12-23T16:07:21.000Z",
    "dupes": 1,
-   "score": 0.476,
+   "score": 0.474,
+   "tier": 2
+  },
+  {
+   "id": "85c63f7564c7efc98a42c76828b3413e66b33f20",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+   "source": "TechCrunch",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "published": "2026-12-28T20:33:01.000Z",
+   "dupes": 1,
+   "score": 0.473,
    "tier": 3
   },
   {
-   "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
-   "title": "Bringing real-time security oversight to AI agents",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+   "id": "7b5397fcf82c74465f8206eea967a2350326db69",
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "gaming",
+   "tldr": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+   "published": "2026-12-29T01:44:59.000Z",
+   "dupes": 1,
+   "score": 0.465,
+   "tier": 3
+  },
+  {
+   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
    "source": "Google DeepMind",
    "org": [
     "google"
    ],
    "topic": "ai",
-   "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "published": "2026-12-22T14:02:46.000Z",
+   "tldr": "",
+   "published": "2026-12-27T14:50:31.000Z",
    "dupes": 1,
-   "score": 0.458,
+   "score": 0.464,
    "tier": 3
   },
   {
-   "id": "bf066db5dfbc711ed4e6c03180f21aef3a7c321d",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
-   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "General Science",
-   "published": "2026-12-23T15:21:00.000Z",
-   "dupes": 1,
-   "score": 0.444,
-   "tier": 3
-  },
-  {
-   "id": "7c991b5d2316956b3b527dde5d528b9e56a4b66b",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
-   "source": "BleepingComputer",
+   "id": "380b317eaf5559ca6f24f4aafb92ea60ff9c1e2c",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
    "org": [
     "microsoft"
    ],
    "topic": "security",
-   "tldr": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
-   "published": "2026-12-24T10:50:25.000Z",
-   "dupes": 2,
-   "score": 0.444,
+   "tldr": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.  An attacker who can intercept a…",
+   "published": "2026-12-24T06:32:03.000Z",
+   "dupes": 1,
+   "score": 0.448,
    "tier": 3
   },
   {
-   "id": "42986ca7bf65b98559acd62218e5f5976323af26",
-   "title": "Embedding-free topic discovery in Google Shopping",
-   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
-   "source": "Google Research",
+   "id": "e6998bf9b3b96fe8f8be090030c0705cb72b3750",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+   "source": "BleepingComputer",
    "org": [
     "google"
    ],
-   "topic": "ai",
-   "tldr": "Machine Intelligence",
-   "published": "2026-12-22T15:57:40.000Z",
-   "dupes": 1,
-   "score": 0.442,
-   "tier": 3
-  },
-  {
-   "id": "a9d71f549fb462356c4190672b0db8d1f567a46e",
-   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
-   "source": "Ars Technica · Gadgets",
-   "org": [
-    "google"
-   ],
-   "topic": "compute",
-   "tldr": "A clever workaround strips AI summaries while preserving useful search tools.",
-   "published": "2026-12-21T22:11:56.000Z",
-   "dupes": 1,
-   "score": 0.416,
-   "tier": 3
-  },
-  {
-   "id": "ea6dd515f7ade321c34fe826765d5badca2eac7a",
-   "title": "How Hinge is courting an AI-wary Gen Z",
-   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
-   "source": "TechCrunch",
-   "org": [],
-   "topic": "ai",
-   "tldr": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and…",
-   "published": "2026-12-28T19:08:14.000Z",
-   "dupes": 1,
-   "score": 0.392,
-   "tier": 3
-  },
-  {
-   "id": "a3c99c54e5d5d0909f632478a682262086e85f99",
-   "title": "Big scientific publisher down for five days due to cybersecurity incident",
-   "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
-   "source": "Ars Technica",
-   "org": [],
    "topic": "security",
-   "tldr": "So far, no details on what's gone wrong, or schedule for restoring access.",
-   "published": "2026-12-28T15:13:05.000Z",
-   "dupes": 1,
-   "score": 0.382,
+   "tldr": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+   "published": "2026-12-25T15:21:32.000Z",
+   "dupes": 2,
+   "score": 0.446,
    "tier": 3
   },
   {
@@ -331,7 +289,7 @@
    "tldr": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.…",
    "published": "2026-12-23T08:06:55.000Z",
    "dupes": 1,
-   "score": 0.376,
+   "score": 0.445,
    "tier": 3
   },
   {
@@ -346,120 +304,67 @@
    "tldr": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…",
    "published": "2026-12-22T17:31:20.000Z",
    "dupes": 1,
-   "score": 0.375,
+   "score": 0.444,
    "tier": 3
   },
   {
-   "id": "7eaa7eb58abd465f81d24d6c1867f919c50f72eb",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "source": "The Hacker News",
+   "id": "ee7dbe58634772cf6e0ee03156928675e77843f2",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "source": "TechCrunch",
    "org": [
-    "apple"
+    "google"
    ],
-   "topic": "security",
-   "tldr": "Cover up the first half of a few stories this week and try to guess how the attackers got in.  Someone's been digging through the board's emails for bank details.",
-   "published": "2026-12-28T17:00:39.000Z",
-   "dupes": 1,
-   "score": 0.374,
-   "tier": 3
-  },
-  {
-   "id": "c3125595097424cb3a5c1e6060a34057059c33dc",
-   "title": "2026 was the year that AI changed security forever",
-   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
-   "source": "Ars Technica",
-   "org": [],
    "topic": "ai",
-   "tldr": "The good, the bad, and the hype of AI's role in today's security regimens.",
-   "published": "2026-12-28T13:00:38.000Z",
+   "tldr": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "published": "2026-12-27T19:32:22.000Z",
    "dupes": 1,
-   "score": 0.372,
+   "score": 0.438,
    "tier": 3
   },
   {
-   "id": "cef15e19a685fa51f13637c54e29cd8552ad93b5",
-   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+   "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+   "source": "Google DeepMind",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "published": "2026-12-22T14:02:46.000Z",
+   "dupes": 1,
+   "score": 0.418,
+   "tier": 3
+  },
+  {
+   "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI Blog",
+   "org": [
+    "openai"
+   ],
+   "topic": "ai",
+   "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "dupes": 1,
+   "score": 0.41,
+   "tier": 3
+  },
+  {
+   "id": "2cc2989901b9439bf81439ab4709efac13377e53",
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
    "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-   "published": "2026-12-28T15:25:51.000Z",
-   "dupes": 1,
-   "score": 0.371,
-   "tier": 3
-  },
-  {
-   "id": "8d750b26697327a96a1ae387b7437a99cae80003",
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.  18 image from NASA’s James Webb Space Telescope.",
-   "published": "2026-12-28T15:13:01.000Z",
-   "dupes": 1,
-   "score": 0.37,
-   "tier": 3
-  },
-  {
-   "id": "93db9b501957b41a658849f33f916af585294162",
-   "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
-   "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers",
-   "source": "The Robot Report",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.  The post Robotics Summit 2027 call for speakers ends Dec.",
-   "published": "2026-12-28T17:04:21.000Z",
-   "dupes": 1,
-   "score": 0.356,
-   "tier": 3
-  },
-  {
-   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
-   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
-   "source": "Ars Technica",
    "org": [
-    "spacex"
+    "nasa"
    ],
    "topic": "space",
-   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-   "published": "2026-12-23T21:00:50.000Z",
-   "dupes": 2,
-   "score": 0.342,
-   "tier": 3
-  },
-  {
-   "id": "512fb54ecdf22c93d44dd8069bd9463edd56c9f2",
-   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
-   "source": "Ars Technica",
-   "org": [
-    "nasa",
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-   "published": "2026-12-23T15:34:47.000Z",
-   "dupes": 2,
-   "score": 0.341,
-   "tier": 3
-  },
-  {
-   "id": "176ea3f75694c5c39c9f3e5285372c0e72f50ae2",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "nvidia"
-   ],
-   "topic": "compute",
-   "tldr": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "published": "2026-12-28T03:37:58.000Z",
+   "tldr": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.  With this growth, about two-thirds…",
+   "published": "2026-12-28T20:58:44.000Z",
    "dupes": 1,
-   "score": 0.327,
+   "score": 0.38,
    "tier": 3
   },
   {
@@ -474,87 +379,115 @@
    "tldr": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "published": "2026-12-22T17:21:29.000Z",
    "dupes": 1,
-   "score": 0.32,
+   "score": 0.377,
    "tier": 3
   },
   {
-   "id": "d8e8d9067c217c4cab39cd6807353d208349c8ab",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-   "source": "TechCrunch",
+   "id": "7394f170089306d836de581f0f3368d4e59b9d58",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
+   "source": "BleepingComputer",
    "org": [],
-   "topic": "compute",
-   "tldr": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "published": "2026-12-27T22:15:00.000Z",
+   "topic": "security",
+   "tldr": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.",
+   "published": "2026-12-28T22:51:08.000Z",
    "dupes": 1,
-   "score": 0.309,
+   "score": 0.368,
    "tier": 3
   },
   {
-   "id": "4cfd053dd3b3f437bcea2cddf7d118755d2ed130",
-   "title": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026",
-   "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
-   "source": "GamesIndustry.biz",
+   "id": "60fce2bf138a3046f0eea9c8e922a8413130ef2b",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
+   "source": "BleepingComputer",
    "org": [],
-   "topic": "gaming",
-   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
-   "published": "2026-12-28T11:01:00.000Z",
+   "topic": "security",
+   "tldr": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
+   "published": "2026-12-28T21:37:41.000Z",
    "dupes": 1,
-   "score": 0.298,
+   "score": 0.363,
    "tier": 3
   },
   {
-   "id": "c585becafe0e8bcc83a4dea0a4b6bd933ac5c422",
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
+   "id": "cef15e19a685fa51f13637c54e29cd8552ad93b5",
+   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+   "published": "2026-12-28T15:25:51.000Z",
+   "dupes": 1,
+   "score": 0.342,
+   "tier": 3
+  },
+  {
+   "id": "8d750b26697327a96a1ae387b7437a99cae80003",
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.  18 image from NASA’s James Webb Space Telescope.",
+   "published": "2026-12-28T15:13:01.000Z",
+   "dupes": 1,
+   "score": 0.342,
+   "tier": 3
+  },
+  {
+   "id": "93db9b501957b41a658849f33f916af585294162",
+   "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+   "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers",
+   "source": "The Robot Report",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.  The post Robotics Summit 2027 call for speakers ends Dec.",
+   "published": "2026-12-28T17:04:21.000Z",
+   "dupes": 1,
+   "score": 0.326,
+   "tier": 3
+  },
+  {
+   "id": "56374d4904759def006ab04d9f87b5f5000579ff",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+   "source": "Ars Technica",
    "org": [
     "spacex"
    ],
    "topic": "space",
-   "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "published": "2026-12-24T12:52:12.000Z",
-   "dupes": 1,
-   "score": 0.285,
+   "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "published": "2026-12-23T21:00:50.000Z",
+   "dupes": 2,
+   "score": 0.324,
    "tier": 3
   },
   {
-   "id": "e71396dcaac6210ba440a0956acd123eade577e7",
-   "title": "The rise of the grey gamers | Best of 2026",
-   "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
-   "source": "GamesIndustry.biz",
+   "id": "176ea3f75694c5c39c9f3e5285372c0e72f50ae2",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "compute",
+   "tldr": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "published": "2026-12-28T03:37:58.000Z",
+   "dupes": 1,
+   "score": 0.304,
+   "tier": 3
+  },
+  {
+   "id": "0b23b08d87a7efd1baccd661dae480fcb029340d",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+   "source": "TechCrunch",
    "org": [],
    "topic": "gaming",
-   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
-   "published": "2026-12-27T16:12:00.000Z",
+   "tldr": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "published": "2026-12-28T21:27:00.000Z",
    "dupes": 1,
-   "score": 0.246,
-   "tier": 3
-  },
-  {
-   "id": "3153649e04b8359ca1edee06ad7ec224570a0b06",
-   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "The privilege escalation flaw dates back to December 2018.",
-   "published": "2026-12-22T20:30:45.000Z",
-   "dupes": 2,
-   "score": 0.23,
-   "tier": 3
-  },
-  {
-   "id": "90aff02431b9b9a7be524a80d881542f168cda01",
-   "title": "China warns of global economic chaos over US chip law",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "published": "2026-12-25T14:01:20.000Z",
-   "dupes": 1,
-   "score": 0.212,
+   "score": 0.303,
    "tier": 3
   },
   {
@@ -569,98 +502,64 @@
    "tldr": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
    "published": "2026-12-24T10:00:00.000Z",
    "dupes": 1,
-   "score": 0.209,
+   "score": 0.294,
    "tier": 3
   },
   {
-   "id": "ddbaaa2beeb14136ef1874777725b9ef37220d10",
-   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
-   "source": "Ars Technica · Gadgets",
+   "id": "d8e8d9067c217c4cab39cd6807353d208349c8ab",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+   "source": "TechCrunch",
    "org": [],
    "topic": "compute",
-   "tldr": "This holiday season, give the gift of repairability.",
-   "published": "2026-12-25T11:00:28.000Z",
+   "tldr": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "published": "2026-12-27T22:15:00.000Z",
    "dupes": 1,
-   "score": 0.201,
+   "score": 0.289,
    "tier": 3
   },
   {
-   "id": "a323d661875b201eaa25eed481b065b0eae597d0",
-   "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
-   "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+   "id": "4cfd053dd3b3f437bcea2cddf7d118755d2ed130",
+   "title": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026",
+   "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
    "source": "GamesIndustry.biz",
    "org": [],
    "topic": "gaming",
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
-   "published": "2026-12-26T11:55:00.000Z",
+   "published": "2026-12-28T11:01:00.000Z",
    "dupes": 1,
-   "score": 0.2,
+   "score": 0.276,
    "tier": 3
   },
   {
-   "id": "c5d3ce6850688a2d498c2d6ad48a1fc1a7856f25",
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
-   "source": "Ars Technica",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
-   "published": "2026-12-23T17:22:03.000Z",
-   "dupes": 1,
-   "score": 0.196,
-   "tier": 3
-  },
-  {
-   "id": "dcf77845e1f45147a59e4670b9460681c3e49788",
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
-   "source": "NASA",
-   "org": [],
+   "id": "512fb54ecdf22c93d44dd8069bd9463edd56c9f2",
+   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
+   "source": "Ars Technica · Space",
+   "org": [
+    "nasa",
+    "spacex"
+   ],
    "topic": "space",
-   "tldr": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.  21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of…",
-   "published": "2026-12-23T22:42:08.000Z",
+   "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+   "published": "2026-12-23T15:34:47.000Z",
    "dupes": 1,
-   "score": 0.195,
+   "score": 0.268,
    "tier": 3
   },
   {
-   "id": "e535d6cdaae93bafbb42c229cd2862b855c6885c",
-   "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-   "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-   "published": "2026-12-24T13:00:41.000Z",
-   "dupes": 1,
-   "score": 0.188,
-   "tier": 3
-  },
-  {
-   "id": "830ea47968720f6f5c66faec1e1142ca0dfeb747",
-   "title": "Italian startup Space Industries maps growth plans for new factory",
-   "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory",
-   "source": "SpaceNews",
-   "org": [],
+   "id": "c585becafe0e8bcc83a4dea0a4b6bd933ac5c422",
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "spacex"
+   ],
    "topic": "space",
-   "tldr": "4 million) factory that opened in October.  The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews .",
-   "published": "2026-12-22T17:24:28.000Z",
+   "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "published": "2026-12-24T12:52:12.000Z",
    "dupes": 1,
-   "score": 0.181,
-   "tier": 3
-  },
-  {
-   "id": "635170aa78f3106bd4c0d8f46c13872dd57eb497",
-   "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
-   "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat",
-   "source": "SpaceNews",
-   "org": [],
-   "topic": "space",
-   "tldr": "Sparkwing is going to geostationary orbit.  The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial…",
-   "published": "2026-12-22T15:00:00.000Z",
-   "dupes": 1,
-   "score": 0.181,
+   "score": 0.267,
    "tier": 3
   },
   {
@@ -675,7 +574,124 @@
    "tldr": "Historically, NASA has moved quickly to address issues with the cooling system.",
    "published": "2026-12-22T23:14:44.000Z",
    "dupes": 1,
-   "score": 0.181,
+   "score": 0.267,
+   "tier": 3
+  },
+  {
+   "id": "e71396dcaac6210ba440a0956acd123eade577e7",
+   "title": "The rise of the grey gamers | Best of 2026",
+   "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+   "published": "2026-12-27T16:12:00.000Z",
+   "dupes": 1,
+   "score": 0.231,
+   "tier": 3
+  },
+  {
+   "id": "3153649e04b8359ca1edee06ad7ec224570a0b06",
+   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "The privilege escalation flaw dates back to December 2018.",
+   "published": "2026-12-22T20:30:45.000Z",
+   "dupes": 2,
+   "score": 0.229,
+   "tier": 3
+  },
+  {
+   "id": "90aff02431b9b9a7be524a80d881542f168cda01",
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "published": "2026-12-25T14:01:20.000Z",
+   "dupes": 1,
+   "score": 0.206,
+   "tier": 3
+  },
+  {
+   "id": "ddbaaa2beeb14136ef1874777725b9ef37220d10",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "This holiday season, give the gift of repairability.",
+   "published": "2026-12-25T11:00:28.000Z",
+   "dupes": 1,
+   "score": 0.196,
+   "tier": 3
+  },
+  {
+   "id": "c5d3ce6850688a2d498c2d6ad48a1fc1a7856f25",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+   "source": "Ars Technica",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Feared China crackdown on rare earths could slow chip production globally.",
+   "published": "2026-12-23T17:22:03.000Z",
+   "dupes": 1,
+   "score": 0.194,
+   "tier": 3
+  },
+  {
+   "id": "a323d661875b201eaa25eed481b065b0eae597d0",
+   "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
+   "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+   "source": "GamesIndustry.biz",
+   "org": [],
+   "topic": "gaming",
+   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+   "published": "2026-12-26T11:55:00.000Z",
+   "dupes": 1,
+   "score": 0.192,
+   "tier": 3
+  },
+  {
+   "id": "e535d6cdaae93bafbb42c229cd2862b855c6885c",
+   "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+   "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+   "published": "2026-12-24T13:00:41.000Z",
+   "dupes": 1,
+   "score": 0.184,
+   "tier": 3
+  },
+  {
+   "id": "830ea47968720f6f5c66faec1e1142ca0dfeb747",
+   "title": "Italian startup Space Industries maps growth plans for new factory",
+   "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory",
+   "source": "SpaceNews",
+   "org": [],
+   "topic": "space",
+   "tldr": "4 million) factory that opened in October.  The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews .",
+   "published": "2026-12-22T17:24:28.000Z",
+   "dupes": 1,
+   "score": 0.18,
+   "tier": 3
+  },
+  {
+   "id": "635170aa78f3106bd4c0d8f46c13872dd57eb497",
+   "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
+   "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat",
+   "source": "SpaceNews",
+   "org": [],
+   "topic": "space",
+   "tldr": "Sparkwing is going to geostationary orbit.  The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial…",
+   "published": "2026-12-22T15:00:00.000Z",
+   "dupes": 1,
+   "score": 0.18,
    "tier": 3
   },
   {
@@ -688,7 +704,7 @@
    "tldr": "Users can opt out of recommendations.",
    "published": "2026-12-23T17:20:38.000Z",
    "dupes": 1,
-   "score": 0.18,
+   "score": 0.178,
    "tier": 3
   },
   {
@@ -701,7 +717,7 @@
    "tldr": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
    "published": "2026-12-22T20:54:28.000Z",
    "dupes": 1,
-   "score": 0.175,
+   "score": 0.174,
    "tier": 3
   },
   {
@@ -714,7 +730,7 @@
    "tldr": "Companies are trying to make smart glasses less creepy.  But they're not the only devices recording everything around you.",
    "published": "2026-12-22T14:12:21.000Z",
    "dupes": 1,
-   "score": 0.174,
+   "score": 0.173,
    "tier": 3
   },
   {
@@ -727,20 +743,7 @@
    "tldr": "Ion uses fiber-optic shape-sensing technology to navigate the lung’s intricate airways, helping physicians biopsy and pinpoint tiny tumors.  The post Finding tiny lung tumors is just the beginning for Intuitive’s Ion…",
    "published": "2026-12-23T20:26:49.000Z",
    "dupes": 1,
-   "score": 0.172,
-   "tier": 3
-  },
-  {
-   "id": "cc41ab5828287d74e92af0102ca08cb3a1ab88b9",
-   "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
-   "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
-   "published": "2026-12-24T13:17:00.000Z",
-   "dupes": 1,
-   "score": 0.167,
+   "score": 0.17,
    "tier": 3
   },
   {
@@ -753,7 +756,7 @@
    "tldr": "Demonstrating the ability of a robot to perform a specific task is one thing, but engineering it to perform multiple tasks reliably throughout a manufacturing shift is a very different and complex challenge.  Ricky…",
    "published": "2026-12-22T18:21:20.000Z",
    "dupes": 1,
-   "score": 0.166,
+   "score": 0.165,
    "tier": 3
   },
   {
@@ -766,20 +769,7 @@
    "tldr": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
    "published": "2026-12-22T15:22:25.000Z",
    "dupes": 1,
-   "score": 0.165,
-   "tier": 3
-  },
-  {
-   "id": "b8ec9983d48b400b2ea5fb58a7f6f648026004d9",
-   "title": "Happy holidays from GamesIndustry.biz",
-   "url": "https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1",
-   "source": "GamesIndustry.biz",
-   "org": [],
-   "topic": "gaming",
-   "tldr": "biz , as the team prepares to clock off for the rest of 2026.  It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent…",
-   "published": "2026-12-23T13:06:30.000Z",
-   "dupes": 1,
-   "score": 0.16,
+   "score": 0.164,
    "tier": 3
   }
  ]
