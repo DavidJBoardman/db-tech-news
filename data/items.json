@@ -1,19 +1,21 @@
 {
- "generated": "2026-12-30T12:08:12.377Z",
+ "generated": "2026-12-30T19:47:41.386Z",
  "items": [
   {
-   "id": "7b91e58084bef88974105a5a31fbc77571487404",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
+   "id": "e8489d1ec8dbeebba587c7c2c6aa3ceefc2e79e7",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "Hacker News",
    "org": [
-    "google"
+    "anthropic",
+    "xai",
+    "spacex"
    ],
-   "topic": "security",
-   "tldr": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "published": "2026-12-30T10:47:35.000Z",
-   "dupes": 1,
-   "score": 0.692,
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-30T18:09:34.000Z",
+   "dupes": 4,
+   "score": 0.85,
    "tier": 1
   },
   {
@@ -28,7 +30,25 @@
    "tldr": "",
    "published": "2026-12-30T04:39:27.000Z",
    "dupes": 1,
-   "score": 0.683,
+   "score": 0.698,
+   "tier": 2
+  },
+  {
+   "id": "0202f72958779ed83bc2bebc2053a5be84818aee",
+   "title": "Claude 5.6 now bans genealogical research",
+   "url": "https://imgur.com/a/3YQon9a",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-30T19:13:52.000Z",
+   "badges": [
+    "research"
+   ],
+   "dupes": 1,
+   "score": 0.685,
    "tier": 2
   },
   {
@@ -42,38 +62,8 @@
    "topic": "security",
    "tldr": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
    "published": "2026-12-29T15:00:16.000Z",
-   "dupes": 2,
-   "score": 0.677,
-   "tier": 2
-  },
-  {
-   "id": "b0383381971fbc62a5ae7b877098e177f052f6d1",
-   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-   "source": "The Verge AI",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
-   "published": "2026-12-30T11:00:48.000Z",
-   "dupes": 1,
-   "score": 0.661,
-   "tier": 2
-  },
-  {
-   "id": "ba1488b8e8197d92f5e4ba156a1b63b11d7f5bf0",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-29T15:45:09.000Z",
-   "dupes": 1,
-   "score": 0.65,
+   "dupes": 3,
+   "score": 0.619,
    "tier": 2
   },
   {
@@ -88,7 +78,7 @@
    "tldr": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test.",
    "published": "2026-12-29T14:43:10.000Z",
    "dupes": 1,
-   "score": 0.621,
+   "score": 0.599,
    "tier": 2
   },
   {
@@ -103,7 +93,7 @@
    "tldr": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.  In a statement posted today,…",
    "published": "2026-12-29T16:11:45.000Z",
    "dupes": 1,
-   "score": 0.618,
+   "score": 0.595,
    "tier": 2
   },
   {
@@ -118,7 +108,7 @@
    "tldr": "Claude's version of Google Docs makes perfect sense.  If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
    "published": "2026-12-29T13:00:00.000Z",
    "dupes": 1,
-   "score": 0.592,
+   "score": 0.571,
    "tier": 2
   },
   {
@@ -133,22 +123,22 @@
    "tldr": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
    "published": "2026-12-29T11:11:29.000Z",
    "dupes": 1,
-   "score": 0.587,
+   "score": 0.567,
    "tier": 2
   },
   {
-   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-   "source": "Google DeepMind",
+   "id": "7b91e58084bef88974105a5a31fbc77571487404",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
    "org": [
     "google"
    ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-27T14:50:31.000Z",
+   "topic": "security",
+   "tldr": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "published": "2026-12-30T10:47:35.000Z",
    "dupes": 1,
-   "score": 0.571,
+   "score": 0.551,
    "tier": 2
   },
   {
@@ -165,83 +155,67 @@
    "tldr": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves…",
    "published": "2026-12-28T15:47:05.000Z",
    "dupes": 1,
-   "score": 0.558,
+   "score": 0.545,
    "tier": 2
   },
   {
-   "id": "bf066db5dfbc711ed4e6c03180f21aef3a7c321d",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
-   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-   "source": "Google Research",
+   "id": "b0383381971fbc62a5ae7b877098e177f052f6d1",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge AI",
    "org": [
     "google"
    ],
    "topic": "ai",
-   "tldr": "General Science",
-   "published": "2026-12-23T15:21:00.000Z",
+   "tldr": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+   "published": "2026-12-30T11:00:48.000Z",
    "dupes": 1,
-   "score": 0.516,
+   "score": 0.519,
    "tier": 2
   },
   {
-   "id": "a2d0dad5990f2281544e9e8d64648a2046c761b4",
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "source": "Google DeepMind",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-27T14:50:31.000Z",
+   "dupes": 1,
+   "score": 0.51,
+   "tier": 2
+  },
+  {
+   "id": "b994a2d4b3c9a94a0b1c6fd7877a084a3048d92b",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Technology",
    "org": [
-    "anthropic"
+    "meta"
    ],
    "topic": "ai",
-   "tldr": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "published": "2026-12-23T12:36:17.000Z",
+   "tldr": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "published": "2026-12-30T15:32:19.000Z",
    "dupes": 1,
-   "score": 0.5,
+   "score": 0.508,
    "tier": 2
   },
   {
-   "id": "ed64ef5091a010d59ede4af51572604118b14f65",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "source": "The Hacker News",
+   "id": "1e02f576df7da8c6032f221e3d0537a7227e3fa7",
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+   "source": "NASA",
    "org": [
-    "google"
+    "nasa"
    ],
-   "topic": "security",
-   "tldr": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.  3-53, Google security researcher Charlie…",
-   "published": "2026-12-25T05:46:28.000Z",
+   "topic": "space",
+   "tldr": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth…",
+   "published": "2026-12-30T19:21:39.000Z",
    "dupes": 1,
-   "score": 0.491,
-   "tier": 3
-  },
-  {
-   "id": "81ab2af2103da5703bfdb96c9b16cdb404c7c7cf",
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "source": "The Hacker News",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "security",
-   "tldr": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October…",
-   "published": "2026-12-23T19:36:16.000Z",
-   "badges": [
-    "oss"
-   ],
-   "dupes": 1,
-   "score": 0.484,
-   "tier": 3
-  },
-  {
-   "id": "bdc61e6feb53c4f9044f9408e59a59c744d60706",
-   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly…",
-   "published": "2026-12-30T08:14:11.000Z",
-   "dupes": 2,
-   "score": 0.423,
+   "score": 0.483,
    "tier": 3
   },
   {
@@ -256,22 +230,22 @@
    "tldr": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
    "published": "2026-12-30T00:02:26.000Z",
    "dupes": 1,
-   "score": 0.42,
+   "score": 0.477,
    "tier": 3
   },
   {
-   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "source": "HN · DeepSeek",
+   "id": "ed64ef5091a010d59ede4af51572604118b14f65",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "The Hacker News",
    "org": [
-    "deepseek"
+    "google"
    ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-28T19:51:59.000Z",
+   "topic": "security",
+   "tldr": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.  3-53, Google security researcher Charlie…",
+   "published": "2026-12-25T05:46:28.000Z",
    "dupes": 1,
-   "score": 0.392,
+   "score": 0.448,
    "tier": 3
   },
   {
@@ -286,33 +260,7 @@
    "tldr": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
    "published": "2026-12-29T22:44:41.000Z",
    "dupes": 1,
-   "score": 0.385,
-   "tier": 3
-  },
-  {
-   "id": "1f9dbd873b931ea4702ec98d54c968dcc9f4bc35",
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-   "source": "The Hacker News",
-   "org": [],
-   "topic": "security",
-   "tldr": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.",
-   "published": "2026-12-30T11:42:48.000Z",
-   "dupes": 1,
-   "score": 0.377,
-   "tier": 3
-  },
-  {
-   "id": "e50b63582a22c849a024b8c7f80e04e043e1bcab",
-   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
-   "source": "BleepingComputer",
-   "org": [],
-   "topic": "security",
-   "tldr": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
-   "published": "2026-12-30T09:16:32.000Z",
-   "dupes": 1,
-   "score": 0.373,
+   "score": 0.443,
    "tier": 3
   },
   {
@@ -327,33 +275,20 @@
    "tldr": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.  The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders…",
    "published": "2026-12-29T21:05:59.000Z",
    "dupes": 1,
-   "score": 0.372,
+   "score": 0.44,
    "tier": 3
   },
   {
-   "id": "48818096900975773eff50ada1ee594bdfa5132d",
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-   "source": "The Hacker News",
+   "id": "d21997aa0a228ad7ffd4627fb9cc4552f432ad6f",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+   "source": "BleepingComputer",
    "org": [],
    "topic": "security",
-   "tldr": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and…",
-   "published": "2026-12-30T07:57:59.000Z",
-   "dupes": 1,
-   "score": 0.359,
-   "tier": 3
-  },
-  {
-   "id": "0def7276f8308b725985b95734af2dd88ab85d32",
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-   "source": "The Hacker News",
-   "org": [],
-   "topic": "security",
-   "tldr": "S.  Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
-   "published": "2026-12-30T05:18:45.000Z",
-   "dupes": 1,
-   "score": 0.347,
+   "tldr": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+   "published": "2026-12-30T13:58:29.000Z",
+   "dupes": 2,
+   "score": 0.414,
    "tier": 3
   },
   {
@@ -368,91 +303,35 @@
    "tldr": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.  With this growth, about two-thirds…",
    "published": "2026-12-28T20:58:44.000Z",
    "dupes": 1,
-   "score": 0.34,
+   "score": 0.413,
    "tier": 3
   },
   {
-   "id": "57cdfa7864de35979318da4fd406324918f13899",
-   "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
-   "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-29T08:49:39.000Z",
-   "dupes": 1,
-   "score": 0.33,
-   "tier": 3
-  },
-  {
-   "id": "55697b2014a8395ddd8ae384f9be75f1940bd98b",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
-   "source": "TechCrunch",
+   "id": "14b2d5809146cac67e57447773c8c28c46787664",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
    "org": [
     "nvidia"
    ],
-   "topic": "robotics",
-   "tldr": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.  Here are the semiconductor giant's largest investments.",
-   "published": "2026-12-29T16:05:00.000Z",
+   "topic": "ai",
+   "tldr": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.  The industry was built with a great deal of support from Nvidia.",
+   "published": "2026-12-30T13:00:00.000Z",
    "dupes": 1,
-   "score": 0.325,
+   "score": 0.411,
    "tier": 3
   },
   {
-   "id": "78ed1d3014dbe34758da26ec0ff5935df95a9f76",
-   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
-   "source": "TechCrunch",
-   "org": [
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX.  And although plenty more people now want in, the two are keeping their new fund small and pouring…",
-   "published": "2026-12-29T19:44:30.000Z",
-   "dupes": 1,
-   "score": 0.318,
-   "tier": 3
-  },
-  {
-   "id": "3893ff1c073a9fc82ba76aa3ff499440460472bb",
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-   "source": "TechCrunch",
+   "id": "bdc61e6feb53c4f9044f9408e59a59c744d60706",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+   "source": "BleepingComputer",
    "org": [],
-   "topic": "robotics",
-   "tldr": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-   "published": "2026-12-29T20:15:00.000Z",
-   "dupes": 1,
-   "score": 0.311,
-   "tier": 3
-  },
-  {
-   "id": "82294b212b99d21a9fbbffe6729f328565fa978a",
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
-   "source": "NASA",
-   "org": [],
-   "topic": "space",
-   "tldr": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec.  16, 2026.",
-   "published": "2026-12-29T15:23:02.000Z",
-   "dupes": 1,
-   "score": 0.311,
-   "tier": 3
-  },
-  {
-   "id": "e6bc0b52bce5d2e1befad92f78c52834438d3dc0",
-   "title": "10 robotics funding deals worth more than $1B in 2026",
-   "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026",
-   "source": "The Robot Report",
-   "org": [],
-   "topic": "robotics",
-   "tldr": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion.  The post 10 robotics funding deals worth more than $1B in 2026 appeared…",
-   "published": "2026-12-29T22:19:22.000Z",
-   "dupes": 1,
-   "score": 0.311,
+   "topic": "security",
+   "tldr": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly…",
+   "published": "2026-12-30T08:14:11.000Z",
+   "dupes": 2,
+   "score": 0.39,
    "tier": 3
   },
   {
@@ -467,7 +346,63 @@
    "tldr": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
    "published": "2026-12-23T21:00:50.000Z",
    "dupes": 2,
-   "score": 0.307,
+   "score": 0.389,
+   "tier": 3
+  },
+  {
+   "id": "78ed1d3014dbe34758da26ec0ff5935df95a9f76",
+   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+   "source": "TechCrunch",
+   "org": [
+    "spacex"
+   ],
+   "topic": "space",
+   "tldr": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX.  And although plenty more people now want in, the two are keeping their new fund small and pouring…",
+   "published": "2026-12-29T19:44:30.000Z",
+   "dupes": 1,
+   "score": 0.389,
+   "tier": 3
+  },
+  {
+   "id": "69d443f5321bda8cb317d154769467e44d55874b",
+   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "For more information, contact Kamili J.  gov.",
+   "published": "2026-12-30T19:07:59.000Z",
+   "dupes": 1,
+   "score": 0.387,
+   "tier": 3
+  },
+  {
+   "id": "55697b2014a8395ddd8ae384f9be75f1940bd98b",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+   "source": "TechCrunch",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "robotics",
+   "tldr": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.  Here are the semiconductor giant's largest investments.",
+   "published": "2026-12-29T16:05:00.000Z",
+   "dupes": 1,
+   "score": 0.386,
+   "tier": 3
+  },
+  {
+   "id": "3de29ea289f7315df99e8ec69587d4efbc06acb8",
+   "title": "Snowy Chicago",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec.  16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth.",
+   "published": "2026-12-30T16:33:12.000Z",
+   "dupes": 1,
+   "score": 0.375,
    "tier": 3
   },
   {
@@ -482,64 +417,87 @@
    "tldr": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
    "published": "2026-12-28T03:37:58.000Z",
    "dupes": 1,
-   "score": 0.302,
+   "score": 0.372,
    "tier": 3
   },
   {
-   "id": "7b5397fcf82c74465f8206eea967a2350326db69",
-   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-   "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "org": [
-    "microsoft"
-   ],
-   "topic": "gaming",
-   "tldr": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-   "published": "2026-12-29T01:44:59.000Z",
-   "dupes": 1,
-   "score": 0.277,
-   "tier": 3
-  },
-  {
-   "id": "512fb54ecdf22c93d44dd8069bd9463edd56c9f2",
-   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
-   "source": "Ars Technica · Space",
-   "org": [
-    "nasa",
-    "spacex"
-   ],
-   "topic": "space",
-   "tldr": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-   "published": "2026-12-23T15:34:47.000Z",
-   "dupes": 1,
-   "score": 0.276,
-   "tier": 3
-  },
-  {
-   "id": "cef15e19a685fa51f13637c54e29cd8552ad93b5",
-   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
-   "source": "NASA",
+   "id": "3c46abc65a77295328193e4cb133898d5228dbea",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data",
+   "source": "BleepingComputer",
    "org": [],
-   "topic": "space",
-   "tldr": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-   "published": "2026-12-28T15:25:51.000Z",
+   "topic": "security",
+   "tldr": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.",
+   "published": "2026-12-30T16:31:42.000Z",
    "dupes": 1,
-   "score": 0.256,
+   "score": 0.371,
    "tier": 3
   },
   {
-   "id": "8d750b26697327a96a1ae387b7437a99cae80003",
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light",
-   "source": "NASA",
+   "id": "e022e78f222a2fc4973ebddb78af842071dba397",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
+   "source": "BleepingComputer",
    "org": [],
-   "topic": "space",
-   "tldr": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.  18 image from NASA’s James Webb Space Telescope.",
-   "published": "2026-12-28T15:13:01.000Z",
+   "topic": "security",
+   "tldr": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+   "published": "2026-12-30T15:26:18.000Z",
    "dupes": 1,
-   "score": 0.255,
+   "score": 0.366,
+   "tier": 3
+  },
+  {
+   "id": "88041659ff8a19bd8c205bf13b989fa6ff62ed35",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "org": [],
+   "topic": "security",
+   "tldr": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+   "published": "2026-12-30T15:18:58.000Z",
+   "dupes": 1,
+   "score": 0.357,
+   "tier": 3
+  },
+  {
+   "id": "c7aa40407e0d148966313a7746f3434ad9903533",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough",
+   "source": "BleepingComputer",
+   "org": [],
+   "topic": "security",
+   "tldr": "Attackers don't always need to steal passwords to compromise corporate accounts.  Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose.",
+   "published": "2026-12-30T13:10:18.000Z",
+   "dupes": 1,
+   "score": 0.356,
+   "tier": 3
+  },
+  {
+   "id": "8044d2051166e16670c0af96e17ca1be465a8110",
+   "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026",
+   "source": "Ars Technica · Gadgets",
+   "org": [],
+   "topic": "compute",
+   "tldr": "Op-ed: A fridge should keep food cold, even without the latest software.",
+   "published": "2026-12-30T13:00:27.000Z",
+   "dupes": 1,
+   "score": 0.355,
+   "tier": 3
+  },
+  {
+   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "HN · DeepSeek",
+   "org": [
+    "deepseek"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-28T19:51:59.000Z",
+   "dupes": 1,
+   "score": 0.339,
    "tier": 3
   },
   {
@@ -554,7 +512,61 @@
    "tldr": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "published": "2026-12-24T12:52:12.000Z",
    "dupes": 1,
-   "score": 0.248,
+   "score": 0.33,
+   "tier": 3
+  },
+  {
+   "id": "82294b212b99d21a9fbbffe6729f328565fa978a",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
+   "source": "NASA",
+   "org": [],
+   "topic": "space",
+   "tldr": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec.  16, 2026.",
+   "published": "2026-12-29T15:23:02.000Z",
+   "dupes": 1,
+   "score": 0.29,
+   "tier": 3
+  },
+  {
+   "id": "3893ff1c073a9fc82ba76aa3ff499440460472bb",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+   "source": "TechCrunch",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "published": "2026-12-29T20:15:00.000Z",
+   "dupes": 1,
+   "score": 0.288,
+   "tier": 3
+  },
+  {
+   "id": "e6bc0b52bce5d2e1befad92f78c52834438d3dc0",
+   "title": "10 robotics funding deals worth more than $1B in 2026",
+   "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026",
+   "source": "The Robot Report",
+   "org": [],
+   "topic": "robotics",
+   "tldr": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion.  The post 10 robotics funding deals worth more than $1B in 2026 appeared…",
+   "published": "2026-12-29T22:19:22.000Z",
+   "dupes": 1,
+   "score": 0.286,
+   "tier": 3
+  },
+  {
+   "id": "7b5397fcf82c74465f8206eea967a2350326db69",
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "org": [
+    "microsoft"
+   ],
+   "topic": "gaming",
+   "tldr": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+   "published": "2026-12-29T01:44:59.000Z",
+   "dupes": 1,
+   "score": 0.255,
    "tier": 3
   },
   {
@@ -567,20 +579,7 @@
    "tldr": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.  The post Robotics Summit 2027 call for speakers ends Dec.",
    "published": "2026-12-28T17:04:21.000Z",
    "dupes": 1,
-   "score": 0.236,
-   "tier": 3
-  },
-  {
-   "id": "d8e8d9067c217c4cab39cd6807353d208349c8ab",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-   "source": "TechCrunch",
-   "org": [],
-   "topic": "compute",
-   "tldr": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "published": "2026-12-27T22:15:00.000Z",
-   "dupes": 1,
-   "score": 0.228,
+   "score": 0.223,
    "tier": 3
   },
   {
@@ -593,7 +592,7 @@
    "tldr": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
    "published": "2026-12-28T21:27:00.000Z",
    "dupes": 1,
-   "score": 0.217,
+   "score": 0.205,
    "tier": 3
   },
   {
@@ -606,7 +605,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-28T11:01:00.000Z",
    "dupes": 1,
-   "score": 0.208,
+   "score": 0.199,
    "tier": 3
   },
   {
@@ -619,7 +618,7 @@
    "tldr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "published": "2026-12-25T14:01:20.000Z",
    "dupes": 1,
-   "score": 0.189,
+   "score": 0.187,
    "tier": 3
   },
   {
@@ -632,7 +631,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-27T16:12:00.000Z",
    "dupes": 1,
-   "score": 0.188,
+   "score": 0.182,
    "tier": 3
   },
   {
@@ -645,7 +644,7 @@
    "tldr": "This holiday season, give the gift of repairability.",
    "published": "2026-12-25T11:00:28.000Z",
    "dupes": 1,
-   "score": 0.18,
+   "score": 0.178,
    "tier": 3
   },
   {
@@ -658,20 +657,7 @@
    "tldr": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
    "published": "2026-12-24T13:00:41.000Z",
    "dupes": 1,
-   "score": 0.175,
-   "tier": 3
-  },
-  {
-   "id": "4ccb4f90f9527e98972c573d04d13332a4f13a40",
-   "title": "Roku's home screen is recommending Fox apps following acquisition",
-   "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition",
-   "source": "Ars Technica · Gadgets",
-   "org": [],
-   "topic": "compute",
-   "tldr": "Users can opt out of recommendations.",
-   "published": "2026-12-23T17:20:38.000Z",
-   "dupes": 1,
-   "score": 0.172,
+   "score": 0.174,
    "tier": 3
   },
   {
@@ -684,7 +670,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-26T11:55:00.000Z",
    "dupes": 1,
-   "score": 0.17,
+   "score": 0.166,
    "tier": 3
   },
   {
@@ -697,7 +683,7 @@
    "tldr": "Ion uses fiber-optic shape-sensing technology to navigate the lung’s intricate airways, helping physicians biopsy and pinpoint tiny tumors.  The post Finding tiny lung tumors is just the beginning for Intuitive’s Ion…",
    "published": "2026-12-23T20:26:49.000Z",
    "dupes": 1,
-   "score": 0.164,
+   "score": 0.163,
    "tier": 3
   },
   {
@@ -710,7 +696,7 @@
    "tldr": "biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
    "published": "2026-12-24T13:17:00.000Z",
    "dupes": 1,
-   "score": 0.157,
+   "score": 0.156,
    "tier": 3
   }
  ]

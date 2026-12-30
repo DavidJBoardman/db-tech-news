@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-30T12:08:18.839Z",
+ "generated": "2026-12-30T19:47:46.415Z",
  "items": [
+  {
+   "id": "8a271daf6f9216fe673dbf476bb0e8a8dca70b12",
+   "title": "SpaceX reportedly used Anthropic's models to train Grok without permission",
+   "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30",
+   "source": "Hacker News",
+   "org": [
+    "anthropic",
+    "xai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-30T19:30:25.000Z",
+   "dupes": 2,
+   "score": 0.61,
+   "tier": 1
+  },
+  {
+   "id": "e8489d1ec8dbeebba587c7c2c6aa3ceefc2e79e7",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "Hacker News",
+   "org": [
+    "anthropic",
+    "xai"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-30T18:09:34.000Z",
+   "dupes": 2,
+   "score": 0.609,
+   "tier": 2
+  },
+  {
+   "id": "0202f72958779ed83bc2bebc2053a5be84818aee",
+   "title": "Claude 5.6 now bans genealogical research",
+   "url": "https://imgur.com/a/3YQon9a",
+   "source": "Hacker News",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "",
+   "published": "2026-12-30T19:13:52.000Z",
+   "badges": [
+    "research"
+   ],
+   "dupes": 1,
+   "score": 0.551,
+   "tier": 2
+  },
   {
    "id": "5d15ba3af1200e9f2a693056ab667c7c8a777a12",
    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
@@ -13,8 +63,38 @@
    "tldr": "",
    "published": "2026-12-30T04:39:27.000Z",
    "dupes": 1,
-   "score": 0.569,
-   "tier": 1
+   "score": 0.545,
+   "tier": 2
+  },
+  {
+   "id": "cbb9f8e25f6fdb7460ad4ffe46984812cc6367ef",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge AI",
+   "org": [
+    "google"
+   ],
+   "topic": "ai",
+   "tldr": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+   "published": "2026-12-30T14:28:47.000Z",
+   "dupes": 1,
+   "score": 0.485,
+   "tier": 2
+  },
+  {
+   "id": "14b2d5809146cac67e57447773c8c28c46787664",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
+   "org": [
+    "nvidia"
+   ],
+   "topic": "ai",
+   "tldr": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.  The industry was built with a great deal of support from Nvidia.",
+   "published": "2026-12-30T13:00:00.000Z",
+   "dupes": 1,
+   "score": 0.469,
+   "tier": 2
   },
   {
    "id": "b0383381971fbc62a5ae7b877098e177f052f6d1",
@@ -28,37 +108,7 @@
    "tldr": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
    "published": "2026-12-30T11:00:48.000Z",
    "dupes": 1,
-   "score": 0.535,
-   "tier": 2
-  },
-  {
-   "id": "ba1488b8e8197d92f5e4ba156a1b63b11d7f5bf0",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
-   "source": "Hacker News",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-29T15:45:09.000Z",
-   "dupes": 1,
-   "score": 0.452,
-   "tier": 2
-  },
-  {
-   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "source": "HN · DeepSeek",
-   "org": [
-    "deepseek"
-   ],
-   "topic": "ai",
-   "tldr": "",
-   "published": "2026-12-28T19:51:59.000Z",
-   "dupes": 1,
-   "score": 0.412,
+   "score": 0.45,
    "tier": 2
   },
   {
@@ -73,37 +123,22 @@
    "tldr": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
    "published": "2026-12-29T22:44:41.000Z",
    "dupes": 1,
-   "score": 0.409,
+   "score": 0.356,
    "tier": 2
   },
   {
-   "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "source": "The Verge AI",
+   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "HN · DeepSeek",
    "org": [
-    "anthropic"
+    "deepseek"
    ],
    "topic": "ai",
-   "tldr": "Claude's version of Google Docs makes perfect sense.  If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
-   "published": "2026-12-29T13:00:00.000Z",
+   "tldr": "",
+   "published": "2026-12-28T19:51:59.000Z",
    "dupes": 1,
-   "score": 0.344,
-   "tier": 2
-  },
-  {
-   "id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "source": "The Verge AI",
-   "org": [
-    "anthropic"
-   ],
-   "topic": "ai",
-   "tldr": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
-   "published": "2026-12-29T11:11:29.000Z",
-   "dupes": 1,
-   "score": 0.334,
+   "score": 0.348,
    "tier": 2
   },
   {
@@ -118,7 +153,37 @@
    "tldr": "",
    "published": "2026-12-27T14:50:31.000Z",
    "dupes": 1,
-   "score": 0.324,
+   "score": 0.318,
+   "tier": 2
+  },
+  {
+   "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Claude's version of Google Docs makes perfect sense.  If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+   "published": "2026-12-29T13:00:00.000Z",
+   "dupes": 1,
+   "score": 0.307,
+   "tier": 2
+  },
+  {
+   "id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge AI",
+   "org": [
+    "anthropic"
+   ],
+   "topic": "ai",
+   "tldr": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
+   "published": "2026-12-29T11:11:29.000Z",
+   "dupes": 1,
+   "score": 0.3,
    "tier": 2
   },
   {
@@ -133,22 +198,7 @@
    "tldr": "",
    "published": "2026-12-29T08:49:39.000Z",
    "dupes": 1,
-   "score": 0.315,
-   "tier": 2
-  },
-  {
-   "id": "bf066db5dfbc711ed4e6c03180f21aef3a7c321d",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
-   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-   "source": "Google Research",
-   "org": [
-    "google"
-   ],
-   "topic": "ai",
-   "tldr": "General Science",
-   "published": "2026-12-23T15:21:00.000Z",
-   "dupes": 1,
-   "score": 0.276,
+   "score": 0.282,
    "tier": 2
   },
   {
@@ -163,8 +213,8 @@
    "tldr": "",
    "published": "2026-12-27T22:55:25.000Z",
    "dupes": 1,
-   "score": 0.233,
-   "tier": 2
+   "score": 0.221,
+   "tier": 3
   },
   {
    "id": "b8553593681eca3bfffbfa9622695079d9a2f104",
@@ -178,8 +228,8 @@
    "tldr": "",
    "published": "2026-12-25T16:15:17.000Z",
    "dupes": 1,
-   "score": 0.199,
-   "tier": 2
+   "score": 0.196,
+   "tier": 3
   }
  ]
 }
